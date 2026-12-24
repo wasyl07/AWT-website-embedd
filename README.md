@@ -50,7 +50,7 @@ Structured data (schema.org business info) is in the `<head>` of `index.html`.
 
 ### Pictures and videos
 
-Pictures of boards, the server rack and the building are computer renders, and
+Pictures of boards, the server rack and the AWT sign are computer renders, and
 their captions say so. Change the caption when you replace one with a photo.
 
 Full-screen pictures are 16:9. Text covers the left side and the bottom, so
@@ -118,7 +118,7 @@ Tick items off on GitHub (task lists are clickable there).
       process, typical timelines, what the client provides, technologies,
       3–5 service-specific FAQs (`content/services.json`)
 - [ ] Add photos of ETS, boards, workbench and team (home page: hero, ETS,
-      projects, about; the rack and building
+      projects, about; the rack and sign
       are renders, see "Pictures and videos") with descriptive
       `alt` text
 - [ ] Add client quotes (ask Omni3D, LemPro)
