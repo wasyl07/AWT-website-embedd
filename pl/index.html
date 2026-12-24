@@ -149,14 +149,18 @@
           <article class="row">
             <h3 data-i18n="p2.title">Bezprzewodowy czujnik ruchu</h3>
             <div>
-              <p data-i18n="p2.text">Niewielki czujnik noszony, zasilany bateryjnie. Rejestruje ruch i przesyła dane bezprzewodowo do stacji bazowej, która prezentuje je na wykresach. Oprogramowanie czujnika można aktualizować bezprzewodowo.</p>
+              <p data-i18n="p2.text">Zasilany bateryjnie inteligentny czujnik z Bluetooth LE 6.3. Wbudowana fuzja danych z akcelerometru, żyroskopu i magnetometru umożliwia śledzenie ruchu. Kilka czujników jednocześnie przesyła dane do jednej stacji bazowej, a oprogramowanie jest aktualizowane przez BLE (FOTA).</p>
               <p class="row__links"><a href="uslugi/projektowanie-elektroniki/" data-i18n="svc.s1">Projektowanie elektroniki i oprogramowania</a> · <a href="uslugi/aktualizacje-ota/" data-i18n="svc.s3">Zdalne aktualizacje (OTA)</a></p>
+              <figure class="row__fig">
+                <img src="../images/motion-sensor-1600.webp" srcset="../images/motion-sensor-800.webp 800w, ../images/motion-sensor-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 480px" width="1600" height="1200" loading="lazy" decoding="async" alt="Niewielka zielona płytka czujnika ze złączem USB-C, przełącznikiem suwakowym i anteną" data-i18n-alt="p2.alt">
+                <figcaption data-i18n="p2.caption">Wizualizacja komputerowa płytki czujnika.</figcaption>
+              </figure>
             </div>
           </article>
           <article class="row">
             <h3 data-i18n="p3.title">Sterownik AGV</h3>
             <div>
-              <p data-i18n="p3.text">Dedykowana elektronika i oprogramowanie do sterowania jazdą autonomicznego pojazdu naziemnego (AGV).</p>
+              <p data-i18n="p3.text">Sterownik z systemem Linux do autonomicznych pojazdów naziemnych (AGV), zaprojektowany do pracy z ArduPilot i czujnikami obsługiwanymi przez podsystem IIO. Wyjścia serwomechanizmów i silników są podłączone do programowalnych jednostek czasu rzeczywistego (PRU) procesora, co umożliwia precyzyjne sterowanie w czasie rzeczywistym.</p>
               <p class="row__links"><a href="uslugi/projektowanie-elektroniki/" data-i18n="svc.s1">Projektowanie elektroniki i oprogramowania</a></p>
               <figure class="row__fig">
                 <img src="../images/agv-controller-1600.webp" srcset="../images/agv-controller-800.webp 800w, ../images/agv-controller-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 480px" width="1600" height="1200" loading="lazy" decoding="async" alt="Zielona płytka sterownika AGV zamontowana na komputerze BeagleBone Black" data-i18n-alt="p3.alt">
@@ -167,7 +171,7 @@
           <article class="row">
             <h3 data-i18n="p6.title">Izolowany konwerter CAN–USB</h3>
             <div>
-              <p data-i18n="p6.text">Interfejs do diagnostyki samochodowej ze złączem OBD.</p>
+              <p data-i18n="p6.text">Interfejs do diagnostyki samochodowej ze złączem OBD. Ma dwa izolowane kanały CAN, widoczne w systemie Linux jako standardowe interfejsy SocketCAN dzięki wbudowanemu sterownikowi gs_usb.</p>
               <p class="row__links"><a href="uslugi/projektowanie-elektroniki/" data-i18n="svc.s1">Projektowanie elektroniki i oprogramowania</a></p>
               <figure class="row__fig">
                 <img src="../images/can-usb-bridge-1600.webp" srcset="../images/can-usb-bridge-800.webp 800w, ../images/can-usb-bridge-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 480px" width="1600" height="1200" loading="lazy" decoding="async" alt="Zielona płytka drukowana z czarną wtyczką OBD z przodu i złączem USB-C z tyłu" data-i18n-alt="p6.alt">

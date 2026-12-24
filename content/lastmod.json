@@ -1,19 +1,19 @@
 {
   "index.html": {
     "date": "2026-12-24",
-    "hash": "bca566e5dba49415"
+    "hash": "2994386ad99b29cd"
   },
   "pl/index.html": {
     "date": "2026-12-24",
-    "hash": "86b9cdf4059b1027"
+    "hash": "ef7b9d99121bd715"
   },
   "pl/uslugi/aktualizacje-ota/index.html": {
     "date": "2026-12-24",
-    "hash": "ee731de28719a15e"
+    "hash": "dcbf12c3ea5967ea"
   },
   "pl/uslugi/integracja-podzespolow/index.html": {
     "date": "2026-12-24",
-    "hash": "9fd1a95ecc26d2d1"
+    "hash": "5759a444b919720b"
   },
   "pl/uslugi/monitoring-urzadzen/index.html": {
     "date": "2026-12-24",
@@ -25,7 +25,7 @@
   },
   "pl/uslugi/projektowanie-elektroniki/index.html": {
     "date": "2026-12-24",
-    "hash": "4ace364c50f6671e"
+    "hash": "2c8b3bb79746a3cf"
   },
   "pl/uslugi/testowanie-elektroniki/index.html": {
     "date": "2026-12-24",
@@ -41,7 +41,7 @@
   },
   "services/electronics-design/index.html": {
     "date": "2026-12-24",
-    "hash": "5a564d7f54618631"
+    "hash": "b37c32e133ecd399"
   },
   "services/electronics-production/index.html": {
     "date": "2026-12-24",
@@ -49,11 +49,11 @@
   },
   "services/hardware-integration/index.html": {
     "date": "2026-12-24",
-    "hash": "a5f7bef4da6febc6"
+    "hash": "4a24df0d7b2c5b43"
   },
   "services/ota-updates/index.html": {
     "date": "2026-12-24",
-    "hash": "f4e8e05406a2d8f9"
+    "hash": "9968215dc145f5cd"
   },
   "services/production-testing/index.html": {
     "date": "2026-12-24",

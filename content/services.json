@@ -39,21 +39,21 @@
     },
     "p2": {
       "en": { "title": "Wireless motion sensor",
-              "text": "A small battery-powered wearable sensor. It records movement and sends the data wirelessly to a base station, which shows it on charts. Its firmware can be updated wirelessly." },
+              "text": "A battery-powered smart sensor with Bluetooth LE 6.3. On-chip sensor fusion combines accelerometer, gyroscope and magnetometer data to track motion. Several sensors stream to one hub at the same time, and firmware is updated over BLE (FOTA)." },
       "pl": { "title": "Bezprzewodowy czujnik ruchu",
-              "text": "Niewielki czujnik noszony, zasilany bateryjnie. Rejestruje ruch i przesyła dane bezprzewodowo do stacji bazowej, która prezentuje je na wykresach. Oprogramowanie czujnika można aktualizować bezprzewodowo." }
+              "text": "Zasilany bateryjnie inteligentny czujnik z Bluetooth LE 6.3. Wbudowana fuzja danych z akcelerometru, żyroskopu i magnetometru umożliwia śledzenie ruchu. Kilka czujników jednocześnie przesyła dane do jednej stacji bazowej, a oprogramowanie jest aktualizowane przez BLE (FOTA)." }
     },
     "p3": {
       "en": { "title": "AGV controller",
-              "text": "Custom electronics and firmware for driving and steering an autonomous ground vehicle (AGV)." },
+              "text": "A Linux controller for autonomous ground vehicles (AGV), designed to run ArduPilot with sensors connected through the Linux IIO subsystem. Servo and motor outputs are wired to the processor's programmable real-time units (PRU) for precise real-time control." },
       "pl": { "title": "Sterownik AGV",
-              "text": "Dedykowana elektronika i oprogramowanie do sterowania jazdą autonomicznego pojazdu naziemnego (AGV)." }
+              "text": "Sterownik z systemem Linux do autonomicznych pojazdów naziemnych (AGV), zaprojektowany do pracy z ArduPilot i czujnikami obsługiwanymi przez podsystem IIO. Wyjścia serwomechanizmów i silników są podłączone do programowalnych jednostek czasu rzeczywistego (PRU) procesora, co umożliwia precyzyjne sterowanie w czasie rzeczywistym." }
     },
     "p6": {
       "en": { "title": "Isolated CAN to USB bridge",
-              "text": "An interface for car diagnostics with an OBD connector." },
+              "text": "An interface for car diagnostics with an OBD connector. It has two isolated CAN channels, which appear in Linux as standard SocketCAN interfaces using the built-in gs_usb driver." },
       "pl": { "title": "Izolowany konwerter CAN–USB",
-              "text": "Interfejs do diagnostyki samochodowej ze złączem OBD." }
+              "text": "Interfejs do diagnostyki samochodowej ze złączem OBD. Ma dwa izolowane kanały CAN, widoczne w systemie Linux jako standardowe interfejsy SocketCAN dzięki wbudowanemu sterownikowi gs_usb." }
     }
   },
 

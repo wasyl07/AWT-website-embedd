@@ -154,14 +154,18 @@
           <article class="row">
             <h3 data-i18n="p2.title">Wireless motion sensor</h3>
             <div>
-              <p data-i18n="p2.text">A small battery-powered wearable sensor. It records movement and sends the data wirelessly to a base station, which shows it on charts. Its firmware can be updated wirelessly.</p>
+              <p data-i18n="p2.text">A battery-powered smart sensor with Bluetooth LE 6.3. On-chip sensor fusion combines accelerometer, gyroscope and magnetometer data to track motion. Several sensors stream to one hub at the same time, and firmware is updated over BLE (FOTA).</p>
               <p class="row__links"><a href="services/electronics-design/" data-i18n="svc.s1">Electronics and firmware design</a> · <a href="services/ota-updates/" data-i18n="svc.s3">Remote updates (OTA)</a></p>
+              <figure class="row__fig">
+                <img src="images/motion-sensor-1600.webp" srcset="images/motion-sensor-800.webp 800w, images/motion-sensor-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 480px" width="1600" height="1200" loading="lazy" decoding="async" alt="Small green sensor board with a USB-C port, a slide switch and a chip antenna" data-i18n-alt="p2.alt">
+                <figcaption data-i18n="p2.caption">Computer render of the sensor board.</figcaption>
+              </figure>
             </div>
           </article>
           <article class="row">
             <h3 data-i18n="p3.title">AGV controller</h3>
             <div>
-              <p data-i18n="p3.text">Custom electronics and firmware for driving and steering an autonomous ground vehicle (AGV).</p>
+              <p data-i18n="p3.text">A Linux controller for autonomous ground vehicles (AGV), designed to run ArduPilot with sensors connected through the Linux IIO subsystem. Servo and motor outputs are wired to the processor's programmable real-time units (PRU) for precise real-time control.</p>
               <p class="row__links"><a href="services/electronics-design/" data-i18n="svc.s1">Electronics and firmware design</a></p>
               <figure class="row__fig">
                 <img src="images/agv-controller-1600.webp" srcset="images/agv-controller-800.webp 800w, images/agv-controller-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 480px" width="1600" height="1200" loading="lazy" decoding="async" alt="Green AGV controller board mounted on top of a BeagleBone Black computer" data-i18n-alt="p3.alt">
@@ -172,7 +176,7 @@
           <article class="row">
             <h3 data-i18n="p6.title">Isolated CAN to USB bridge</h3>
             <div>
-              <p data-i18n="p6.text">An interface for car diagnostics with an OBD connector.</p>
+              <p data-i18n="p6.text">An interface for car diagnostics with an OBD connector. It has two isolated CAN channels, which appear in Linux as standard SocketCAN interfaces using the built-in gs_usb driver.</p>
               <p class="row__links"><a href="services/electronics-design/" data-i18n="svc.s1">Electronics and firmware design</a></p>
               <figure class="row__fig">
                 <img src="images/can-usb-bridge-1600.webp" srcset="images/can-usb-bridge-800.webp 800w, images/can-usb-bridge-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 480px" width="1600" height="1200" loading="lazy" decoding="async" alt="Green circuit board with a black OBD plug at the front and a USB-C port at the back" data-i18n-alt="p6.alt">

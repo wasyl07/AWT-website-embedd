@@ -20,9 +20,11 @@
   "s4.text": "Stan wszystkich urządzeń w jednym panelu, z powiadomieniami o usterkach, nietypowych odczytach i braku komunikacji.",
   "work.title": "Realizacje",
   "p2.title": "Bezprzewodowy czujnik ruchu",
-  "p2.text": "Niewielki czujnik noszony, zasilany bateryjnie. Rejestruje ruch i przesyła dane bezprzewodowo do stacji bazowej, która prezentuje je na wykresach. Oprogramowanie czujnika można aktualizować bezprzewodowo.",
+  "p2.text": "Zasilany bateryjnie inteligentny czujnik z Bluetooth LE 6.3. Wbudowana fuzja danych z akcelerometru, żyroskopu i magnetometru umożliwia śledzenie ruchu. Kilka czujników jednocześnie przesyła dane do jednej stacji bazowej, a oprogramowanie jest aktualizowane przez BLE (FOTA).",
+  "p2.alt": "Niewielka zielona płytka czujnika ze złączem USB-C, przełącznikiem suwakowym i anteną",
+  "p2.caption": "Wizualizacja komputerowa płytki czujnika.",
   "p3.title": "Sterownik AGV",
-  "p3.text": "Dedykowana elektronika i oprogramowanie do sterowania jazdą autonomicznego pojazdu naziemnego (AGV).",
+  "p3.text": "Sterownik z systemem Linux do autonomicznych pojazdów naziemnych (AGV), zaprojektowany do pracy z ArduPilot i czujnikami obsługiwanymi przez podsystem IIO. Wyjścia serwomechanizmów i silników są podłączone do programowalnych jednostek czasu rzeczywistego (PRU) procesora, co umożliwia precyzyjne sterowanie w czasie rzeczywistym.",
   "p3.alt": "Zielona płytka sterownika AGV zamontowana na komputerze BeagleBone Black",
   "p3.caption": "Wizualizacja komputerowa płytki sterownika na komputerze BeagleBone Black.",
   "faq.title": "Najczęstsze pytania",
@@ -89,7 +91,7 @@
   "mon.p3": "Usługa jest opcjonalna. Klient nie musi uruchamiać ani utrzymywać własnych serwerów.",
   "mon.more": "Więcej o monitoringu urządzeń",
   "p6.title": "Izolowany konwerter CAN–USB",
-  "p6.text": "Interfejs do diagnostyki samochodowej ze złączem OBD.",
+  "p6.text": "Interfejs do diagnostyki samochodowej ze złączem OBD. Ma dwa izolowane kanały CAN, widoczne w systemie Linux jako standardowe interfejsy SocketCAN dzięki wbudowanemu sterownikowi gs_usb.",
   "p6.alt": "Zielona płytka drukowana z czarną wtyczką OBD z przodu i złączem USB-C z tyłu",
   "p6.caption": "Wizualizacja komputerowa izolowanego konwertera CAN–USB."
 }
