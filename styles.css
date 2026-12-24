@@ -160,6 +160,9 @@ a { color: inherit; }
 .row h3 a { color: var(--accent); text-underline-offset: 3px; text-decoration-thickness: 1px; }
 .row p { color: var(--ink-2); }
 .row .row__links { margin-top: 8px; font-size: 14px; }
+.row__fig { margin: 16px 0 0; }
+.row__fig img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: var(--radius); }
+.row__fig figcaption { margin-top: 6px; font-size: 13px; color: var(--muted); }
 
 /* service pages: lists, options, related projects */
 .deliv { list-style: disc; padding-left: 20px; }

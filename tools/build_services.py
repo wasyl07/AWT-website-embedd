@@ -132,8 +132,7 @@ def render(lang, svc, data, labels):
             "serviceType": c["name"], "areaServed": "Europe",
             "provider": {"@type": "ProfessionalService", "name": "AWT", "url": f"{SITE}/",
                          "telephone": PHONE, "email": EMAIL,
-                         "address": {"@type": "PostalAddress", "postalCode": "74-320",
-                                     "addressLocality": "Barlinek", "addressCountry": "PL"}},
+                         "address": {"@type": "PostalAddress", "addressCountry": "PL"}},
         },
         {
             "@context": "https://schema.org", "@type": "BreadcrumbList",
@@ -163,6 +162,19 @@ def render(lang, svc, data, labels):
         f'            <p>{esc(p["text"])}</p>\n'
         f'          </article>'
         for p in (data["projects"][k][lang] for k in svc["projects"]))
+    # Services without a related project leave the section out.
+    projects_section = f"""    <section class="section">
+      <div class="wrap">
+        <header class="section__head">
+          <h2>{esc(ui['related'])}</h2>
+        </header>
+        <div class="cases">
+{projects}
+        </div>
+      </div>
+    </section>
+
+""" if svc["projects"] else ""
     others = "\n".join(
         f'          <li><a href="{up}{page_path(lang, s)}">{esc(s[lang]["name"])}</a></li>'
         for s in data["services"] if s is not svc)
@@ -292,18 +304,7 @@ def render(lang, svc, data, labels):
       </div>
     </section>
 
-    <section class="section">
-      <div class="wrap">
-        <header class="section__head">
-          <h2>{esc(ui['related'])}</h2>
-        </header>
-        <div class="cases">
-{projects}
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
+{projects_section}    <section class="section">
       <div class="wrap faq">
         <header class="section__head section__head--side">
           <h2>{esc(ui['faq'])}</h2>

@@ -87,6 +87,19 @@ def main() -> int:
         return m.group(1) + html.escape(pl[key], quote=False) + m.group(4)
 
     s = re.sub(r'(<(\w+)\b[^>]*\sdata-i18n="([^"]+)"[^>]*>)[^<]*(</\2>)', tr, s)
+    # Image descriptions: alt="..." directly followed by data-i18n-alt="key".
+    def tr_alt(m):
+        key = m.group(1)
+        if key not in pl:
+            sys.exit(f"build_pl: missing Polish text for '{key}' in i18n/pl.json")
+        seen.add(key)
+        return f'alt="{esc(pl[key])}" data-i18n-alt="{key}"'
+
+    s = re.sub(r'\balt="[^"]*" data-i18n-alt="([^"]+)"', tr_alt, s)
+    # srcset lists several paths, so the href/src rewrite above does not cover it.
+    s = re.sub(r'\bsrcset="([^"]+)"',
+               lambda m: 'srcset="' + ", ".join("../" + p.strip() for p in m.group(1).split(",")) + '"', s)
+
     left = set(re.findall(r'data-i18n="([^"]+)"', s)) - seen
     if left:
         sys.exit(f"build_pl: could not translate (element has child tags?): {sorted(left)}")

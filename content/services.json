@@ -44,22 +44,16 @@
               "text": "Niewielki czujnik noszony, zasilany bateryjnie. Rejestruje ruch i przesyła dane bezprzewodowo do stacji bazowej, która prezentuje je na wykresach. Oprogramowanie czujnika można aktualizować bezprzewodowo." }
     },
     "p3": {
-      "en": { "title": "Drone flight controller",
-              "text": "Custom electronics and firmware for autonomous flight and steering of a drone." },
-      "pl": { "title": "Kontroler lotu drona",
-              "text": "Dedykowana elektronika i oprogramowanie do autonomicznego lotu i sterowania dronem." }
+      "en": { "title": "AGV controller",
+              "text": "Custom electronics and firmware for driving and steering an autonomous ground vehicle (AGV)." },
+      "pl": { "title": "Sterownik AGV",
+              "text": "Dedykowana elektronika i oprogramowanie do sterowania jazdą autonomicznego pojazdu naziemnego (AGV)." }
     },
     "p6": {
-      "en": { "title": "Dual CAN to USB bridge",
-              "text": "An interface for car diagnostics with an OBD connector. It connects two CAN buses to a computer over USB." },
-      "pl": { "title": "Dwukanałowy konwerter CAN–USB",
-              "text": "Interfejs do diagnostyki samochodowej ze złączem OBD. Łączy dwie magistrale CAN z komputerem przez USB." }
-    },
-    "p5": {
-      "en": { "title": "Machine condition monitoring",
-              "text": "A system for factory machines. It detects faults early and checks software changes before they reach the production line." },
-      "pl": { "title": "Monitoring stanu maszyn",
-              "text": "System dla maszyn produkcyjnych. Wcześnie wykrywa usterki i weryfikuje zmiany oprogramowania przed wdrożeniem na linii produkcyjnej." }
+      "en": { "title": "Isolated CAN to USB bridge",
+              "text": "An interface for car diagnostics with an OBD connector." },
+      "pl": { "title": "Izolowany konwerter CAN–USB",
+              "text": "Interfejs do diagnostyki samochodowej ze złączem OBD." }
     }
   },
 
@@ -347,7 +341,7 @@
     {
       "key": "s4",
       "slug": { "en": "device-monitoring", "pl": "monitoring-urzadzen" },
-      "projects": ["p5"],
+      "projects": [],
       "en": {
         "name": "Device monitoring",
         "title": "IoT Device Monitoring and Alerts — AWT",

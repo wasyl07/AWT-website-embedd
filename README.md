@@ -16,6 +16,7 @@ Static site, no build step at deploy time:
     styles.css   styles
     main.js      theme toggle, language preference, contact form
     privacy.html privacy policy (EN/PL, own small language switch)
+    images/      project pictures (WebP, 800 and 1600 px wide)
     fonts/       self-hosted IBM Plex (Latin + Latin Extended), OFL licence
     og-image.png link preview image (1200x630)
     robots.txt, sitemap.xml
