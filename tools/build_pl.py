@@ -18,13 +18,13 @@ ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://www.awt-embedded.com"
 
 HEAD_PL = {
-    "title": "Projektowanie elektroniki i systemów wbudowanych — AWT, Polska",
-    "description": "Projektowanie elektroniki i oprogramowania systemów wbudowanych, prototypy, "
-                   "testy i produkcja małoseryjna oraz zdalne aktualizacje i monitoring. "
-                   "Jeden partner od pomysłu do gotowego produktu.",
-    "og_title": "Projektowanie elektroniki i systemów wbudowanych — AWT",
-    "og_description": "Projekt, prototyp, testy, produkcja i utrzymanie urządzeń "
-                      "elektronicznych — jeden wykonawca od koncepcji do gotowego produktu.",
+    "title": "Projektowanie i testowanie systemów wbudowanych — AWT, Polska",
+    "description": "Projektowanie elektroniki i oprogramowania dla mikrokontrolerów Nordic, STM32, "
+                   "Microchip i TI. Testy produkcyjne na własnym stanowisku. "
+                   "Prototypy i małe serie od jednej sztuki.",
+    "og_title": "Projektowanie i testowanie systemów wbudowanych — AWT",
+    "og_description": "Projektowanie elektroniki i oprogramowania oraz testy produkcyjne na własnym "
+                      "stanowisku. Prototypy i małe serie od jednej sztuki.",
 }
 
 

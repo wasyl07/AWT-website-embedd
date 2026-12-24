@@ -5,7 +5,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Electronics &amp; Firmware Design and Prototyping — AWT, Poland</title>
-  <meta name="description" content="Custom electronics and embedded firmware design, from a rough idea to a working prototype: PCB design, device software, connection to apps and the cloud. Design files and code are yours.">
+  <meta name="description" content="Schematics, PCB layout and firmware for Nordic, STM32, Microchip and TI microcontrollers. Working prototype typically in 8–10 weeks. Design files and source code are yours.">
   <meta name="color-scheme" content="light dark">
   <script>
     // set theme before first paint
@@ -21,7 +21,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="AWT">
   <meta property="og:title" content="Electronics &amp; Firmware Design and Prototyping — AWT, Poland">
-  <meta property="og:description" content="Custom electronics and embedded firmware design, from a rough idea to a working prototype: PCB design, device software, connection to apps and the cloud. Design files and code are yours.">
+  <meta property="og:description" content="Schematics, PCB layout and firmware for Nordic, STM32, Microchip and TI microcontrollers. Working prototype typically in 8–10 weeks. Design files and source code are yours.">
   <meta property="og:url" content="https://www.awt-embedded.com/services/electronics-design/">
   <meta property="og:image" content="https://www.awt-embedded.com/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -34,7 +34,7 @@
     "@context": "https://schema.org",
     "@type": "Service",
     "name": "Electronics and firmware design",
-    "description": "Custom electronics and embedded firmware design, from a rough idea to a working prototype: PCB design, device software, connection to apps and the cloud. Design files and code are yours.",
+    "description": "Schematics, PCB layout and firmware for Nordic, STM32, Microchip and TI microcontrollers. Working prototype typically in 8–10 weeks. Design files and source code are yours.",
     "url": "https://www.awt-embedded.com/services/electronics-design/",
     "serviceType": "Electronics and firmware design",
     "areaServed": "Europe",
@@ -96,10 +96,11 @@
         </span>
       </a>
       <nav class="nav" aria-label="Main">
-        <a href="../../#why">Why AWT</a>
-        <a href="../../#services">Services</a>
+        <a href="../../#ets">Testing</a>
+        <a href="../../#monitoring">Monitoring</a>
         <a href="../../#projects">Projects</a>
-        <a href="../../#process">How we work</a>
+        <a href="../../#services">Services</a>
+        <a href="../../#about">About</a>
         <a href="../../#faq">FAQ</a>
       </nav>
       <div class="topbar__tools">
@@ -124,9 +125,8 @@
           <a href="../../#services">Services</a> <span aria-hidden="true">/</span>
           <span aria-current="page">Electronics and firmware design</span>
         </nav>
-        <p class="kicker">Design and development</p>
-        <h1>Electronics and firmware design, from an idea to a working prototype.</h1>
-        <p class="lede">We design the circuit boards and the software that runs on them, and build prototypes you can test, show to investors or put in front of your first customers. You don&#x27;t need a technical specification to start — we help you write one.</p>
+        <h1>Electronics and firmware design</h1>
+        <p class="lede">We design circuit boards, write the firmware and build working prototypes. We work with Nordic, STM32, Microchip and TI microcontrollers.</p>
         <div class="hero__actions">
           <a class="btn btn--primary" href="../../#contact">Send an inquiry</a>
         </div>
@@ -136,16 +136,16 @@
     <section class="section">
       <div class="wrap detail">
         <div class="detail__body">
-          <p>Designing a device means getting many decisions right at once: which components to use, how the board is laid out, how the firmware behaves, how the device talks to phones, apps or the internet, and how it will later be <a href="../../services/electronics-production/">produced</a> and <a href="../../services/production-testing/">tested</a>. We handle all of these together, so the prototype is not just a demo but a sound starting point for production.</p>
-          <p>Already have an engineering team? We can join for the parts that need extra hands or specialist experience, working with your tools and processes.</p>
-          <p class="updated">Last updated: <time datetime="2026-11-05">5 November 2026</time></p>
+          <p>We design the board and the firmware together. Component choice, layout, power use and communication with phones, apps or the internet are settled in one project. We also plan for <a href="../../services/electronics-production/">production</a> and <a href="../../services/production-testing/">testing</a> from the start, for example by adding test points to the board.</p>
+          <p>If you already have an engineering team, we can take on a single task, such as the PCB layout or the firmware for an existing board, using your tools and processes.</p>
+          <p class="updated">Last updated: <time datetime="2026-12-24">24 December 2026</time></p>
         </div>
         <aside class="detail__side">
           <h2 class="detail__h">What you get</h2>
           <ul class="deliv">
               <li>Requirements and technical specification</li>
               <li>Electronics and PCB design</li>
-              <li>Embedded software (firmware)</li>
+              <li>Firmware for Nordic, STM32, Microchip and TI microcontrollers</li>
               <li>Connection to phones, apps and the cloud</li>
               <li>Working prototypes</li>
               <li>All design files, code and documentation handed over</li>
@@ -160,11 +160,10 @@
       </div>
     </section>
 
-    <section class="section section--alt">
+    <section class="section">
       <div class="wrap">
         <header class="section__head">
-          <p class="eyebrow">How it works</p>
-          <h2>From the first call to the result.</h2>
+          <h2>How it works</h2>
         </header>
         <ol class="steps">
           <li><h3>Requirements</h3><p>We work out together what the device must do, where it will be used and what it may cost to make.</p></li>
@@ -178,33 +177,30 @@
     <section class="section">
       <div class="wrap">
         <header class="section__head">
-          <p class="eyebrow">Related project</p>
+          <h2>Related projects</h2>
         </header>
         <div class="cases">
           <article class="case">
-            <p class="case__sector">Wearables</p>
             <h3>Wireless motion sensor</h3>
-            <p>A small battery-powered sensor that tracks movement and sends the data wirelessly to a base station, where it is shown on charts. It can receive software updates wirelessly.</p>
+            <p>A small battery-powered wearable sensor. It records movement and sends the data wirelessly to a base station, which shows it on charts. Its firmware can be updated wirelessly.</p>
           </article>
           <article class="case">
-            <p class="case__sector">Drones</p>
             <h3>Drone flight controller</h3>
-            <p>Custom electronics and software that let a drone fly and steer itself.</p>
+            <p>Custom electronics and firmware for autonomous flight and steering of a drone.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section section--alt">
+    <section class="section">
       <div class="wrap faq">
         <header class="section__head section__head--side">
-          <p class="eyebrow">FAQ</p>
           <h2>Common questions</h2>
         </header>
         <div class="faq__list">
           <details><summary>Do I need a technical specification?</summary><p>No. A sketch or a short description is enough. We turn it into clear requirements and a plan before anything is built.</p></details>
           <details><summary>Who owns the design?</summary><p>You do. All schematics, circuit board files, source code and documentation are handed over to you.</p></details>
-          <details><summary>How long does a prototype take?</summary><p>It depends on the device. After the first call you receive a written plan with stages, dates and a price for each stage.</p></details>
+          <details><summary>How long does a prototype take?</summary><p>Typically 8–10 weeks from accepting the proposal to a working prototype. You get exact dates with the written proposal.</p></details>
         </div>
       </div>
     </section>
@@ -212,15 +208,15 @@
     <section class="section">
       <div class="wrap cta">
         <div>
-          <h2>Tell us about your project.</h2>
-          <p class="section__intro">Describe the problem or product and where you are now — a rough description is fine. We reply within two working days, and the first call is free.</p>
+          <h2>Tell us about your project</h2>
+          <p class="section__intro">Describe the product or problem and the current stage of the project. We reply within two working days. The first call is free.</p>
           <div class="hero__actions">
             <a class="btn btn--primary" href="../../#contact">Send an inquiry</a>
             <span class="cta__alt">or write to <a href="mailto:adam@awt-embedded.com">adam@awt-embedded.com</a> · <a href="tel:+48669160010">+48 669 160 010</a></span>
           </div>
         </div>
         <nav class="related" aria-label="Other services">
-          <p class="eyebrow">Other services</p>
+          <h2 class="detail__h">Other services</h2>
           <ul>
           <li><a href="../../services/hardware-integration/">Sensor and module integration</a></li>
           <li><a href="../../services/production-testing/">Production testing</a></li>
@@ -237,7 +233,7 @@
     <div class="wrap footer__grid">
       <div class="footer__brand">
         <p class="footer__name">AWT</p>
-        <p>Electronic products end to end — from understanding your problem to devices working reliably for your customers.</p>
+        <p>Electronics and firmware design, production testing and small-series production.</p>
       </div>
       <div>
         <p class="footer__h">Services</p>

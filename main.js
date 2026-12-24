@@ -44,6 +44,7 @@
     const name = (fd.get("name") || "").toString().trim();
     const email = (fd.get("email") || "").toString().trim();
     const company = (fd.get("company") || "").toString().trim();
+    const message = (fd.get("message") || "").toString().trim();
     const needs = fd.getAll("need").join(", ");
 
     const checks = [
@@ -58,7 +59,7 @@
     if (!ok) { note.textContent = MSG[lang].missing; return; }
 
     const subject = `Quote request — ${company || name}${needs ? " (" + needs + ")" : ""}`;
-    const body = `Name: ${name}\nCompany: ${company || "-"}\nEmail: ${email}\nServices: ${needs || "-"}\n\n`;
+    const body = `Name: ${name}\nCompany: ${company || "-"}\nEmail: ${email}\nServices: ${needs || "-"}\n\n${message}\n`;
     window.location.href = `mailto:${EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     note.textContent = MSG[lang].opened;
   });

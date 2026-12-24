@@ -4,8 +4,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Projektowanie elektroniki i systemów wbudowanych — AWT, Polska</title>
-  <meta name="description" content="Projektowanie elektroniki i oprogramowania systemów wbudowanych, prototypy, testy i produkcja małoseryjna oraz zdalne aktualizacje i monitoring. Jeden partner od pomysłu do gotowego produktu.">
+  <title>Projektowanie i testowanie systemów wbudowanych — AWT, Polska</title>
+  <meta name="description" content="Projektowanie elektroniki i oprogramowania dla mikrokontrolerów Nordic, STM32, Microchip i TI. Testy produkcyjne na własnym stanowisku. Prototypy i małe serie od jednej sztuki.">
   <meta name="color-scheme" content="light dark">
   <script>
     // set theme before first paint
@@ -20,8 +20,8 @@
   <link rel="alternate" hreflang="x-default" href="https://www.awt-embedded.com/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="AWT">
-  <meta property="og:title" content="Projektowanie elektroniki i systemów wbudowanych — AWT">
-  <meta property="og:description" content="Projekt, prototyp, testy, produkcja i utrzymanie urządzeń elektronicznych — jeden wykonawca od koncepcji do gotowego produktu.">
+  <meta property="og:title" content="Projektowanie i testowanie systemów wbudowanych — AWT">
+  <meta property="og:description" content="Projektowanie elektroniki i oprogramowania oraz testy produkcyjne na własnym stanowisku. Prototypy i małe serie od jednej sztuki.">
   <meta property="og:url" content="https://www.awt-embedded.com/pl/">
   <meta property="og:image" content="https://www.awt-embedded.com/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -36,7 +36,7 @@
     "name": "AWT",
     "url": "https://www.awt-embedded.com/",
     "image": "https://www.awt-embedded.com/og-image.png",
-    "description": "Embedded electronics and firmware development: design, prototyping, testing, small-series production, remote updates and device monitoring.",
+    "description": "Embedded electronics and firmware design, and testing of complex embedded systems on our own test solution; plus prototyping, small-series production, remote updates and device monitoring.",
     "email": "adam@awt-embedded.com",
     "telephone": "+48669160010",
     "taxID": "5971762206",
@@ -64,10 +64,11 @@
         </span>
       </a>
       <nav class="nav" aria-label="Main">
-        <a href="#why" data-i18n="nav.why">Dlaczego AWT</a>
-        <a href="#services" data-i18n="nav.services">Usługi</a>
+        <a href="#ets" data-i18n="nav.ets">Testy</a>
+        <a href="#monitoring" data-i18n="nav.mon">Monitoring</a>
         <a href="#projects" data-i18n="nav.projects">Realizacje</a>
-        <a href="#process" data-i18n="nav.process">Współpraca</a>
+        <a href="#services" data-i18n="nav.services">Usługi</a>
+        <a href="#about" data-i18n="nav.about">O firmie</a>
         <a href="#faq" data-i18n="nav.faq">FAQ</a>
       </nav>
       <div class="topbar__tools">
@@ -87,42 +88,23 @@
   <main id="main">
     <!-- HERO -->
     <section class="hero" id="top">
-      <div class="wrap hero__grid">
-        <div class="hero__copy">
-          <p class="kicker" data-i18n="hero.kicker">Projektowanie elektroniki i oprogramowania urządzeń · Polska</p>
-          <h1 data-i18n="hero.title">Projektujemy, produkujemy i utrzymujemy urządzenia elektroniczne.</h1>
-          <p class="lede" data-i18n="hero.lede">Realizujemy projekty urządzeń elektronicznych kompleksowo: analiza wymagań, projekt, prototyp, testy i produkcja, a po wdrożeniu — zdalne aktualizacje i monitoring. Jeden wykonawca odpowiada za cały proces.</p>
-          <div class="hero__actions">
-            <a class="btn btn--primary" href="#contact" data-i18n="hero.cta">Skontaktuj się z nami</a>
-            <a class="btn btn--line" href="#why" data-i18n="hero.cta2">Więcej informacji</a>
-          </div>
+      <div class="wrap">
+        <h1 data-i18n="hero.title">Projektowanie elektroniki i oprogramowania. Testy produkcyjne na własnym stanowisku.</h1>
+        <p class="lede" data-i18n="hero.lede">Projektujemy płytki drukowane i oprogramowanie dla mikrokontrolerów Nordic, STM32, Microchip i TI. Wykonujemy prototypy i małe serie już od jednej sztuki. Każde urządzenie testujemy przed wysyłką. W razie potrzeby zdalnie monitorujemy i aktualizujemy urządzenia z własnych serwerów.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#contact" data-i18n="hero.cta">Skontaktuj się z nami</a>
+          <a class="btn btn--line" href="#ets" data-i18n="hero.cta2">Nasze stanowisko testowe</a>
         </div>
-
-        <nav class="lifecycle" aria-label="End-to-end journey">
-          <p class="lifecycle__title" data-i18n="lc.title">Pełny cykl realizacji</p>
-          <ol>
-            <li><a href="#process"><span class="lc__no">01</span><span class="lc__name" data-i18n="lc.1">Analiza wymagań</span><span class="lc__desc" data-i18n="lc.1d">Definicja wymagań i założeń</span></a></li>
-            <li><a href="#svc-dev"><span class="lc__no">02</span><span class="lc__name" data-i18n="lc.2">Projekt</span><span class="lc__desc" data-i18n="lc.2d">Architektura i koncepcja urządzenia</span></a></li>
-            <li><a href="#svc-dev"><span class="lc__no">03</span><span class="lc__name" data-i18n="lc.3">Prototyp</span><span class="lc__desc" data-i18n="lc.3d">Działający model do weryfikacji</span></a></li>
-            <li><a href="#svc-test"><span class="lc__no">04</span><span class="lc__name" data-i18n="lc.4">Testy</span><span class="lc__desc" data-i18n="lc.4d">Kontrola każdego egzemplarza przed wysyłką</span></a></li>
-            <li><a href="#svc-prod"><span class="lc__no">05</span><span class="lc__name" data-i18n="lc.5">Produkcja</span><span class="lc__desc" data-i18n="lc.5d">Urządzenia gotowe do wdrożenia</span></a></li>
-            <li><a href="#svc-ota"><span class="lc__no">06</span><span class="lc__name" data-i18n="lc.6">Utrzymanie</span><span class="lc__desc" data-i18n="lc.6d">Zdalne aktualizacje i monitoring</span></a></li>
-          </ol>
-        </nav>
+        <ul class="facts">
+          <li data-i18n="fact.exp">5 lat doświadczenia</li>
+          <li data-i18n="fact.proto">Prototyp zwykle w 8–10 tygodni</li>
+          <li data-i18n="fact.batch">Serie od 1 sztuki</li>
+          <li data-i18n="fact.srv">Własne serwery telemetrii i OTA</li>
+        </ul>
       </div>
     </section>
 
-    <!-- COMMITMENTS STRIP -->
-    <section class="strip" aria-label="Commitments">
-      <div class="wrap strip__grid">
-        <div><p class="strip__h" data-i18n="c1.h">Pełne prawa do projektu</p><p data-i18n="c1.p">Kod źródłowy i dokumentacja są własnością klienta.</p></div>
-        <div><p class="strip__h" data-i18n="c2.h">Spójny system</p><p data-i18n="c2.p">Elektronika, oprogramowanie, aplikacje i usługi sieciowe projektowane łącznie.</p></div>
-        <div><p class="strip__h" data-i18n="c3.h">Udokumentowana jakość</p><p data-i18n="c3.p">Każdy egzemplarz przetestowany, każdy wynik zarejestrowany.</p></div>
-        <div><p class="strip__h" data-i18n="c4.h">Wsparcie po wdrożeniu</p><p data-i18n="c4.p">Aktualizacje i utrzymanie w ramach odrębnej usługi.</p></div>
-      </div>
-    </section>
-
-    <!-- TRUSTED BY -->
+    <!-- CLIENTS -->
     <section class="trusted" aria-labelledby="trusted-h">
       <div class="wrap trusted__inner">
         <p class="trusted__h" id="trusted-h" data-i18n="trusted.h">Nasi klienci</p>
@@ -133,218 +115,122 @@
       </div>
     </section>
 
-    <!-- WHY -->
-    <section class="section" id="why">
-      <div class="wrap">
-        <header class="section__head">
-          <p class="eyebrow" data-i18n="why.eyebrow">Dlaczego AWT</p>
-          <h2 data-i18n="why.title">Upraszczamy realizację urządzeń elektronicznych.</h2>
-          <p class="section__intro" data-i18n="why.intro">Typowe problemy przy tworzeniu własnego urządzenia i nasze rozwiązania.</p>
-        </header>
-        <div class="pains">
-          <article class="pain"><h3 data-i18n="w1.h">Brak zespołu inżynierskiego</h3><p data-i18n="w1.p">Prowadzimy projekt od koncepcji do działającego urządzenia. Specyfikacja techniczna nie jest wymagana — opracowujemy ją wspólnie z klientem.</p></article>
-          <article class="pain"><h3 data-i18n="w2.h">Wielu dostawców do koordynowania</h3><p data-i18n="w2.p">Projekt, prototyp, testy, produkcja i wsparcie u jednego wykonawcy. Jedna osoba kontaktowa i pełna odpowiedzialność za wynik.</p></article>
-          <article class="pain"><h3 data-i18n="w3.h">Ryzyko wadliwych egzemplarzy</h3><p data-i18n="w3.p">Każdy egzemplarz jest testowany przed wysyłką, a wynik archiwizowany.</p></article>
-          <article class="pain"><h3 data-i18n="w4.h">Kosztowne poprawki po sprzedaży</h3><p data-i18n="w4.p">Zdalne aktualizacje usuwają błędy i dodają funkcje w urządzeniach pracujących u klientów — bez wycofań z rynku i wizyt serwisowych.</p></article>
-          <article class="pain"><h3 data-i18n="w5.h">Brak danych o pracy urządzeń</h3><p data-i18n="w5.p">Dane bieżące i powiadomienia pozwalają wykryć problem przed zgłoszeniem przez klienta.</p></article>
-          <article class="pain"><h3 data-i18n="w6.h">Uzależnienie od jednego dostawcy</h3><p data-i18n="w6.p">Przekazujemy pełną dokumentację i kod źródłowy. Projekt można kontynuować z dowolnym wykonawcą.</p></article>
+    <!-- TEST STATION -->
+    <section class="section" id="ets">
+      <div class="wrap split">
+        <h2 data-i18n="ets.title">ETS, własne stanowisko testowe</h2>
+        <div class="prose">
+          <p data-i18n="ets.p1">ETS automatycznie testuje elektronikę. Przygotowuje egzemplarz, wykonuje sekwencję testów i podaje wynik pozytywny lub negatywny. Elektronikę, oprogramowanie wbudowane i aplikację PC opracowaliśmy samodzielnie.</p>
+          <p data-i18n="ets.p2">Na stanowisku testujemy produkty klientów w trakcie produkcji, w tym płytki innych producentów. Dla każdego produktu przygotowujemy osobny zestaw testowy i sprawdzamy go na próbnych egzemplarzach, także celowo wadliwych.</p>
+          <p data-i18n="ets.p3">Klient otrzymuje zapisany wynik dla każdego egzemplarza. Jeśli urządzenie wróci z reklamacją, można sprawdzić jego wynik sprzed wysyłki.</p>
+          <p class="more"><a href="uslugi/testowanie-elektroniki/" data-i18n="ets.more">Przebieg testów produkcyjnych</a></p>
         </div>
       </div>
     </section>
 
-    <!-- SERVICES -->
-    <section class="section section--alt" id="services">
-      <div class="wrap">
-        <header class="section__head">
-          <p class="eyebrow" data-i18n="services.eyebrow">Usługi</p>
-          <h2 data-i18n="services.title">Zakres usług.</h2>
-          <p class="section__intro" data-i18n="services.intro">Kompleksowa realizacja lub wsparcie na wybranym etapie — każda usługa jest dostępna osobno. Elektronikę, oprogramowanie i usługi sieciowe prowadzi jeden zespół, co zapewnia ich spójność od początku projektu.</p>
-        </header>
-
-        <div class="services">
-          <article class="service" id="svc-dev">
-            <p class="service__no">01</p>
-            <div>
-              <h3 data-i18n="s1.title">Projektowanie i rozwój</h3>
-              <p class="service__pitch" data-i18n="s1.pitch">Od koncepcji do działającego urządzenia.</p>
-              <p data-i18n="s1.text">Projektujemy elektronikę i oprogramowanie urządzeń oraz budujemy prototypy do testów, prezentacji dla inwestorów i pierwszych wdrożeń. Wspieramy również istniejące zespoły inżynierskie w wybranych zadaniach.</p>
-              <p class="service__more"><a href="uslugi/projektowanie-elektroniki/" data-i18n="s1.more">Więcej o projektowaniu elektroniki</a></p>
-            </div>
-            <ul class="deliv">
-              <li data-i18n="s1.t1">Od koncepcji do prototypu</li>
-              <li data-i18n="s1.t2">Projektowanie elektroniki</li>
-              <li data-i18n="s1.t3">Oprogramowanie wbudowane</li>
-              <li data-i18n="s1.t4">Komunikacja z aplikacjami mobilnymi i chmurą</li>
-              <li data-i18n="s1.t5">Wsparcie zespołów inżynierskich</li>
-            </ul>
-          </article>
-
-          <article class="service" id="svc-drv">
-            <p class="service__no">02</p>
-            <div>
-              <h3 data-i18n="s6.title">Integracja podzespołów</h3>
-              <p class="service__pitch" data-i18n="s6.pitch">Spójna współpraca wszystkich elementów urządzenia.</p>
-              <p data-i18n="s6.text">Integrujemy czujniki, wyświetlacze i moduły komunikacji bezprzewodowej. W zależności od kosztów i terminu opracowujemy rozwiązanie dedykowane lub wdrażamy sprawdzone rozwiązanie gotowe.</p>
-              <p class="service__more"><a href="uslugi/integracja-podzespolow/" data-i18n="s6.more">Więcej o integracji podzespołów</a></p>
-              <div class="options">
-                <div><p class="options__h" data-i18n="s6.o1">Rozwiązanie dedykowane</p><p data-i18n="s6.o1d">Dopasowane do konkretnego sprzętu, z pełnymi prawami do kodu po stronie klienta.</p></div>
-                <div><p class="options__h" data-i18n="s6.o2">Rozwiązanie gotowe</p><p data-i18n="s6.o2d">Dobór, zakup i wdrożenie istniejącego rozwiązania — szybciej i taniej.</p></div>
-              </div>
-            </div>
-            <ul class="deliv">
-              <li data-i18n="s6.t1">Czujniki, wyświetlacze, komunikacja bezprzewodowa</li>
-              <li data-i18n="s6.t2">Pełna dokumentacja</li>
-              <li data-i18n="s6.t3">Weryfikacja na docelowym sprzęcie</li>
-            </ul>
-          </article>
-
-          <article class="service" id="svc-test">
-            <p class="service__no">03</p>
-            <div>
-              <h3 data-i18n="s2.title">Testy</h3>
-              <p class="service__pitch" data-i18n="s2.pitch">Wykrywanie wad przed wysyłką.</p>
-              <p data-i18n="s2.text">Testujemy każdy egzemplarz na stanowisku przygotowanym dla danego produktu, również elektronikę wyprodukowaną przez inne zakłady. Wynik każdego testu jest rejestrowany.</p>
-              <p class="service__more"><a href="uslugi/testowanie-elektroniki/" data-i18n="s2.more">Więcej o testach produkcyjnych</a></p>
-            </div>
-            <ul class="deliv">
-              <li data-i18n="s2.t1">Kontrola każdego egzemplarza</li>
-              <li data-i18n="s2.t2">Dedykowane stanowisko testowe</li>
-              <li data-i18n="s2.t3">Elektronika dowolnego producenta</li>
-              <li data-i18n="s2.t4">Rejestr wyników testów</li>
-              <li data-i18n="s2.t5">Testy trwałościowe</li>
-            </ul>
-          </article>
-
-          <article class="service" id="svc-prod">
-            <p class="service__no">04</p>
-            <div>
-              <h3 data-i18n="s5.title">Produkcja</h3>
-              <p class="service__pitch" data-i18n="s5.pitch">Od prototypu do serii produkcyjnej.</p>
-              <p data-i18n="s5.text">Produkcja małych i średnich serii: zaopatrzenie w komponenty, montaż elektroniki, programowanie i testy końcowe. Dostarczamy urządzenia gotowe do montażu w produkcie końcowym.</p>
-              <p class="service__more"><a href="uslugi/produkcja-elektroniki/" data-i18n="s5.more">Więcej o produkcji elektroniki</a></p>
-            </div>
-            <ul class="deliv">
-              <li data-i18n="s5.t1">Zaopatrzenie w komponenty</li>
-              <li data-i18n="s5.t2">Montaż i programowanie</li>
-              <li data-i18n="s5.t3">Serie małe i średnie</li>
-              <li data-i18n="s5.t4">Dostawa gotowa do użycia</li>
-            </ul>
-          </article>
-
-          <article class="service" id="svc-ota">
-            <p class="service__no">05</p>
-            <div>
-              <h3 data-i18n="s3.title">Zdalne aktualizacje</h3>
-              <p class="service__pitch" data-i18n="s3.pitch">Rozwój urządzeń po sprzedaży.</p>
-              <p data-i18n="s3.text">Usuwanie błędów i wprowadzanie nowych funkcji w urządzeniach pracujących u klientów, bez wycofań i wizyt serwisowych. Aktualizacje są zabezpieczone, wdrażane etapami i automatycznie wycofywane w razie błędu. Infrastrukturę utrzymujemy po naszej stronie.</p>
-              <p class="service__more"><a href="uslugi/aktualizacje-ota/" data-i18n="s3.more">Więcej o zdalnych aktualizacjach (OTA)</a></p>
-            </div>
-            <ul class="deliv">
-              <li data-i18n="s3.t1">Bez wycofań i wizyt serwisowych</li>
-              <li data-i18n="s3.t2">Zabezpieczone aktualizacje</li>
-              <li data-i18n="s3.t3">Wdrażanie etapowe</li>
-              <li data-i18n="s3.t4">Automatyczne wycofanie aktualizacji</li>
-              <li data-i18n="s3.t5">Utrzymanie infrastruktury po naszej stronie</li>
-            </ul>
-          </article>
-
-          <article class="service" id="svc-tel">
-            <p class="service__no">06</p>
-            <div>
-              <h3 data-i18n="s4.title">Monitoring urządzeń</h3>
-              <p class="service__pitch" data-i18n="s4.pitch">Bieżący stan wszystkich urządzeń.</p>
-              <p data-i18n="s4.text">Stan urządzeń w jednym panelu, z powiadomieniami o zdarzeniach wymagających reakcji. Widoki dla działu technicznego, serwisu lub klientów końcowych.</p>
-              <p class="service__more"><a href="uslugi/monitoring-urzadzen/" data-i18n="s4.more">Więcej o monitoringu urządzeń</a></p>
-            </div>
-            <ul class="deliv">
-              <li data-i18n="s4.t1">Wszystkie urządzenia w jednym panelu</li>
-              <li data-i18n="s4.t2">Powiadomienia przed zgłoszeniem klienta</li>
-              <li data-i18n="s4.t3">Widoki dla zespołu i klientów</li>
-              <li data-i18n="s4.t4">Utrzymanie po naszej stronie</li>
-            </ul>
-          </article>
+    <!-- MONITORING -->
+    <section class="section" id="monitoring">
+      <div class="wrap split">
+        <h2 data-i18n="mon.title">Monitoring urządzeń na własnych serwerach</h2>
+        <div class="prose">
+          <p data-i18n="mon.p1">Zdalna telemetria i aktualizacje oprogramowania (OTA) działają na sprzęcie serwerowym, który jest naszą własnością i który sami utrzymujemy. Urządzenia przesyłają swój stan i pomiary, które są widoczne w jednym panelu. W przypadku usterki, nietypowego odczytu lub braku komunikacji wysyłane jest powiadomienie.</p>
+          <p data-i18n="mon.p2">Gdy oprogramowanie wymaga poprawki, wysyłamy aktualizację z tych samych serwerów. Trafia ona najpierw do kilku urządzeń, a następnie do pozostałych.</p>
+          <p data-i18n="mon.p3">Usługa jest opcjonalna. Klient nie musi uruchamiać ani utrzymywać własnych serwerów.</p>
+          <p class="more"><a href="uslugi/monitoring-urzadzen/" data-i18n="mon.more">Więcej o monitoringu urządzeń</a></p>
         </div>
       </div>
     </section>
 
     <!-- PROJECTS -->
     <section class="section" id="projects">
-      <div class="wrap">
-        <header class="section__head">
-          <p class="eyebrow" data-i18n="work.eyebrow">Realizacje</p>
-          <h2 data-i18n="work.title">Wybrane projekty.</h2>
-        </header>
-
-        <div class="cases">
-          <article class="case case--feature">
-            <div class="case__meta">
-              <p class="case__sector" data-i18n="p1.kind">Produkt własny · Stanowisko testowe</p>
-              <h3 data-i18n="p1.title">ETS — stanowisko do testów automatycznych</h3>
-            </div>
-            <div class="case__body">
-              <p data-i18n="p1.text">Urządzenie do automatycznej kontroli elektroniki: przygotowuje egzemplarz, wykonuje sekwencję testów i raportuje wynik. Stosowane w testach produkcyjnych dla klientów oraz przy weryfikacji nowych urządzeń.</p>
-              <dl class="case__facts">
-                <div><dt data-i18n="f.scope">Zakres</dt><dd data-i18n="p1.scope">Elektronika, oprogramowanie wbudowane, aplikacja PC</dd></div>
-                <div><dt data-i18n="f.use">Zastosowanie</dt><dd data-i18n="p1.use">Szybkie i powtarzalne testy produkcyjne</dd></div>
-              </dl>
-              <p class="case__links"><a href="uslugi/testowanie-elektroniki/" data-i18n="svc.s2">Testy produkcyjne</a> · <a href="uslugi/produkcja-elektroniki/" data-i18n="svc.s5">Produkcja małoseryjna</a></p>
-            </div>
-          </article>
-
-          <article class="case">
-            <p class="case__sector" data-i18n="p2.kind">Urządzenia noszone</p>
+      <div class="wrap split">
+        <h2 data-i18n="work.title">Realizacje</h2>
+        <div class="rows">
+          <article class="row">
             <h3 data-i18n="p2.title">Bezprzewodowy czujnik ruchu</h3>
-            <p data-i18n="p2.text">Miniaturowy czujnik zasilany bateryjnie. Rejestruje ruch i przesyła dane bezprzewodowo do stacji bazowej, która prezentuje je na wykresach. Obsługuje bezprzewodowe aktualizacje oprogramowania.</p>
-            <p class="case__links"><a href="uslugi/projektowanie-elektroniki/" data-i18n="svc.s1">Projektowanie elektroniki i oprogramowania</a> · <a href="uslugi/integracja-podzespolow/" data-i18n="svc.s6">Integracja podzespołów</a> · <a href="uslugi/aktualizacje-ota/" data-i18n="svc.s3">Zdalne aktualizacje (OTA)</a></p>
+            <div>
+              <p data-i18n="p2.text">Niewielki czujnik noszony, zasilany bateryjnie. Rejestruje ruch i przesyła dane bezprzewodowo do stacji bazowej, która prezentuje je na wykresach. Oprogramowanie czujnika można aktualizować bezprzewodowo.</p>
+              <p class="row__links"><a href="uslugi/projektowanie-elektroniki/" data-i18n="svc.s1">Projektowanie elektroniki i oprogramowania</a> · <a href="uslugi/aktualizacje-ota/" data-i18n="svc.s3">Zdalne aktualizacje (OTA)</a></p>
+            </div>
           </article>
-
-          <article class="case">
-            <p class="case__sector" data-i18n="p3.kind">Drony</p>
-            <h3 data-i18n="p3.title">Kontroler lotu</h3>
-            <p data-i18n="p3.text">Dedykowana elektronika i oprogramowanie do autonomicznego lotu i sterowania dronem.</p>
-            <p class="case__links"><a href="uslugi/projektowanie-elektroniki/" data-i18n="svc.s1">Projektowanie elektroniki i oprogramowania</a></p>
+          <article class="row">
+            <h3 data-i18n="p3.title">Kontroler lotu drona</h3>
+            <div>
+              <p data-i18n="p3.text">Dedykowana elektronika i oprogramowanie do autonomicznego lotu i sterowania dronem.</p>
+              <p class="row__links"><a href="uslugi/projektowanie-elektroniki/" data-i18n="svc.s1">Projektowanie elektroniki i oprogramowania</a></p>
+            </div>
           </article>
-
-
-          <article class="case">
-            <p class="case__sector" data-i18n="p5.kind">Automatyka przemysłowa</p>
+          <article class="row">
             <h3 data-i18n="p5.title">Monitoring stanu maszyn</h3>
-            <p data-i18n="p5.text">System nadzoru maszyn przemysłowych: wczesne wykrywanie usterek i weryfikacja zmian oprogramowania przed wdrożeniem na linii produkcyjnej.</p>
-            <p class="case__links"><a href="uslugi/monitoring-urzadzen/" data-i18n="svc.s4">Monitoring urządzeń</a></p>
+            <div>
+              <p data-i18n="p5.text">System dla maszyn produkcyjnych. Wcześnie wykrywa usterki i weryfikuje zmiany oprogramowania przed wdrożeniem na linii produkcyjnej.</p>
+              <p class="row__links"><a href="uslugi/monitoring-urzadzen/" data-i18n="svc.s4">Monitoring urządzeń</a></p>
+            </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- PROCESS -->
-    <section class="section section--alt" id="process">
-      <div class="wrap">
-        <header class="section__head">
-          <p class="eyebrow" data-i18n="process.eyebrow">Współpraca</p>
-          <h2 data-i18n="process.title">Przebieg współpracy.</h2>
-        </header>
-        <ol class="steps">
-          <li><h3 data-i18n="st1.title">Bezpłatna konsultacja</h3><p data-i18n="st1.text">Wystarczy opis problemu. Specyfikacja techniczna nie jest wymagana.</p></li>
-          <li><h3 data-i18n="st2.title">Oferta</h3><p data-i18n="st2.text">Pisemny plan z etapami, harmonogramem i wyceną. Koszt jest znany przed rozpoczęciem prac.</p></li>
-          <li><h3 data-i18n="st3.title">Raportowanie postępu</h3><p data-i18n="st3.text">Regularne raporty i działający rezultat po każdym etapie.</p></li>
-          <li><h3 data-i18n="st4.title">Przekazanie i wsparcie</h3><p data-i18n="st4.text">Przekazujemy projekty, kod źródłowy i dokumentację. Oferujemy dalsze utrzymanie i aktualizacje urządzeń.</p></li>
-        </ol>
+    <!-- SERVICES -->
+    <section class="section" id="services">
+      <div class="wrap split">
+        <div>
+          <h2 data-i18n="services.title">Usługi</h2>
+          <p class="section__intro" data-i18n="services.intro">Każda usługa jest dostępna osobno lub w ramach kompletnego projektu.</p>
+        </div>
+        <div class="rows">
+          <article class="row">
+            <h3><a href="uslugi/projektowanie-elektroniki/" data-i18n="svc.s1">Projektowanie elektroniki i oprogramowania</a></h3>
+            <p data-i18n="s1.text">Schematy, projekt PCB, oprogramowanie i działające prototypy. Realizujemy również pojedyncze zadania dla istniejących zespołów inżynierskich.</p>
+          </article>
+          <article class="row">
+            <h3><a href="uslugi/integracja-podzespolow/" data-i18n="svc.s6">Integracja podzespołów</a></h3>
+            <p data-i18n="s6.text">Sterowniki i kod integrujący dla czujników, wyświetlaczy i modułów bezprzewodowych, weryfikowane na urządzeniu klienta.</p>
+          </article>
+          <article class="row">
+            <h3><a href="uslugi/testowanie-elektroniki/" data-i18n="svc.s2">Testy produkcyjne</a></h3>
+            <p data-i18n="s2.text">Zestawy testowe dla danego produktu i kontrola każdego egzemplarza. Wykonujemy również testy trwałościowe.</p>
+          </article>
+          <article class="row">
+            <h3><a href="uslugi/produkcja-elektroniki/" data-i18n="svc.s5">Produkcja małoseryjna</a></h3>
+            <p data-i18n="s5.text">Zaopatrzenie w komponenty, montaż, programowanie i testy końcowe, od jednej sztuki do średnich serii.</p>
+          </article>
+          <article class="row">
+            <h3><a href="uslugi/aktualizacje-ota/" data-i18n="svc.s3">Zdalne aktualizacje (OTA)</a></h3>
+            <p data-i18n="s3.text">Aktualizacje oprogramowania urządzeń pracujących u klientów, wdrażane etapami i automatycznie wycofywane w razie błędu.</p>
+          </article>
+          <article class="row">
+            <h3><a href="uslugi/monitoring-urzadzen/" data-i18n="svc.s4">Monitoring urządzeń</a></h3>
+            <p data-i18n="s4.text">Stan wszystkich urządzeń w jednym panelu, z powiadomieniami o usterkach, nietypowych odczytach i braku komunikacji.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="wrap split">
+        <h2 data-i18n="about.title">O firmie</h2>
+        <div class="prose">
+          <p data-i18n="about.p1">Firma ma siedzibę w Barlinku. Współpracujemy z klientami z całej Europy, w języku polskim i angielskim. Mamy 5 lat doświadczenia w projektowaniu elektroniki i oprogramowania wbudowanego.</p>
+          <p data-i18n="about.p2">Projektowaniem, programowaniem i testami zajmuje się ten sam zespół. Problem wykryty w testach usuwają osoby, które zaprojektowały płytkę i napisały kod.</p>
+        </div>
       </div>
     </section>
 
     <!-- FAQ -->
     <section class="section" id="faq">
-      <div class="wrap faq">
-        <header class="section__head section__head--side">
-          <p class="eyebrow" data-i18n="faq.eyebrow">FAQ</p>
-          <h2 data-i18n="faq.title">Najczęstsze pytania.</h2>
-        </header>
+      <div class="wrap split">
+        <h2 data-i18n="faq.title">Najczęstsze pytania</h2>
         <div class="faq__list">
-          <details><summary data-i18n="q1">Czy wystarczy sam pomysł?</summary><p data-i18n="a1">Tak. Na jego podstawie opracowujemy wymagania i plan realizacji.</p></details>
+          <details><summary data-i18n="q1">Czy potrzebna jest specyfikacja techniczna?</summary><p data-i18n="a1">Nie. Wystarczy krótki opis lub szkic. Wymagania opracowujemy wspólnie z klientem przed rozpoczęciem projektowania.</p></details>
+          <details><summary data-i18n="q6">Jak przebiega współpraca?</summary><p data-i18n="a6">Po bezpłatnej pierwszej rozmowie przedstawiamy pisemną ofertę z etapami, terminami i cenami. Każdy etap kończy się rezultatem, który można sprawdzić. Na koniec przekazujemy pliki projektowe, kod źródłowy i dokumentację.</p></details>
+          <details><summary data-i18n="q7">Ile trwa wykonanie prototypu?</summary><p data-i18n="a7">Zwykle 8–10 tygodni od przyjęcia oferty do działającego prototypu. Dokładne terminy podajemy w pisemnej ofercie.</p></details>
+          <details><summary data-i18n="q8">Jaka jest najmniejsza seria?</summary><p data-i18n="a8">Jedna sztuka.</p></details>
+          <details><summary data-i18n="q4">Jak ustalana jest cena?</summary><p data-i18n="a4">Podajemy cenę stałą za każdy etap lub rozliczamy godziny pracy, jeśli zakres nie jest jeszcze określony.</p></details>
+          <details><summary data-i18n="q3">Do kogo należy projekt?</summary><p data-i18n="a3">Do klienta, wraz ze schematami, plikami PCB, kodem źródłowym i dokumentacją.</p></details>
           <details><summary data-i18n="q2">Czy możliwe jest dołączenie do trwającego projektu?</summary><p data-i18n="a2">Tak. Wspieramy zespół w wybranych zadaniach lub przejmujemy pozostały zakres prac.</p></details>
-          <details><summary data-i18n="q3">Do kogo należą wyniki prac?</summary><p data-i18n="a3">Do klienta. Przekazujemy pełny kod źródłowy, projekty i dokumentację.</p></details>
-          <details><summary data-i18n="q4">Jak ustalana jest cena?</summary><p data-i18n="a4">Po wstępnej rozmowie przygotowujemy pisemną ofertę: cenę stałą za każdy etap lub rozliczenie godzinowe, jeśli zakres nie jest jeszcze określony.</p></details>
-          <details><summary data-i18n="q5">Jakie wsparcie oferujecie po wprowadzeniu produktu na rynek?</summary><p data-i18n="a5">Obsługę zdalnych aktualizacji i monitoringu oraz dalszy rozwój oprogramowania urządzenia.</p></details>
+          <details><summary data-i18n="q5">Co po wprowadzeniu produktu na rynek?</summary><p data-i18n="a5">W razie potrzeby monitorujemy i aktualizujemy urządzenia z własnych serwerów. Możemy również dalej rozwijać oprogramowanie.</p></details>
         </div>
       </div>
     </section>
@@ -353,14 +239,13 @@
     <section class="section section--alt" id="contact">
       <div class="wrap contact">
         <div class="contact__intro">
-          <p class="eyebrow" data-i18n="contact.eyebrow">Kontakt</p>
-          <h2 data-i18n="contact.title">Zapytanie ofertowe.</h2>
-          <p class="section__intro" data-i18n="contact.text">Prosimy o krótki opis produktu lub problemu oraz obecnego etapu projektu. Odpowiadamy w ciągu dwóch dni roboczych. Pierwsza konsultacja jest bezpłatna.</p>
+          <h2 data-i18n="contact.title">Prosimy o opis projektu</h2>
+          <p class="section__intro" data-i18n="contact.text">Prosimy o opis produktu lub problemu oraz obecnego etapu projektu. Odpowiadamy w ciągu dwóch dni roboczych. Pierwsza rozmowa jest bezpłatna.</p>
 
           <dl class="details">
             <div><dt data-i18n="contact.email">E-mail</dt><dd><a href="mailto:adam@awt-embedded.com">adam@awt-embedded.com</a></dd></div>
             <div><dt data-i18n="contact.phone">Telefon</dt><dd><a href="tel:+48669160010">+48 669 160 010</a></dd></div>
-            <div><dt data-i18n="contact.loc">Obszar działania</dt><dd data-i18n="contact.locv">Cała Europa</dd></div>
+            <div><dt data-i18n="contact.loc">Lokalizacja</dt><dd data-i18n="contact.locv">Barlinek. Klienci z całej Europy</dd></div>
             <div><dt data-i18n="contact.langs">Języki</dt><dd data-i18n="contact.langsv">polski, angielski</dd></div>
           </dl>
         </div>
@@ -380,12 +265,16 @@
             <label for="f-email" data-i18n="form.email">E-mail</label>
             <input id="f-email" name="email" type="email" autocomplete="email" required>
           </div>
+          <div class="field">
+            <label for="f-message" data-i18n="form.message">Opis projektu</label>
+            <textarea id="f-message" name="message" rows="6" maxlength="1500"></textarea>
+          </div>
           <fieldset class="field">
             <legend data-i18n="form.need">Zakres współpracy</legend>
             <div class="chips">
-              <label><input type="checkbox" name="need" value="Whole product, end to end"><span data-i18n="form.c0">Kompleksowa realizacja</span></label>
+              <label><input type="checkbox" name="need" value="Complete project"><span data-i18n="form.c0">Kompleksowa realizacja</span></label>
               <label><input type="checkbox" name="need" value="Design and development"><span data-i18n="form.c1">Projektowanie i rozwój</span></label>
-              <label><input type="checkbox" name="need" value="Making parts work together"><span data-i18n="form.c6">Integracja podzespołów</span></label>
+              <label><input type="checkbox" name="need" value="Sensor and module integration"><span data-i18n="form.c6">Integracja podzespołów</span></label>
               <label><input type="checkbox" name="need" value="Testing"><span data-i18n="form.c2">Testy</span></label>
               <label><input type="checkbox" name="need" value="Production"><span data-i18n="form.c5">Produkcja</span></label>
               <label><input type="checkbox" name="need" value="Remote updates"><span data-i18n="form.c3">Zdalne aktualizacje</span></label>
@@ -405,21 +294,21 @@
     <div class="wrap footer__grid">
       <div class="footer__brand">
         <p class="footer__name">AWT</p>
-        <p data-i18n="footer.about">Kompleksowa realizacja urządzeń elektronicznych — od analizy wymagań po utrzymanie u klientów.</p>
+        <p data-i18n="footer.about">Projektowanie elektroniki i oprogramowania, testy produkcyjne i produkcja małoseryjna.</p>
       </div>
       <div>
-        <p class="footer__h" data-i18n="services.eyebrow">Usługi</p>
+        <p class="footer__h" data-i18n="nav.services">Usługi</p>
         <ul>
-          <li><a href="uslugi/projektowanie-elektroniki/" data-i18n="s1.title">Projektowanie i rozwój</a></li>
-          <li><a href="uslugi/integracja-podzespolow/" data-i18n="s6.title">Integracja podzespołów</a></li>
-          <li><a href="uslugi/testowanie-elektroniki/" data-i18n="s2.title">Testy</a></li>
-          <li><a href="uslugi/produkcja-elektroniki/" data-i18n="s5.title">Produkcja</a></li>
-          <li><a href="uslugi/aktualizacje-ota/" data-i18n="s3.title">Zdalne aktualizacje</a></li>
-          <li><a href="uslugi/monitoring-urzadzen/" data-i18n="s4.title">Monitoring urządzeń</a></li>
+          <li><a href="uslugi/projektowanie-elektroniki/" data-i18n="svc.s1">Projektowanie elektroniki i oprogramowania</a></li>
+          <li><a href="uslugi/integracja-podzespolow/" data-i18n="svc.s6">Integracja podzespołów</a></li>
+          <li><a href="uslugi/testowanie-elektroniki/" data-i18n="svc.s2">Testy produkcyjne</a></li>
+          <li><a href="uslugi/produkcja-elektroniki/" data-i18n="svc.s5">Produkcja małoseryjna</a></li>
+          <li><a href="uslugi/aktualizacje-ota/" data-i18n="svc.s3">Zdalne aktualizacje (OTA)</a></li>
+          <li><a href="uslugi/monitoring-urzadzen/" data-i18n="svc.s4">Monitoring urządzeń</a></li>
         </ul>
       </div>
       <div>
-        <p class="footer__h" data-i18n="contact.eyebrow">Kontakt</p>
+        <p class="footer__h" data-i18n="footer.contact">Kontakt</p>
         <ul>
           <li><a href="mailto:adam@awt-embedded.com">adam@awt-embedded.com</a></li>
           <li><a href="tel:+48669160010">+48 669 160 010</a></li>

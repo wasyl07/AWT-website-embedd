@@ -5,7 +5,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Projektowanie elektroniki i oprogramowania wbudowanego, prototypy — AWT</title>
-  <meta name="description" content="Projektowanie elektroniki i oprogramowania urządzeń wbudowanych od koncepcji do działającego prototypu: projekt PCB, firmware, komunikacja z aplikacjami i chmurą. Pełne prawa do projektu po stronie klienta.">
+  <meta name="description" content="Schematy, projekt PCB i oprogramowanie dla mikrokontrolerów Nordic, STM32, Microchip i TI. Działający prototyp zwykle w 8–10 tygodni. Pliki projektowe i kod źródłowy należą do klienta.">
   <meta name="color-scheme" content="light dark">
   <script>
     // set theme before first paint
@@ -21,7 +21,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="AWT">
   <meta property="og:title" content="Projektowanie elektroniki i oprogramowania wbudowanego, prototypy — AWT">
-  <meta property="og:description" content="Projektowanie elektroniki i oprogramowania urządzeń wbudowanych od koncepcji do działającego prototypu: projekt PCB, firmware, komunikacja z aplikacjami i chmurą. Pełne prawa do projektu po stronie klienta.">
+  <meta property="og:description" content="Schematy, projekt PCB i oprogramowanie dla mikrokontrolerów Nordic, STM32, Microchip i TI. Działający prototyp zwykle w 8–10 tygodni. Pliki projektowe i kod źródłowy należą do klienta.">
   <meta property="og:url" content="https://www.awt-embedded.com/pl/uslugi/projektowanie-elektroniki/">
   <meta property="og:image" content="https://www.awt-embedded.com/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -34,7 +34,7 @@
     "@context": "https://schema.org",
     "@type": "Service",
     "name": "Projektowanie elektroniki i oprogramowania",
-    "description": "Projektowanie elektroniki i oprogramowania urządzeń wbudowanych od koncepcji do działającego prototypu: projekt PCB, firmware, komunikacja z aplikacjami i chmurą. Pełne prawa do projektu po stronie klienta.",
+    "description": "Schematy, projekt PCB i oprogramowanie dla mikrokontrolerów Nordic, STM32, Microchip i TI. Działający prototyp zwykle w 8–10 tygodni. Pliki projektowe i kod źródłowy należą do klienta.",
     "url": "https://www.awt-embedded.com/pl/uslugi/projektowanie-elektroniki/",
     "serviceType": "Projektowanie elektroniki i oprogramowania",
     "areaServed": "Europe",
@@ -96,10 +96,11 @@
         </span>
       </a>
       <nav class="nav" aria-label="Main">
-        <a href="../../../pl/#why">Dlaczego AWT</a>
-        <a href="../../../pl/#services">Usługi</a>
+        <a href="../../../pl/#ets">Testy</a>
+        <a href="../../../pl/#monitoring">Monitoring</a>
         <a href="../../../pl/#projects">Realizacje</a>
-        <a href="../../../pl/#process">Współpraca</a>
+        <a href="../../../pl/#services">Usługi</a>
+        <a href="../../../pl/#about">O firmie</a>
         <a href="../../../pl/#faq">FAQ</a>
       </nav>
       <div class="topbar__tools">
@@ -124,9 +125,8 @@
           <a href="../../../pl/#services">Usługi</a> <span aria-hidden="true">/</span>
           <span aria-current="page">Projektowanie elektroniki i oprogramowania</span>
         </nav>
-        <p class="kicker">Projektowanie i rozwój</p>
-        <h1>Projektowanie elektroniki i oprogramowania wbudowanego — od koncepcji do prototypu.</h1>
-        <p class="lede">Projektujemy obwody drukowane i oprogramowanie urządzeń oraz budujemy prototypy do testów, prezentacji dla inwestorów i pierwszych wdrożeń. Specyfikacja techniczna nie jest wymagana — opracowujemy ją wspólnie z klientem.</p>
+        <h1>Projektowanie elektroniki i oprogramowania wbudowanego</h1>
+        <p class="lede">Projektujemy płytki drukowane, piszemy oprogramowanie i budujemy działające prototypy. Pracujemy z mikrokontrolerami Nordic, STM32, Microchip i TI.</p>
         <div class="hero__actions">
           <a class="btn btn--primary" href="../../../pl/#contact">Wyślij zapytanie</a>
         </div>
@@ -136,16 +136,16 @@
     <section class="section">
       <div class="wrap detail">
         <div class="detail__body">
-          <p>Projekt urządzenia wymaga jednoczesnego podjęcia wielu decyzji: dobór komponentów, projekt płytki, działanie oprogramowania, komunikacja z telefonem, aplikacją lub internetem, a także sposób późniejszej <a href="../../../pl/uslugi/produkcja-elektroniki/">produkcji</a> i <a href="../../../pl/uslugi/testowanie-elektroniki/">testowania</a>. Prowadzimy te obszary łącznie, dzięki czemu prototyp stanowi solidną podstawę do produkcji, a nie wyłącznie demonstrację.</p>
-          <p>Wspieramy również istniejące zespoły inżynierskie w zadaniach wymagających dodatkowych zasobów lub specjalistycznego doświadczenia, z wykorzystaniem narzędzi i procesów klienta.</p>
-          <p class="updated">Ostatnia aktualizacja: <time datetime="2026-11-05">5 listopada 2026</time></p>
+          <p>Płytkę i oprogramowanie projektujemy łącznie. Dobór komponentów, projekt płytki, pobór energii oraz komunikację z telefonem, aplikacją lub internetem ustalamy w ramach jednego projektu. Od początku uwzględniamy też <a href="../../../pl/uslugi/produkcja-elektroniki/">produkcję</a> i <a href="../../../pl/uslugi/testowanie-elektroniki/">testy</a>, na przykład przez dodanie punktów testowych na płytce.</p>
+          <p>Dla istniejących zespołów inżynierskich realizujemy również pojedyncze zadania, takie jak projekt PCB lub oprogramowanie do gotowej płytki, z wykorzystaniem narzędzi i procesów klienta.</p>
+          <p class="updated">Ostatnia aktualizacja: <time datetime="2026-12-24">24 grudnia 2026</time></p>
         </div>
         <aside class="detail__side">
           <h2 class="detail__h">Zakres usługi</h2>
           <ul class="deliv">
               <li>Analiza wymagań i specyfikacja techniczna</li>
               <li>Projektowanie elektroniki i PCB</li>
-              <li>Oprogramowanie wbudowane (firmware)</li>
+              <li>Oprogramowanie dla mikrokontrolerów Nordic, STM32, Microchip i TI</li>
               <li>Komunikacja z aplikacjami mobilnymi i chmurą</li>
               <li>Działające prototypy</li>
               <li>Przekazanie pełnej dokumentacji, plików projektowych i kodu</li>
@@ -160,11 +160,10 @@
       </div>
     </section>
 
-    <section class="section section--alt">
+    <section class="section">
       <div class="wrap">
         <header class="section__head">
-          <p class="eyebrow">Przebieg współpracy</p>
-          <h2>Od pierwszej rozmowy do rezultatu.</h2>
+          <h2>Przebieg współpracy</h2>
         </header>
         <ol class="steps">
           <li><h3>Analiza wymagań</h3><p>Wspólnie określamy funkcje urządzenia, warunki pracy i docelowy koszt produkcji.</p></li>
@@ -178,33 +177,30 @@
     <section class="section">
       <div class="wrap">
         <header class="section__head">
-          <p class="eyebrow">Przykładowa realizacja</p>
+          <h2>Powiązane realizacje</h2>
         </header>
         <div class="cases">
           <article class="case">
-            <p class="case__sector">Urządzenia noszone</p>
             <h3>Bezprzewodowy czujnik ruchu</h3>
-            <p>Niewielki czujnik zasilany bateryjnie, który rejestruje ruch i przesyła dane bezprzewodowo do stacji bazowej, gdzie są prezentowane na wykresach. Oprogramowanie czujnika można aktualizować bezprzewodowo.</p>
+            <p>Niewielki czujnik noszony, zasilany bateryjnie. Rejestruje ruch i przesyła dane bezprzewodowo do stacji bazowej, która prezentuje je na wykresach. Oprogramowanie czujnika można aktualizować bezprzewodowo.</p>
           </article>
           <article class="case">
-            <p class="case__sector">Drony</p>
             <h3>Kontroler lotu drona</h3>
-            <p>Dedykowana elektronika i oprogramowanie umożliwiające autonomiczny lot i sterowanie drona.</p>
+            <p>Dedykowana elektronika i oprogramowanie do autonomicznego lotu i sterowania dronem.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section section--alt">
+    <section class="section">
       <div class="wrap faq">
         <header class="section__head section__head--side">
-          <p class="eyebrow">FAQ</p>
           <h2>Najczęstsze pytania</h2>
         </header>
         <div class="faq__list">
           <details><summary>Czy potrzebna jest specyfikacja techniczna?</summary><p>Nie. Wystarczy szkic lub krótki opis. Przed rozpoczęciem prac opracowujemy wymagania i plan projektu.</p></details>
           <details><summary>Do kogo należy projekt?</summary><p>Do klienta. Przekazujemy wszystkie schematy, pliki płytek drukowanych, kod źródłowy i dokumentację.</p></details>
-          <details><summary>Ile trwa wykonanie prototypu?</summary><p>Zależy od złożoności urządzenia. Po pierwszej rozmowie klient otrzymuje pisemną ofertę z etapami, terminami i ceną każdego etapu.</p></details>
+          <details><summary>Ile trwa wykonanie prototypu?</summary><p>Zwykle 8–10 tygodni od przyjęcia oferty do działającego prototypu. Dokładne terminy podajemy w pisemnej ofercie.</p></details>
         </div>
       </div>
     </section>
@@ -212,15 +208,15 @@
     <section class="section">
       <div class="wrap cta">
         <div>
-          <h2>Prosimy o opis projektu.</h2>
-          <p class="section__intro">Wystarczy krótki opis problemu lub produktu oraz etapu, na którym znajduje się projekt. Odpowiadamy w ciągu dwóch dni roboczych, pierwsza konsultacja jest bezpłatna.</p>
+          <h2>Prosimy o opis projektu</h2>
+          <p class="section__intro">Prosimy o opis produktu lub problemu oraz obecnego etapu projektu. Odpowiadamy w ciągu dwóch dni roboczych. Pierwsza rozmowa jest bezpłatna.</p>
           <div class="hero__actions">
             <a class="btn btn--primary" href="../../../pl/#contact">Wyślij zapytanie</a>
             <span class="cta__alt">lub napisz na adres <a href="mailto:adam@awt-embedded.com">adam@awt-embedded.com</a> · <a href="tel:+48669160010">+48 669 160 010</a></span>
           </div>
         </div>
         <nav class="related" aria-label="Pozostałe usługi">
-          <p class="eyebrow">Pozostałe usługi</p>
+          <h2 class="detail__h">Pozostałe usługi</h2>
           <ul>
           <li><a href="../../../pl/uslugi/integracja-podzespolow/">Integracja podzespołów</a></li>
           <li><a href="../../../pl/uslugi/testowanie-elektroniki/">Testy produkcyjne</a></li>
@@ -237,7 +233,7 @@
     <div class="wrap footer__grid">
       <div class="footer__brand">
         <p class="footer__name">AWT</p>
-        <p>Kompleksowa realizacja urządzeń elektronicznych — od analizy wymagań po utrzymanie u klientów.</p>
+        <p>Projektowanie elektroniki i oprogramowania, testy produkcyjne i produkcja małoseryjna.</p>
       </div>
       <div>
         <p class="footer__h">Usługi</p>

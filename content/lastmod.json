@@ -1,62 +1,62 @@
 {
   "index.html": {
-    "date": "2026-11-07",
-    "hash": "71d425e5568275e1"
+    "date": "2026-12-24",
+    "hash": "eab2e7fa537e9878"
   },
   "pl/index.html": {
-    "date": "2026-11-07",
-    "hash": "e85ff53527da28b1"
+    "date": "2026-12-24",
+    "hash": "d2e8c60385e1893b"
   },
   "pl/uslugi/aktualizacje-ota/index.html": {
-    "date": "2026-11-05",
-    "hash": "fdeb4b425ceb83ac"
+    "date": "2026-12-24",
+    "hash": "c5ba101a419c0754"
   },
   "pl/uslugi/integracja-podzespolow/index.html": {
-    "date": "2026-11-05",
-    "hash": "c7987374d44a24c3"
+    "date": "2026-12-24",
+    "hash": "0c2aaa0e33215887"
   },
   "pl/uslugi/monitoring-urzadzen/index.html": {
-    "date": "2026-11-05",
-    "hash": "be953ad0d75d8c25"
+    "date": "2026-12-24",
+    "hash": "7943a09b117a89aa"
   },
   "pl/uslugi/produkcja-elektroniki/index.html": {
-    "date": "2026-11-05",
-    "hash": "bf4d1b97a7b0f5c5"
+    "date": "2026-12-24",
+    "hash": "78294ec10f06b705"
   },
   "pl/uslugi/projektowanie-elektroniki/index.html": {
-    "date": "2026-11-05",
-    "hash": "73a0ebabdf381aa7"
+    "date": "2026-12-24",
+    "hash": "ede0309f98a6ec72"
   },
   "pl/uslugi/testowanie-elektroniki/index.html": {
-    "date": "2026-11-05",
-    "hash": "3fa766a090e86003"
+    "date": "2026-12-24",
+    "hash": "badf19729e68ec77"
   },
   "privacy.html": {
     "date": "2026-11-07",
     "hash": "451067517a0058e0"
   },
   "services/device-monitoring/index.html": {
-    "date": "2026-11-05",
-    "hash": "6720065fc9836aac"
+    "date": "2026-12-24",
+    "hash": "7de98f0830faa61f"
   },
   "services/electronics-design/index.html": {
-    "date": "2026-11-05",
-    "hash": "4058c868fe3b82c3"
+    "date": "2026-12-24",
+    "hash": "79bbc10eccf1343b"
   },
   "services/electronics-production/index.html": {
-    "date": "2026-11-05",
-    "hash": "a9e05420fa3e973d"
+    "date": "2026-12-24",
+    "hash": "6a6a5f62f53fbee6"
   },
   "services/hardware-integration/index.html": {
-    "date": "2026-11-05",
-    "hash": "56062a9156a7a27b"
+    "date": "2026-12-24",
+    "hash": "dc4dfb285039e5cc"
   },
   "services/ota-updates/index.html": {
-    "date": "2026-11-05",
-    "hash": "edcfb066bff64809"
+    "date": "2026-12-24",
+    "hash": "2289c0224f39df02"
   },
   "services/production-testing/index.html": {
-    "date": "2026-11-05",
-    "hash": "56e84024990cceb6"
+    "date": "2026-12-24",
+    "hash": "dff3ae93b5297077"
   }
 }

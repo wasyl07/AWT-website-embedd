@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Embedded Electronics &amp; Firmware Development — AWT, Poland</title>
-  <meta name="description" content="Embedded electronics and firmware design, prototyping, testing and small-series production, plus remote updates and device monitoring. One partner from idea to finished product.">
+  <title>Embedded Systems Design &amp; Testing — AWT, Poland</title>
+  <meta name="description" content="Electronics and firmware design for Nordic, STM32, Microchip and TI microcontrollers. Production testing on our own test station. Prototypes and small batches from one unit.">
   <meta name="color-scheme" content="light dark">
   <script id="lang-redirect">
     // Polish visitors (saved choice or browser language) go to /pl/ — EN link sets "en" first.
@@ -25,8 +25,8 @@
   <link rel="alternate" hreflang="x-default" href="https://www.awt-embedded.com/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="AWT">
-  <meta property="og:title" content="Embedded Electronics &amp; Firmware Development — AWT">
-  <meta property="og:description" content="From your problem to a working product — design, development, testing, production and maintenance from one partner.">
+  <meta property="og:title" content="Embedded Systems Design &amp; Testing — AWT">
+  <meta property="og:description" content="Electronics and firmware design, and production testing on our own test station. Prototypes and small batches from one unit.">
   <meta property="og:url" content="https://www.awt-embedded.com/">
   <meta property="og:image" content="https://www.awt-embedded.com/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -41,7 +41,7 @@
     "name": "AWT",
     "url": "https://www.awt-embedded.com/",
     "image": "https://www.awt-embedded.com/og-image.png",
-    "description": "Embedded electronics and firmware development: design, prototyping, testing, small-series production, remote updates and device monitoring.",
+    "description": "Embedded electronics and firmware design, and testing of complex embedded systems on our own test solution; plus prototyping, small-series production, remote updates and device monitoring.",
     "email": "adam@awt-embedded.com",
     "telephone": "+48669160010",
     "taxID": "5971762206",
@@ -69,10 +69,11 @@
         </span>
       </a>
       <nav class="nav" aria-label="Main">
-        <a href="#why" data-i18n="nav.why">Why AWT</a>
-        <a href="#services" data-i18n="nav.services">Services</a>
+        <a href="#ets" data-i18n="nav.ets">Testing</a>
+        <a href="#monitoring" data-i18n="nav.mon">Monitoring</a>
         <a href="#projects" data-i18n="nav.projects">Projects</a>
-        <a href="#process" data-i18n="nav.process">How we work</a>
+        <a href="#services" data-i18n="nav.services">Services</a>
+        <a href="#about" data-i18n="nav.about">About</a>
         <a href="#faq" data-i18n="nav.faq">FAQ</a>
       </nav>
       <div class="topbar__tools">
@@ -92,45 +93,26 @@
   <main id="main">
     <!-- HERO -->
     <section class="hero" id="top">
-      <div class="wrap hero__grid">
-        <div class="hero__copy">
-          <p class="kicker" data-i18n="hero.kicker">Electronics &amp; firmware development · Poland</p>
-          <h1 data-i18n="hero.title">From your problem to a working product — and support long after it ships.</h1>
-          <p class="lede" data-i18n="hero.lede">AWT takes your device end to end. We start by understanding the problem you need to solve, then design, develop, test and produce it, and keep it updated and monitored once it is in your customers' hands. One partner for the whole journey, so you can focus on your business instead of managing suppliers.</p>
-          <div class="hero__actions">
-            <a class="btn btn--primary" href="#contact" data-i18n="hero.cta">Talk about your project</a>
-            <a class="btn btn--line" href="#why" data-i18n="hero.cta2">See how we help</a>
-          </div>
+      <div class="wrap">
+        <h1 data-i18n="hero.title">Electronics and firmware design. Production testing on our own test station.</h1>
+        <p class="lede" data-i18n="hero.lede">We design circuit boards and write firmware for Nordic, STM32, Microchip and TI microcontrollers. We build prototypes and small batches, starting from one unit, and test each one before it ships. If you need it, we also monitor and update your devices remotely from our own servers.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#contact" data-i18n="hero.cta">Talk about your project</a>
+          <a class="btn btn--line" href="#ets" data-i18n="hero.cta2">See our test station</a>
         </div>
-
-        <nav class="lifecycle" aria-label="End-to-end journey">
-          <p class="lifecycle__title" data-i18n="lc.title">One partner, end to end</p>
-          <ol>
-            <li><a href="#process"><span class="lc__no">01</span><span class="lc__name" data-i18n="lc.1">Your problem</span><span class="lc__desc" data-i18n="lc.1d">We listen and help define what's needed</span></a></li>
-            <li><a href="#svc-dev"><span class="lc__no">02</span><span class="lc__name" data-i18n="lc.2">Design</span><span class="lc__desc" data-i18n="lc.2d">A clear plan for how your device will work</span></a></li>
-            <li><a href="#svc-dev"><span class="lc__no">03</span><span class="lc__name" data-i18n="lc.3">Development</span><span class="lc__desc" data-i18n="lc.3d">A working prototype you can try</span></a></li>
-            <li><a href="#svc-test"><span class="lc__no">04</span><span class="lc__name" data-i18n="lc.4">Testing</span><span class="lc__desc" data-i18n="lc.4d">Every unit checked before it ships</span></a></li>
-            <li><a href="#svc-prod"><span class="lc__no">05</span><span class="lc__name" data-i18n="lc.5">Production</span><span class="lc__desc" data-i18n="lc.5d">Finished units, ready to use</span></a></li>
-            <li><a href="#svc-ota"><span class="lc__no">06</span><span class="lc__name" data-i18n="lc.6">Maintenance</span><span class="lc__desc" data-i18n="lc.6d">Remote updates and monitoring after launch</span></a></li>
-          </ol>
-        </nav>
+        <ul class="facts">
+          <li data-i18n="fact.exp">5 years of experience</li>
+          <li data-i18n="fact.proto">Prototype typically in 8–10 weeks</li>
+          <li data-i18n="fact.batch">Batches from 1 unit</li>
+          <li data-i18n="fact.srv">Own telemetry and OTA servers</li>
+        </ul>
       </div>
     </section>
 
-    <!-- COMMITMENTS STRIP -->
-    <section class="strip" aria-label="Commitments">
-      <div class="wrap strip__grid">
-        <div><p class="strip__h" data-i18n="c1.h">You own everything</p><p data-i18n="c1.p">All code and design files are yours to keep.</p></div>
-        <div><p class="strip__h" data-i18n="c2.h">Everything integrated</p><p data-i18n="c2.p">Electronics, software, apps and online services designed as one system.</p></div>
-        <div><p class="strip__h" data-i18n="c3.h">Quality you can prove</p><p data-i18n="c3.p">Every unit tested, every result recorded.</p></div>
-        <div><p class="strip__h" data-i18n="c4.h">We stay after launch</p><p data-i18n="c4.p">Updates and maintenance available on request.</p></div>
-      </div>
-    </section>
-
-    <!-- TRUSTED BY -->
+    <!-- CLIENTS -->
     <section class="trusted" aria-labelledby="trusted-h">
       <div class="wrap trusted__inner">
-        <p class="trusted__h" id="trusted-h" data-i18n="trusted.h">Trusted by</p>
+        <p class="trusted__h" id="trusted-h" data-i18n="trusted.h">Our clients</p>
         <ul class="trusted__list">
           <li>Omni3D</li>
           <li>LemPro</li>
@@ -138,218 +120,122 @@
       </div>
     </section>
 
-    <!-- WHY -->
-    <section class="section" id="why">
-      <div class="wrap">
-        <header class="section__head">
-          <p class="eyebrow" data-i18n="why.eyebrow">Why AWT</p>
-          <h2 data-i18n="why.title">Building a device is hard. We make it simpler.</h2>
-          <p class="section__intro" data-i18n="why.intro">Most companies with an idea for a device run into the same problems. Here is how we solve them.</p>
-        </header>
-        <div class="pains">
-          <article class="pain"><h3 data-i18n="w1.h">“I have an idea, but no engineering team.”</h3><p data-i18n="w1.p">We take it from a rough description to a working device. You don't need a technical specification — we help you write one.</p></article>
-          <article class="pain"><h3 data-i18n="w2.h">“I'm juggling designers, factories and IT suppliers.”</h3><p data-i18n="w2.p">Design, development, testing, production and support all come from one partner. One contact person, no finger-pointing between vendors.</p></article>
-          <article class="pain"><h3 data-i18n="w3.h">“I'm worried faulty units will reach my customers.”</h3><p data-i18n="w3.p">Every unit is checked before it leaves, and the result is recorded — so you know exactly what you are shipping.</p></article>
-          <article class="pain"><h3 data-i18n="w4.h">“Fixing a bug means recalling devices.”</h3><p data-i18n="w4.p">With remote updates you can fix and improve devices that are already with your customers — safely, without site visits.</p></article>
-          <article class="pain"><h3 data-i18n="w5.h">“I don't know how my devices are doing once they're sold.”</h3><p data-i18n="w5.p">Live data and alerts let you spot a problem before a customer calls about it.</p></article>
-          <article class="pain"><h3 data-i18n="w6.h">“I don't want to be locked in to one supplier.”</h3><p data-i18n="w6.p">All designs and code are handed over to you. You are free to take them anywhere, at any time.</p></article>
+    <!-- TEST STATION -->
+    <section class="section" id="ets">
+      <div class="wrap split">
+        <h2 data-i18n="ets.title">ETS, our own test station</h2>
+        <div class="prose">
+          <p data-i18n="ets.p1">ETS tests electronics automatically. It prepares each unit, runs a sequence of tests and reports pass or fail. We designed its electronics, firmware and PC application ourselves.</p>
+          <p data-i18n="ets.p2">We use it to test our customers' products during production, including boards made by other manufacturers. For each product we prepare a dedicated test setup and check it on sample units, some of them deliberately faulty.</p>
+          <p data-i18n="ets.p3">You receive a recorded result for every unit. If a device comes back later, you can check how it tested before shipping.</p>
+          <p class="more"><a href="services/production-testing/" data-i18n="ets.more">How production testing works</a></p>
         </div>
       </div>
     </section>
 
-    <!-- SERVICES -->
-    <section class="section section--alt" id="services">
-      <div class="wrap">
-        <header class="section__head">
-          <p class="eyebrow" data-i18n="services.eyebrow">Services</p>
-          <h2 data-i18n="services.title">What we can do for you.</h2>
-          <p class="section__intro" data-i18n="services.intro">Use us for the whole journey or just the step you need. Every service works on its own, and together they take your product from idea to devices in your customers' hands. Because one team covers every engineering area, the electronics, software and online services fit together from the start.</p>
-        </header>
-
-        <div class="services">
-          <article class="service" id="svc-dev">
-            <p class="service__no">01</p>
-            <div>
-              <h3 data-i18n="s1.title">Design and development</h3>
-              <p class="service__pitch" data-i18n="s1.pitch">Turn your idea into a working device.</p>
-              <p data-i18n="s1.text">We design the electronics and the software that runs inside them, and build prototypes you can test, show to investors or put in front of customers. Already have a team? We can join them for the difficult parts.</p>
-              <p class="service__more"><a href="services/electronics-design/" data-i18n="s1.more">More about electronics and firmware design</a></p>
-            </div>
-            <ul class="deliv">
-              <li data-i18n="s1.t1">From a rough idea to a working prototype</li>
-              <li data-i18n="s1.t2">Electronics design</li>
-              <li data-i18n="s1.t3">Software inside the device</li>
-              <li data-i18n="s1.t4">Connection to phones, apps and the internet</li>
-              <li data-i18n="s1.t5">Support for your existing team</li>
-            </ul>
-          </article>
-
-          <article class="service" id="svc-drv">
-            <p class="service__no">02</p>
-            <div>
-              <h3 data-i18n="s6.title">Making the parts work together</h3>
-              <p class="service__pitch" data-i18n="s6.pitch">Every part of your device working as one.</p>
-              <p data-i18n="s6.text">A device is built from many parts — sensors, screens, wireless modules. We make sure they all work together smoothly, either by building the solution for you or by using a proven ready-made one, whichever saves you more time and money.</p>
-              <p class="service__more"><a href="services/hardware-integration/" data-i18n="s6.more">More about sensor and module integration</a></p>
-              <div class="options">
-                <div><p class="options__h" data-i18n="s6.o1">Built for you</p><p data-i18n="s6.o1d">Made to fit your hardware exactly, and the code is fully yours.</p></div>
-                <div><p class="options__h" data-i18n="s6.o2">Ready-made and proven</p><p data-i18n="s6.o2d">We pick, buy and integrate an existing solution — faster and cheaper.</p></div>
-              </div>
-            </div>
-            <ul class="deliv">
-              <li data-i18n="s6.t1">Sensors, screens, wireless and more</li>
-              <li data-i18n="s6.t2">Clear documentation included</li>
-              <li data-i18n="s6.t3">Tested on your actual device</li>
-            </ul>
-          </article>
-
-          <article class="service" id="svc-test">
-            <p class="service__no">03</p>
-            <div>
-              <h3 data-i18n="s2.title">Testing</h3>
-              <p class="service__pitch" data-i18n="s2.pitch">Catch faults before your customers do.</p>
-              <p data-i18n="s2.text">Whether we made your electronics or another factory did, we check every unit on test equipment built for your product. Each one gets a recorded pass or fail, so you know exactly what you are shipping.</p>
-              <p class="service__more"><a href="services/production-testing/" data-i18n="s2.more">More about production testing</a></p>
-            </div>
-            <ul class="deliv">
-              <li data-i18n="s2.t1">Every unit checked</li>
-              <li data-i18n="s2.t2">Test equipment made for your product</li>
-              <li data-i18n="s2.t3">Electronics from any manufacturer</li>
-              <li data-i18n="s2.t4">A recorded result for every unit</li>
-              <li data-i18n="s2.t5">Durability testing</li>
-            </ul>
-          </article>
-
-          <article class="service" id="svc-prod">
-            <p class="service__no">04</p>
-            <div>
-              <h3 data-i18n="s5.title">Production</h3>
-              <p class="service__pitch" data-i18n="s5.pitch">From the first prototype to a full production batch.</p>
-              <p data-i18n="s5.text">Small and medium batches: we buy the parts, put the electronics together, install the software and test everything. You receive finished units, ready to go into your product.</p>
-              <p class="service__more"><a href="services/electronics-production/" data-i18n="s5.more">More about small-series production</a></p>
-            </div>
-            <ul class="deliv">
-              <li data-i18n="s5.t1">We source all components</li>
-              <li data-i18n="s5.t2">Assembly and software installation</li>
-              <li data-i18n="s5.t3">Small and medium batches</li>
-              <li data-i18n="s5.t4">Delivered ready to use</li>
-            </ul>
-          </article>
-
-          <article class="service" id="svc-ota">
-            <p class="service__no">05</p>
-            <div>
-              <h3 data-i18n="s3.title">Remote updates</h3>
-              <p class="service__pitch" data-i18n="s3.pitch">Keep improving devices after they ship.</p>
-              <p data-i18n="s3.text">Fix bugs and add features to devices already in your customers' hands — no recalls, no site visits. Updates are secure, go out to a few devices first, and are undone automatically if something goes wrong. We run the whole system for you.</p>
-              <p class="service__more"><a href="services/ota-updates/" data-i18n="s3.more">More about remote updates (OTA)</a></p>
-            </div>
-            <ul class="deliv">
-              <li data-i18n="s3.t1">No recalls or site visits</li>
-              <li data-i18n="s3.t2">Secure updates</li>
-              <li data-i18n="s3.t3">Rolled out step by step</li>
-              <li data-i18n="s3.t4">Automatic undo if an update fails</li>
-              <li data-i18n="s3.t5">Run and maintained by us</li>
-            </ul>
-          </article>
-
-          <article class="service" id="svc-tel">
-            <p class="service__no">06</p>
-            <div>
-              <h3 data-i18n="s4.title">Device monitoring</h3>
-              <p class="service__pitch" data-i18n="s4.pitch">Know how your devices are doing.</p>
-              <p data-i18n="s4.text">See how all your devices are doing in one place, with alerts when something needs attention. Clear overviews can be set up for your team, your service staff or your own customers.</p>
-              <p class="service__more"><a href="services/device-monitoring/" data-i18n="s4.more">More about device monitoring</a></p>
-            </div>
-            <ul class="deliv">
-              <li data-i18n="s4.t1">All devices in one view</li>
-              <li data-i18n="s4.t2">Alerts before customers notice</li>
-              <li data-i18n="s4.t3">Overviews for your team or customers</li>
-              <li data-i18n="s4.t4">Run and maintained by us</li>
-            </ul>
-          </article>
+    <!-- MONITORING -->
+    <section class="section" id="monitoring">
+      <div class="wrap split">
+        <h2 data-i18n="mon.title">Device monitoring on our own servers</h2>
+        <div class="prose">
+          <p data-i18n="mon.p1">We run remote telemetry and firmware updates (OTA) on server hardware that we own and maintain. Your devices send their status and measurements, and you see them in one panel. You get an alert when a device reports a fault, an unusual reading or stops communicating.</p>
+          <p data-i18n="mon.p2">When the firmware needs a fix, we send the update from the same servers. It goes to a few devices first and then to the rest.</p>
+          <p data-i18n="mon.p3">This service is optional. You do not need to set up or maintain any servers yourself.</p>
+          <p class="more"><a href="services/device-monitoring/" data-i18n="mon.more">More about device monitoring</a></p>
         </div>
       </div>
     </section>
 
     <!-- PROJECTS -->
     <section class="section" id="projects">
-      <div class="wrap">
-        <header class="section__head">
-          <p class="eyebrow" data-i18n="work.eyebrow">Selected projects</p>
-          <h2 data-i18n="work.title">Devices we have already built.</h2>
-        </header>
-
-        <div class="cases">
-          <article class="case case--feature">
-            <div class="case__meta">
-              <p class="case__sector" data-i18n="p1.kind">In-house product · Test equipment</p>
-              <h3 data-i18n="p1.title">ETS — our own test station</h3>
-            </div>
-            <div class="case__body">
-              <p data-i18n="p1.text">A machine that checks electronics automatically: it prepares each unit, runs it through a series of checks and reports the result. We use it to test our customers' products during production, and it helps us deliver reliable devices faster.</p>
-              <dl class="case__facts">
-                <div><dt data-i18n="f.scope">Scope</dt><dd data-i18n="p1.scope">Electronics, software and a computer app</dd></div>
-                <div><dt data-i18n="f.use">For you</dt><dd data-i18n="p1.use">Fast, reliable testing of your products</dd></div>
-              </dl>
-              <p class="case__links"><a href="services/production-testing/" data-i18n="svc.s2">Production testing</a> · <a href="services/electronics-production/" data-i18n="svc.s5">Small-series production</a></p>
-            </div>
-          </article>
-
-          <article class="case">
-            <p class="case__sector" data-i18n="p2.kind">Wearables</p>
+      <div class="wrap split">
+        <h2 data-i18n="work.title">Projects</h2>
+        <div class="rows">
+          <article class="row">
             <h3 data-i18n="p2.title">Wireless motion sensor</h3>
-            <p data-i18n="p2.text">A small battery-powered sensor that tracks movement and sends the data wirelessly to a base station, where it is shown on charts. It can receive software updates wirelessly.</p>
-            <p class="case__links"><a href="services/electronics-design/" data-i18n="svc.s1">Electronics and firmware design</a> · <a href="services/hardware-integration/" data-i18n="svc.s6">Sensor and module integration</a> · <a href="services/ota-updates/" data-i18n="svc.s3">Remote updates (OTA)</a></p>
+            <div>
+              <p data-i18n="p2.text">A small battery-powered wearable sensor. It records movement and sends the data wirelessly to a base station, which shows it on charts. Its firmware can be updated wirelessly.</p>
+              <p class="row__links"><a href="services/electronics-design/" data-i18n="svc.s1">Electronics and firmware design</a> · <a href="services/ota-updates/" data-i18n="svc.s3">Remote updates (OTA)</a></p>
+            </div>
           </article>
-
-          <article class="case">
-            <p class="case__sector" data-i18n="p3.kind">Drones</p>
+          <article class="row">
             <h3 data-i18n="p3.title">Drone flight controller</h3>
-            <p data-i18n="p3.text">Custom electronics and software that let a drone fly and steer itself.</p>
-            <p class="case__links"><a href="services/electronics-design/" data-i18n="svc.s1">Electronics and firmware design</a></p>
+            <div>
+              <p data-i18n="p3.text">Custom electronics and firmware for autonomous flight and steering of a drone.</p>
+              <p class="row__links"><a href="services/electronics-design/" data-i18n="svc.s1">Electronics and firmware design</a></p>
+            </div>
           </article>
-
-
-          <article class="case">
-            <p class="case__sector" data-i18n="p5.kind">Industrial automation</p>
-            <h3 data-i18n="p5.title">Machine health monitoring</h3>
-            <p data-i18n="p5.text">A system that keeps an eye on factory machines, spots faults early and checks software changes before they reach the production line.</p>
-            <p class="case__links"><a href="services/device-monitoring/" data-i18n="svc.s4">Device monitoring</a></p>
+          <article class="row">
+            <h3 data-i18n="p5.title">Machine condition monitoring</h3>
+            <div>
+              <p data-i18n="p5.text">A system for factory machines. It detects faults early and checks software changes before they reach the production line.</p>
+              <p class="row__links"><a href="services/device-monitoring/" data-i18n="svc.s4">Device monitoring</a></p>
+            </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- PROCESS -->
-    <section class="section section--alt" id="process">
-      <div class="wrap">
-        <header class="section__head">
-          <p class="eyebrow" data-i18n="process.eyebrow">How we work</p>
-          <h2 data-i18n="process.title">Easy to work with, from the first call to launch and beyond.</h2>
-        </header>
-        <ol class="steps">
-          <li><h3 data-i18n="st1.title">Free first call</h3><p data-i18n="st1.text">Tell us the problem you want to solve. No technical specification needed — we'll ask the right questions.</p></li>
-          <li><h3 data-i18n="st2.title">Clear proposal</h3><p data-i18n="st2.text">A written plan with stages, timeline and price. You know the cost before any work starts.</p></li>
-          <li><h3 data-i18n="st3.title">Visible progress</h3><p data-i18n="st3.text">Regular updates, and something working you can try at the end of every stage.</p></li>
-          <li><h3 data-i18n="st4.title">Handover and support</h3><p data-i18n="st4.text">You receive all designs, code and documentation. We can keep looking after and updating your devices.</p></li>
-        </ol>
+    <!-- SERVICES -->
+    <section class="section" id="services">
+      <div class="wrap split">
+        <div>
+          <h2 data-i18n="services.title">Services</h2>
+          <p class="section__intro" data-i18n="services.intro">Each service is available on its own or as part of a complete project.</p>
+        </div>
+        <div class="rows">
+          <article class="row">
+            <h3><a href="services/electronics-design/" data-i18n="svc.s1">Electronics and firmware design</a></h3>
+            <p data-i18n="s1.text">Schematics, PCB layout, firmware and working prototypes. We also take on single tasks for existing engineering teams.</p>
+          </article>
+          <article class="row">
+            <h3><a href="services/hardware-integration/" data-i18n="svc.s6">Sensor and module integration</a></h3>
+            <p data-i18n="s6.text">Drivers and integration code for sensors, displays and wireless modules, tested on your device.</p>
+          </article>
+          <article class="row">
+            <h3><a href="services/production-testing/" data-i18n="svc.s2">Production testing</a></h3>
+            <p data-i18n="s2.text">Test setups for your product and testing of every unit. We also run durability tests.</p>
+          </article>
+          <article class="row">
+            <h3><a href="services/electronics-production/" data-i18n="svc.s5">Small-series production</a></h3>
+            <p data-i18n="s5.text">Component sourcing, assembly, programming and final testing, from a single unit to medium batches.</p>
+          </article>
+          <article class="row">
+            <h3><a href="services/ota-updates/" data-i18n="svc.s3">Remote updates (OTA)</a></h3>
+            <p data-i18n="s3.text">Firmware updates for devices already in use, with staged rollout and automatic rollback if an update fails.</p>
+          </article>
+          <article class="row">
+            <h3><a href="services/device-monitoring/" data-i18n="svc.s4">Device monitoring</a></h3>
+            <p data-i18n="s4.text">The status of all devices in one panel, with alerts for faults, unusual readings and lost communication.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="wrap split">
+        <h2 data-i18n="about.title">About AWT</h2>
+        <div class="prose">
+          <p data-i18n="about.p1">We are based in Barlinek, Poland, and work with clients across Europe in English and Polish. We have 5 years of experience in embedded electronics and firmware.</p>
+          <p data-i18n="about.p2">Design, programming and testing are done by the same team. When a test finds a problem, the people who designed the board and wrote the code fix it.</p>
+        </div>
       </div>
     </section>
 
     <!-- FAQ -->
     <section class="section" id="faq">
-      <div class="wrap faq">
-        <header class="section__head section__head--side">
-          <p class="eyebrow" data-i18n="faq.eyebrow">FAQ</p>
-          <h2 data-i18n="faq.title">Common questions.</h2>
-        </header>
+      <div class="wrap split">
+        <h2 data-i18n="faq.title">Common questions</h2>
         <div class="faq__list">
-          <details><summary data-i18n="q1">I only have an idea. Is that enough?</summary><p data-i18n="a1">Yes. Many projects start with a sketch or a short description. We help turn it into clear requirements and a plan before anything is built.</p></details>
-          <details><summary data-i18n="q2">Can you help with a project that is already underway?</summary><p data-i18n="a2">Yes. We can support your team on specific tasks, or take on the remaining work.</p></details>
-          <details><summary data-i18n="q3">Who owns the result?</summary><p data-i18n="a3">You do. All code, designs and documents are handed over to you.</p></details>
-          <details><summary data-i18n="q4">How is the price decided?</summary><p data-i18n="a4">After the first call you receive a written proposal: a fixed price for each stage, or billing by time spent if the scope is still open.</p></details>
-          <details><summary data-i18n="q5">What happens after the product launches?</summary><p data-i18n="a5">We can run the update and monitoring systems for you and keep improving your device's software.</p></details>
+          <details><summary data-i18n="q1">Do I need a technical specification?</summary><p data-i18n="a1">No. A short description or a sketch is enough. We prepare the requirements with you before design work starts.</p></details>
+          <details><summary data-i18n="q6">How does a project run?</summary><p data-i18n="a6">After a free first call you receive a written proposal with stages, dates and prices. Each stage ends with a result you can check. At the end we hand over the design files, source code and documentation.</p></details>
+          <details><summary data-i18n="q7">How long does a prototype take?</summary><p data-i18n="a7">Typically 8–10 weeks from accepting the proposal to a working prototype. You get exact dates with the written proposal.</p></details>
+          <details><summary data-i18n="q8">What is the smallest batch?</summary><p data-i18n="a8">One unit.</p></details>
+          <details><summary data-i18n="q4">How is the price decided?</summary><p data-i18n="a4">We quote a fixed price for each stage, or bill by the hour if the scope is still open.</p></details>
+          <details><summary data-i18n="q3">Who owns the design?</summary><p data-i18n="a3">You do, including the schematics, PCB files, source code and documentation.</p></details>
+          <details><summary data-i18n="q2">Can you join a project that is already underway?</summary><p data-i18n="a2">Yes. We can support your team on specific tasks or take over the remaining work.</p></details>
+          <details><summary data-i18n="q5">What happens after launch?</summary><p data-i18n="a5">If you need it, we monitor and update your devices from our own servers. We can also continue developing the firmware.</p></details>
         </div>
       </div>
     </section>
@@ -358,14 +244,13 @@
     <section class="section section--alt" id="contact">
       <div class="wrap contact">
         <div class="contact__intro">
-          <p class="eyebrow" data-i18n="contact.eyebrow">Contact</p>
-          <h2 data-i18n="contact.title">Tell us about your project.</h2>
-          <p class="section__intro" data-i18n="contact.text">Describe the problem or product and where you are now — a rough description is fine. We reply within two working days, and the first call is free.</p>
+          <h2 data-i18n="contact.title">Tell us about your project</h2>
+          <p class="section__intro" data-i18n="contact.text">Describe the product or problem and the current stage of the project. We reply within two working days. The first call is free.</p>
 
           <dl class="details">
             <div><dt data-i18n="contact.email">Email</dt><dd><a href="mailto:adam@awt-embedded.com">adam@awt-embedded.com</a></dd></div>
             <div><dt data-i18n="contact.phone">Phone</dt><dd><a href="tel:+48669160010">+48 669 160 010</a></dd></div>
-            <div><dt data-i18n="contact.loc">Location</dt><dd data-i18n="contact.locv">All of Europe</dd></div>
+            <div><dt data-i18n="contact.loc">Location</dt><dd data-i18n="contact.locv">Barlinek, Poland. Clients across Europe</dd></div>
             <div><dt data-i18n="contact.langs">Languages</dt><dd data-i18n="contact.langsv">English, Polish</dd></div>
           </dl>
         </div>
@@ -385,12 +270,16 @@
             <label for="f-email" data-i18n="form.email">Email</label>
             <input id="f-email" name="email" type="email" autocomplete="email" required>
           </div>
+          <div class="field">
+            <label for="f-message" data-i18n="form.message">Project description</label>
+            <textarea id="f-message" name="message" rows="6" maxlength="1500"></textarea>
+          </div>
           <fieldset class="field">
             <legend data-i18n="form.need">What can we help with?</legend>
             <div class="chips">
-              <label><input type="checkbox" name="need" value="Whole product, end to end"><span data-i18n="form.c0">Everything, end to end</span></label>
+              <label><input type="checkbox" name="need" value="Complete project"><span data-i18n="form.c0">Complete project</span></label>
               <label><input type="checkbox" name="need" value="Design and development"><span data-i18n="form.c1">Design and development</span></label>
-              <label><input type="checkbox" name="need" value="Making parts work together"><span data-i18n="form.c6">Parts working together</span></label>
+              <label><input type="checkbox" name="need" value="Sensor and module integration"><span data-i18n="form.c6">Sensor and module integration</span></label>
               <label><input type="checkbox" name="need" value="Testing"><span data-i18n="form.c2">Testing</span></label>
               <label><input type="checkbox" name="need" value="Production"><span data-i18n="form.c5">Production</span></label>
               <label><input type="checkbox" name="need" value="Remote updates"><span data-i18n="form.c3">Remote updates</span></label>
@@ -410,21 +299,21 @@
     <div class="wrap footer__grid">
       <div class="footer__brand">
         <p class="footer__name">AWT</p>
-        <p data-i18n="footer.about">Electronic products end to end — from understanding your problem to devices working reliably for your customers.</p>
+        <p data-i18n="footer.about">Electronics and firmware design, production testing and small-series production.</p>
       </div>
       <div>
-        <p class="footer__h" data-i18n="services.eyebrow">Services</p>
+        <p class="footer__h" data-i18n="nav.services">Services</p>
         <ul>
-          <li><a href="services/electronics-design/" data-i18n="s1.title">Design and development</a></li>
-          <li><a href="services/hardware-integration/" data-i18n="s6.title">Making the parts work together</a></li>
-          <li><a href="services/production-testing/" data-i18n="s2.title">Testing</a></li>
-          <li><a href="services/electronics-production/" data-i18n="s5.title">Production</a></li>
-          <li><a href="services/ota-updates/" data-i18n="s3.title">Remote updates</a></li>
-          <li><a href="services/device-monitoring/" data-i18n="s4.title">Device monitoring</a></li>
+          <li><a href="services/electronics-design/" data-i18n="svc.s1">Electronics and firmware design</a></li>
+          <li><a href="services/hardware-integration/" data-i18n="svc.s6">Sensor and module integration</a></li>
+          <li><a href="services/production-testing/" data-i18n="svc.s2">Production testing</a></li>
+          <li><a href="services/electronics-production/" data-i18n="svc.s5">Small-series production</a></li>
+          <li><a href="services/ota-updates/" data-i18n="svc.s3">Remote updates (OTA)</a></li>
+          <li><a href="services/device-monitoring/" data-i18n="svc.s4">Device monitoring</a></li>
         </ul>
       </div>
       <div>
-        <p class="footer__h" data-i18n="contact.eyebrow">Contact</p>
+        <p class="footer__h" data-i18n="footer.contact">Contact</p>
         <ul>
           <li><a href="mailto:adam@awt-embedded.com">adam@awt-embedded.com</a></li>
           <li><a href="tel:+48669160010">+48 669 160 010</a></li>

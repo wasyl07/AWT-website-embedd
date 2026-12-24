@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 160" width="640" height="160">
+  <rect width="640" height="160" fill="#ffffff"/>
+  <g transform="translate(24 24) scale(3.5)">
+    <rect x="8" y="8" width="16" height="16" rx="1.5" fill="#0b5394"/>
+    <path d="M12 3v5M16 3v5M20 3v5M12 24v5M16 24v5M20 24v5M3 12h5M3 16h5M3 20h5M24 12h5M24 16h5M24 20h5" stroke="#0b5394" stroke-width="2" fill="none"/>
+  </g>
+  <text x="166" y="86" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif" font-weight="600" font-size="62" letter-spacing="3.7" fill="#0f1720">AWT</text>
+  <text x="168" y="122" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif" font-size="22" letter-spacing="1.8" fill="#64707d">ELECTRONIC PRODUCTS</text>
+</svg>

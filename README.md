@@ -62,8 +62,72 @@ Notes:
 
 ## TODO
 
-- **Visitor analytics with GoatCounter** (free, cookieless, no consent
-  banner needed). GitHub Pages provides no visitor stats.
+Tick items off on GitHub (task lists are clickable there).
+
+### Search engines
+
+- [x] Add the domain to Google Search Console (DNS TXT verification) and
+      submit https://www.awt-embedded.com/sitemap.xml
+- [x] PageSpeed Insights check (score 99)
+- [ ] Bing Webmaster Tools: https://www.bing.com/webmasters → sign in →
+      "Import from Google Search Console" → awt-embedded.com
+- [ ] After 4–6 weeks, review Search Console queries (Skuteczność →
+      Zapytania); rewrite titles/headings for terms with views but few clicks
+
+### Positioning
+
+- [x] Lead with testing of complex embedded systems on our own custom
+      solution (ETS) as the differentiator — hero, home page `<title>` and
+      meta description, EN + PL. Sell the outcome (every unit verified,
+      results recorded), not how the hardware works.
+- [ ] Aim copy at specific search terms:
+  - EN: "embedded system testing", "electronics functional testing",
+    "end-of-line test for electronics", "test station for electronics", "Zephyr firmware development",
+    "OTA updates for embedded devices"
+  - PL: "testowanie systemów wbudowanych", "stanowisko testowe do
+    elektroniki", "testy funkcjonalne elektroniki", "testy produkcyjne
+    elektroniki", "projektowanie elektroniki na
+    zamówienie", "oprogramowanie STM32 / Zephyr"
+
+### Content (EN + PL for everything)
+
+- [ ] Expand each service page (now ~500 words) to 1,000+: step-by-step
+      process, typical timelines, what the client provides, technologies,
+      3–5 service-specific FAQs (`content/services.json`)
+- [ ] Add photos of ETS, boards, workbench and team (home page: hero, ETS,
+      projects, about; the site has no images yet) with descriptive
+      `alt` text
+- [ ] Add client quotes (ask Omni3D, LemPro)
+- [ ] 2–4 case study pages (sector only, no client names): problem,
+      approach, result, photos of boards and fixtures
+- [ ] Page for ETS: complex embedded system testing on our custom solution
+      (what it verifies and what the client gets, no hardware internals)
+- [ ] Optional: one technical article a month (e.g. "Planning end-of-line
+      tests for an embedded product")
+
+### Outside signals
+
+- [ ] Google Business Profile (Maps / local results for Barlinek, Gorzów,
+      Szczecin)
+- [ ] Listings with identical name, address and phone: LinkedIn company
+      page, Clutch, Kompass, Europages, Panorama Firm, pkt.pl, Polish
+      electronics cluster lists
+- [ ] Backlinks: ask partners (PCB fabs, assembly houses, distributors) and
+      clients (Omni3D, LemPro) for a link or reference; publish an
+      open-source tool or fixture design on GitHub that links to the site;
+      guest article (e.g. Elektronika Praktyczna)
+
+### On-site fixes
+
+- [ ] Replace the automatic Polish redirect in `index.html` (`lang-redirect`
+      script) with a "Wersja polska?" banner — Google advises against
+      redirecting by language
+- [ ] Add FAQPage structured data for the FAQ section (EN + PL)
+
+### Analytics
+
+- [ ] **Visitor analytics with GoatCounter** (free, cookieless, no consent
+      banner needed). GitHub Pages provides no visitor stats.
   1. Sign up at https://www.goatcounter.com and pick a code
      (e.g. `awt-embedded` → dashboard at `awt-embedded.goatcounter.com`).
   2. Add before `</body>` in `index.html` and `privacy.html`:
@@ -73,9 +137,3 @@ Notes:
 
   3. Update "Cookies and tracking" in `privacy.html` (EN and PL), which
      currently says the site uses no analytics.
-- Add the domain to Google Search Console (DNS TXT verification, no code
-  change) and submit `sitemap.xml` (it lists both `/` and `/pl/`).
-- Create a Google Business Profile (Maps / local results for Barlinek,
-  Gorzów, Szczecin).
-- Get listed/linked: LinkedIn company page, Panorama Firm, pkt.pl, and ask
-  clients (Omni3D, LemPro) for a link or reference.
