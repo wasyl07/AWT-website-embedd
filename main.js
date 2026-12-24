@@ -7,14 +7,12 @@
           opened: "Your email app should open with the message ready. If it doesn't, write to " + EMAIL + ".",
           dark: "Switch to dark mode", light: "Switch to light mode",
           copy: "Copy email address", copied: "Email copied",
-          pause: "Pause background video", play: "Play background video",
           prev: "Previous project", next: "Next project",
           quote: "Quote request", name: "Name", company: "Company", email: "Email", services: "Services" },
     pl: { missing: "Prosimy podać imię i nazwisko oraz poprawny adres e-mail.",
           opened: "Program pocztowy powinien otworzyć się z gotową wiadomością. Jeśli tak się nie stało, prosimy o kontakt: " + EMAIL + ".",
           dark: "Włącz tryb ciemny", light: "Włącz tryb jasny",
           copy: "Kopiuj adres e-mail", copied: "Adres skopiowany",
-          pause: "Wstrzymaj film w tle", play: "Odtwórz film w tle",
           prev: "Poprzednia realizacja", next: "Następna realizacja",
           quote: "Zapytanie ofertowe", name: "Imię i nazwisko", company: "Firma", email: "E-mail", services: "Zakres współpracy" },
   };
@@ -53,21 +51,15 @@
 
   // Background videos. The poster picture stays if the visitor prefers reduced motion or saves data.
   const calm = matchMedia("(prefers-reduced-motion: reduce)").matches || (navigator.connection && navigator.connection.saveData);
-  document.querySelectorAll("video.media").forEach((video) => {
-    const btn = video.parentElement.querySelector(".playbtn");
-    let wanted = !calm;
-    const show = () => {
-      btn.classList.toggle("is-paused", !wanted);
-      btn.title = wanted ? MSG[lang].pause : MSG[lang].play;
-      btn.setAttribute("aria-label", btn.title);
-    };
-    const start = () => video.play().catch((e) => { if (e.name === "NotAllowedError") { wanted = false; show(); } });
-    btn.addEventListener("click", () => { wanted = !wanted; if (wanted) start(); else video.pause(); show(); });
-    btn.hidden = false;
-    show();
-    // plays only while it is on screen
-    new IntersectionObserver(([e]) => { if (e.isIntersecting && wanted) start(); else video.pause(); }).observe(video);
-  });
+  if (!calm) {
+    const observer = new IntersectionObserver((entries) => {
+      for (const { target: video, isIntersecting } of entries) {
+        if (isIntersecting) video.play().catch(() => {}); // Autoplay may be blocked.
+        else video.pause();
+      }
+    });
+    document.querySelectorAll("video.media").forEach((video) => observer.observe(video));
+  }
 
   // Projects: arrow buttons for the sideways scroll (swipe and trackpad work without this).
   const slider = document.querySelector(".slider");

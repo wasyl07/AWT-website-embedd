@@ -183,11 +183,7 @@ def render(lang, svc, data, labels):
         picture = f"""      <video class="media media--top" muted loop playsinline preload="none" poster="{v}-poster.webp" aria-hidden="true" tabindex="-1">
         <source src="{v}.mp4" type="video/mp4">
         <source src="{v}.webm" type="video/webm">
-      </video>
-      <button class="iconbtn playbtn" type="button" hidden>
-        <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12M15 6v12"/></svg>
-        <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5z"/></svg>
-      </button>"""
+      </video>"""
     else:
         img = f"{up}images/{svc['image']}"
         picture = (f'      <img class="media" src="{img}-1600.webp" srcset="{img}-1600.webp 1600w, {img}-2400.webp 2400w" '
