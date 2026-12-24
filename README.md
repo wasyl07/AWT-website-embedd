@@ -17,8 +17,7 @@ Static site, no build step at deploy time:
     main.js      theme toggle, language preference, background video, contact form
     privacy.html privacy policy (EN/PL, own small language switch)
     images/      project pictures (WebP): 4:3 (800, 1600 px) for phones,
-                 "-wide" 16:9 (1600, 2400 px) for full-screen backgrounds;
-                 placeholder-workshop.svg stands in for a missing photo
+                 "-wide" 16:9 (1600, 2400 px) for full-screen backgrounds
     video/       background videos (WebM + MP4, no sound) and their posters
     fonts/       self-hosted IBM Plex (Latin + Latin Extended), OFL licence
     og-image.png link preview image (1200x630)
@@ -51,12 +50,8 @@ Structured data (schema.org business info) is in the `<head>` of `index.html`.
 
 ### Pictures and videos
 
-One picture is still a placeholder with a visible label: workshop and team
-(`placeholder-workshop.svg`, About section). To put a photo in, save it in
-`images/` as WebP, find the `PLACEHOLDER picture` comment in `index.html`,
-change the `<img>` to the new file and add an `alt` text (`data-i18n-alt`),
-and delete the `<p class="placeholder">` line under it. Then delete `ph.about`
-from `i18n/pl.json` and run both build scripts.
+Pictures of boards, the server rack and the building are computer renders, and
+their captions say so. Change the caption when you replace one with a photo.
 
 Full-screen pictures are 16:9. Text covers the left side and the bottom, so
 keep the subject to the right.
@@ -65,7 +60,8 @@ Background videos are `video/<name>.webm`, `.mp4` and `-poster.webp`. Keep them
 short, silent and small. They do not play for visitors who prefer reduced
 motion or save data.
 
-- `hero`: Blender renders of the three project boards.
+- `hero`: one Blender render per project board, with a slow zoom and
+  crossfades.
 - `ets-test-en`, `ets-test-pl`: the ETS app (English and Polish interface)
   running its demo project on the simulated tester, sped up. The production testing page uses it too.
 
@@ -122,8 +118,8 @@ Tick items off on GitHub (task lists are clickable there).
       process, typical timelines, what the client provides, technologies,
       3–5 service-specific FAQs (`content/services.json`)
 - [ ] Add photos of ETS, boards, workbench and team (home page: hero, ETS,
-      projects, about; the about picture is a
-      placeholder, see "Pictures and videos") with descriptive
+      projects, about; the rack and building
+      are renders, see "Pictures and videos") with descriptive
       `alt` text
 - [ ] Add client quotes (ask Omni3D, LemPro)
 - [ ] 2–4 case study pages (sector only, no client names): problem,

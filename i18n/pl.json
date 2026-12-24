@@ -94,7 +94,8 @@
   "p6.text": "Interfejs do diagnostyki samochodowej ze złączem OBD. Ma dwa izolowane kanały CAN, widoczne w systemie Linux jako standardowe interfejsy SocketCAN dzięki wbudowanemu sterownikowi gs_usb.",
   "p6.alt": "Zielona płytka drukowana z czarną wtyczką OBD z przodu i złączem USB-C z tyłu",
   "p6.caption": "Wizualizacja komputerowa izolowanego konwertera CAN–USB.",
-  "ph.about": "Miejsce na zdjęcie: warsztat i zespół",
   "ets.caption": "Aplikacja ETS wykonuje test demonstracyjny na symulowanym urządzeniu. Nagranie przyspieszone.",
-  "mon.caption": "Wizualizacja komputerowa szafy serwerowej."
+  "mon.caption": "Wizualizacja komputerowa szafy serwerowej.",
+  "about.alt": "Dwukondygnacyjny budynek z ciemną elewacją, oświetlonymi oknami i podświetlonym napisem AWT o zmierzchu",
+  "about.caption": "Wizualizacja komputerowa."
 }
