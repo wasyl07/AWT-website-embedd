@@ -70,7 +70,7 @@ def main() -> int:
         '<a href="./" data-lang="pl" hreflang="pl" lang="pl" aria-current="page">PL</a>')
 
     # Relative asset/page paths now live one level up.
-    s = re.sub(r'\b(href|src)="(?!#|https?:|mailto:|tel:|/|\.\./|\./)([^"]+)"', r'\1="../\2"', s)
+    s = re.sub(r'\b(href|src|poster)="(?!#|https?:|mailto:|tel:|/|\.\./|\./)([^"]+)"', r'\1="../\2"', s)
 
     # Service links point to the Polish service pages (see tools/build_services.py).
     for svc in services:

@@ -51,12 +51,13 @@
     "knowsAbout": ["Embedded systems", "Electronics design", "PCB design", "Firmware development", "Prototyping", "Production testing", "OTA updates", "IoT device monitoring"]
   }
   </script>
+  <link rel="preload" as="image" href="video/hero-poster.webp" type="image/webp">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
 
-  <header class="topbar">
+  <header class="topbar topbar--media">
     <div class="wrap topbar__inner">
       <a class="brand" href="#top" aria-label="AWT — home">
         <svg class="brand__logo" viewBox="0 0 32 32" aria-hidden="true">
@@ -69,9 +70,9 @@
         </span>
       </a>
       <nav class="nav" aria-label="Main">
+        <a href="#projects" data-i18n="nav.projects">Projects</a>
         <a href="#ets" data-i18n="nav.ets">Testing</a>
         <a href="#monitoring" data-i18n="nav.mon">Monitoring</a>
-        <a href="#projects" data-i18n="nav.projects">Projects</a>
         <a href="#services" data-i18n="nav.services">Services</a>
         <a href="#about" data-i18n="nav.about">About</a>
         <a href="#faq" data-i18n="nav.faq">FAQ</a>
@@ -90,7 +91,7 @@
     </div>
   </header>
 
-  <!-- Contact panel: stays on screen while scrolling -->
+  <!-- Contact panel: stays on screen while scrolling, steps aside at the contact section -->
   <aside class="quick" aria-labelledby="quick-h">
     <p class="quick__h" id="quick-h" data-i18n="quick.h">Contact</p>
     <a href="tel:+48669160010"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.5h3l1.5 4-2 1.5a11 11 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7a2 2 0 0 1 2-2.2z"/></svg><span>+48 669 160 010</span></a>
@@ -99,7 +100,12 @@
 
   <main id="main">
     <!-- HERO -->
-    <section class="hero" id="top">
+    <section class="hero hero--full on-media" id="top">
+      <!-- Decorative. main.js starts it, unless the visitor asked for reduced motion or data saving. -->
+      <video class="media" id="hero-video" muted loop playsinline preload="none" poster="video/hero-poster.webp" aria-hidden="true" tabindex="-1">
+        <source src="video/hero.webm" type="video/webm">
+        <source src="video/hero.mp4" type="video/mp4">
+      </video>
       <div class="wrap">
         <h1 data-i18n="hero.title">Electronics and firmware design. Production testing on our own test station.</h1>
         <p class="lede" data-i18n="hero.lede">We design circuit boards and write firmware for Nordic, STM32, Microchip and TI microcontrollers. We build prototypes and small batches, starting from one unit, and test each one before it ships. If you need it, we also monitor and update your devices remotely from our own servers.</p>
@@ -114,6 +120,10 @@
           <li data-i18n="fact.srv">Own telemetry and OTA servers</li>
         </ul>
       </div>
+      <button class="iconbtn playbtn" type="button" id="video-toggle" hidden>
+        <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12M15 6v12"/></svg>
+        <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5z"/></svg>
+      </button>
     </section>
 
     <!-- CLIENTS -->
@@ -127,103 +137,112 @@
       </div>
     </section>
 
+    <!-- PROJECTS: full-screen pictures; on large screens each one slides over the previous -->
+    <section class="showcase" id="projects" aria-labelledby="projects-h">
+      <div class="wrap showcase__head">
+        <h2 id="projects-h" data-i18n="work.title">Projects</h2>
+      </div>
+      <div class="stack">
+        <article class="panel on-media">
+          <picture>
+            <source media="(max-width: 900px)" srcset="images/motion-sensor-800.webp 800w, images/motion-sensor-1600.webp 1600w" sizes="134vw">
+            <img class="media" src="images/motion-sensor-wide-1600.webp" srcset="images/motion-sensor-wide-1600.webp 1600w, images/motion-sensor-wide-2400.webp 2400w" sizes="100vw" width="2400" height="1350" loading="lazy" decoding="async" alt="Small green sensor board with a USB-C port, a slide switch and a chip antenna" data-i18n-alt="p2.alt">
+          </picture>
+          <div class="wrap panel__body">
+            <h3 data-i18n="p2.title">Wireless motion sensor</h3>
+            <p data-i18n="p2.text">A battery-powered smart sensor with Bluetooth LE 6.3. On-chip sensor fusion combines accelerometer, gyroscope and magnetometer data to track motion. Several sensors stream to one hub at the same time, and firmware is updated over BLE (FOTA).</p>
+            <p class="links"><a href="services/electronics-design/" data-i18n="svc.s1">Electronics and firmware design</a> · <a href="services/ota-updates/" data-i18n="svc.s3">Remote updates (OTA)</a></p>
+            <p class="panel__caption" data-i18n="p2.caption">Computer render of the sensor board.</p>
+          </div>
+        </article>
+        <article class="panel on-media">
+          <picture>
+            <source media="(max-width: 900px)" srcset="images/agv-controller-800.webp 800w, images/agv-controller-1600.webp 1600w" sizes="134vw">
+            <img class="media" src="images/agv-controller-wide-1600.webp" srcset="images/agv-controller-wide-1600.webp 1600w, images/agv-controller-wide-2400.webp 2400w" sizes="100vw" width="2400" height="1350" loading="lazy" decoding="async" alt="Green AGV controller board mounted on top of a BeagleBone Black computer" data-i18n-alt="p3.alt">
+          </picture>
+          <div class="wrap panel__body">
+            <h3 data-i18n="p3.title">AGV controller</h3>
+            <p data-i18n="p3.text">A Linux controller for autonomous ground vehicles (AGV), designed to run ArduPilot with sensors connected through the Linux IIO subsystem. Servo and motor outputs are wired to the processor's programmable real-time units (PRU) for precise real-time control.</p>
+            <p class="links"><a href="services/electronics-design/" data-i18n="svc.s1">Electronics and firmware design</a></p>
+            <p class="panel__caption" data-i18n="p3.caption">Computer render of the controller board on a BeagleBone Black.</p>
+          </div>
+        </article>
+        <article class="panel on-media">
+          <picture>
+            <source media="(max-width: 900px)" srcset="images/can-usb-bridge-800.webp 800w, images/can-usb-bridge-1600.webp 1600w" sizes="134vw">
+            <img class="media" src="images/can-usb-bridge-wide-1600.webp" srcset="images/can-usb-bridge-wide-1600.webp 1600w, images/can-usb-bridge-wide-2400.webp 2400w" sizes="100vw" width="2400" height="1350" loading="lazy" decoding="async" alt="Green circuit board with a black OBD plug at the front and a USB-C port at the back" data-i18n-alt="p6.alt">
+          </picture>
+          <div class="wrap panel__body">
+            <h3 data-i18n="p6.title">Isolated CAN to USB bridge</h3>
+            <p data-i18n="p6.text">An interface for car diagnostics with an OBD connector. It has two isolated CAN channels, which appear in Linux as standard SocketCAN interfaces using the built-in gs_usb driver.</p>
+            <p class="links"><a href="services/electronics-design/" data-i18n="svc.s1">Electronics and firmware design</a></p>
+            <p class="panel__caption" data-i18n="p6.caption">Computer render of the isolated CAN to USB bridge.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
     <!-- TEST STATION -->
-    <section class="section" id="ets">
-      <div class="wrap split">
+    <section class="panel on-media" id="ets">
+      <!-- PLACEHOLDER picture: see "Replacing placeholders" in README.md -->
+      <img class="media" src="images/placeholder-test-station.svg" width="2400" height="1350" loading="lazy" decoding="async" alt="">
+      <p class="placeholder" data-i18n="ph.ets">Photo placeholder: test station</p>
+      <div class="wrap panel__body panel__body--wide">
         <h2 data-i18n="ets.title">ETS, our own test station</h2>
-        <div class="prose">
+        <div class="cols">
           <p data-i18n="ets.p1">ETS tests electronics automatically. It prepares each unit, runs a sequence of tests and reports pass or fail. We designed its electronics, firmware and PC application ourselves.</p>
           <p data-i18n="ets.p2">We use it to test our customers' products during production, including boards made by other manufacturers. For each product we prepare a dedicated test setup and check it on sample units, some of them deliberately faulty.</p>
           <p data-i18n="ets.p3">You receive a recorded result for every unit. If a device comes back later, you can check how it tested before shipping.</p>
-          <p class="more"><a href="services/production-testing/" data-i18n="ets.more">How production testing works</a></p>
         </div>
+        <p class="links"><a href="services/production-testing/" data-i18n="ets.more">How production testing works</a></p>
       </div>
     </section>
 
     <!-- MONITORING -->
-    <section class="section" id="monitoring">
-      <div class="wrap split">
+    <section class="panel on-media" id="monitoring">
+      <!-- PLACEHOLDER picture: see "Replacing placeholders" in README.md -->
+      <img class="media" src="images/placeholder-monitoring.svg" width="2400" height="1350" loading="lazy" decoding="async" alt="">
+      <p class="placeholder" data-i18n="ph.mon">Photo placeholder: servers and monitoring panel</p>
+      <div class="wrap panel__body panel__body--wide">
         <h2 data-i18n="mon.title">Device monitoring on our own servers</h2>
-        <div class="prose">
+        <div class="cols">
           <p data-i18n="mon.p1">We run remote telemetry and firmware updates (OTA) on server hardware that we own and maintain. Your devices send their status and measurements, and you see them in one panel. You get an alert when a device reports a fault, an unusual reading or stops communicating.</p>
           <p data-i18n="mon.p2">When the firmware needs a fix, we send the update from the same servers. It goes to a few devices first and then to the rest.</p>
           <p data-i18n="mon.p3">This service is optional. You do not need to set up or maintain any servers yourself.</p>
-          <p class="more"><a href="services/device-monitoring/" data-i18n="mon.more">More about device monitoring</a></p>
         </div>
-      </div>
-    </section>
-
-    <!-- PROJECTS -->
-    <section class="section" id="projects">
-      <div class="wrap split">
-        <h2 data-i18n="work.title">Projects</h2>
-        <div class="rows">
-          <article class="row">
-            <h3 data-i18n="p2.title">Wireless motion sensor</h3>
-            <div>
-              <p data-i18n="p2.text">A battery-powered smart sensor with Bluetooth LE 6.3. On-chip sensor fusion combines accelerometer, gyroscope and magnetometer data to track motion. Several sensors stream to one hub at the same time, and firmware is updated over BLE (FOTA).</p>
-              <p class="row__links"><a href="services/electronics-design/" data-i18n="svc.s1">Electronics and firmware design</a> · <a href="services/ota-updates/" data-i18n="svc.s3">Remote updates (OTA)</a></p>
-              <figure class="row__fig">
-                <img src="images/motion-sensor-1600.webp" srcset="images/motion-sensor-800.webp 800w, images/motion-sensor-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 480px" width="1600" height="1200" loading="lazy" decoding="async" alt="Small green sensor board with a USB-C port, a slide switch and a chip antenna" data-i18n-alt="p2.alt">
-                <figcaption data-i18n="p2.caption">Computer render of the sensor board.</figcaption>
-              </figure>
-            </div>
-          </article>
-          <article class="row">
-            <h3 data-i18n="p3.title">AGV controller</h3>
-            <div>
-              <p data-i18n="p3.text">A Linux controller for autonomous ground vehicles (AGV), designed to run ArduPilot with sensors connected through the Linux IIO subsystem. Servo and motor outputs are wired to the processor's programmable real-time units (PRU) for precise real-time control.</p>
-              <p class="row__links"><a href="services/electronics-design/" data-i18n="svc.s1">Electronics and firmware design</a></p>
-              <figure class="row__fig">
-                <img src="images/agv-controller-1600.webp" srcset="images/agv-controller-800.webp 800w, images/agv-controller-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 480px" width="1600" height="1200" loading="lazy" decoding="async" alt="Green AGV controller board mounted on top of a BeagleBone Black computer" data-i18n-alt="p3.alt">
-                <figcaption data-i18n="p3.caption">Computer render of the controller board on a BeagleBone Black.</figcaption>
-              </figure>
-            </div>
-          </article>
-          <article class="row">
-            <h3 data-i18n="p6.title">Isolated CAN to USB bridge</h3>
-            <div>
-              <p data-i18n="p6.text">An interface for car diagnostics with an OBD connector. It has two isolated CAN channels, which appear in Linux as standard SocketCAN interfaces using the built-in gs_usb driver.</p>
-              <p class="row__links"><a href="services/electronics-design/" data-i18n="svc.s1">Electronics and firmware design</a></p>
-              <figure class="row__fig">
-                <img src="images/can-usb-bridge-1600.webp" srcset="images/can-usb-bridge-800.webp 800w, images/can-usb-bridge-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 480px" width="1600" height="1200" loading="lazy" decoding="async" alt="Green circuit board with a black OBD plug at the front and a USB-C port at the back" data-i18n-alt="p6.alt">
-                <figcaption data-i18n="p6.caption">Computer render of the isolated CAN to USB bridge.</figcaption>
-              </figure>
-            </div>
-          </article>
-        </div>
+        <p class="links"><a href="services/device-monitoring/" data-i18n="mon.more">More about device monitoring</a></p>
       </div>
     </section>
 
     <!-- SERVICES -->
     <section class="section" id="services">
-      <div class="wrap split">
-        <div>
+      <div class="wrap">
+        <header class="section__head">
           <h2 data-i18n="services.title">Services</h2>
           <p class="section__intro" data-i18n="services.intro">Each service is available on its own or as part of a complete project.</p>
-        </div>
-        <div class="rows">
-          <article class="row">
+        </header>
+        <div class="cards">
+          <article class="card">
             <h3><a href="services/electronics-design/" data-i18n="svc.s1">Electronics and firmware design</a></h3>
             <p data-i18n="s1.text">Schematics, PCB layout, firmware and working prototypes. We also take on single tasks for existing engineering teams.</p>
           </article>
-          <article class="row">
+          <article class="card">
             <h3><a href="services/hardware-integration/" data-i18n="svc.s6">Sensor and module integration</a></h3>
             <p data-i18n="s6.text">Drivers and integration code for sensors, displays and wireless modules, tested on your device.</p>
           </article>
-          <article class="row">
+          <article class="card">
             <h3><a href="services/production-testing/" data-i18n="svc.s2">Production testing</a></h3>
             <p data-i18n="s2.text">Test setups for your product and testing of every unit. We also run durability tests.</p>
           </article>
-          <article class="row">
+          <article class="card">
             <h3><a href="services/electronics-production/" data-i18n="svc.s5">Small-series production</a></h3>
             <p data-i18n="s5.text">Component sourcing, assembly, programming and final testing, from a single unit to medium batches.</p>
           </article>
-          <article class="row">
+          <article class="card">
             <h3><a href="services/ota-updates/" data-i18n="svc.s3">Remote updates (OTA)</a></h3>
             <p data-i18n="s3.text">Firmware updates for devices already in use, with staged rollout and automatic rollback if an update fails.</p>
           </article>
-          <article class="row">
+          <article class="card">
             <h3><a href="services/device-monitoring/" data-i18n="svc.s4">Device monitoring</a></h3>
             <p data-i18n="s4.text">The status of all devices in one panel, with alerts for faults, unusual readings and lost communication.</p>
           </article>
@@ -233,18 +252,23 @@
 
     <!-- ABOUT -->
     <section class="section" id="about">
-      <div class="wrap split">
-        <h2 data-i18n="about.title">About AWT</h2>
+      <div class="wrap about">
         <div class="prose">
+          <h2 data-i18n="about.title">About AWT</h2>
           <p data-i18n="about.p1">We are based in Poland and work with clients across Europe in English and Polish. We have 5 years of experience in embedded electronics and firmware.</p>
           <p data-i18n="about.p2">Design, programming and testing are done by the same team. When a test finds a problem, the people who designed the board and wrote the code fix it.</p>
+        </div>
+        <!-- PLACEHOLDER picture: see "Replacing placeholders" in README.md -->
+        <div class="about__pic">
+          <img src="images/placeholder-workshop.svg" width="2400" height="1350" loading="lazy" decoding="async" alt="">
+          <p class="placeholder" data-i18n="ph.about">Photo placeholder: workshop and team</p>
         </div>
       </div>
     </section>
 
     <!-- FAQ -->
     <section class="section" id="faq">
-      <div class="wrap split">
+      <div class="wrap faq">
         <h2 data-i18n="faq.title">Common questions</h2>
         <div class="faq__list">
           <details><summary data-i18n="q1">Do I need a technical specification?</summary><p data-i18n="a1">No. A short description or a sketch is enough. We prepare the requirements with you before design work starts.</p></details>
@@ -260,9 +284,10 @@
     </section>
 
     <!-- CONTACT -->
-    <section class="section section--alt" id="contact">
+    <section class="section section--media" id="contact">
+      <img class="media" src="images/can-usb-bridge-wide-1600.webp" srcset="images/can-usb-bridge-wide-1600.webp 1600w, images/can-usb-bridge-wide-2400.webp 2400w" sizes="100vw" width="2400" height="1350" loading="lazy" decoding="async" alt="">
       <div class="wrap contact">
-        <div class="contact__intro">
+        <div class="contact__intro on-media">
           <h2 data-i18n="contact.title">Tell us about your project</h2>
           <p class="section__intro" data-i18n="contact.text">Describe the product or problem and the current stage of the project. We reply within two working days. The first call is free.</p>
 

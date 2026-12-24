@@ -94,5 +94,8 @@
   "p6.title": "Izolowany konwerter CAN–USB",
   "p6.text": "Interfejs do diagnostyki samochodowej ze złączem OBD. Ma dwa izolowane kanały CAN, widoczne w systemie Linux jako standardowe interfejsy SocketCAN dzięki wbudowanemu sterownikowi gs_usb.",
   "p6.alt": "Zielona płytka drukowana z czarną wtyczką OBD z przodu i złączem USB-C z tyłu",
-  "p6.caption": "Wizualizacja komputerowa izolowanego konwertera CAN–USB."
+  "p6.caption": "Wizualizacja komputerowa izolowanego konwertera CAN–USB.",
+  "ph.ets": "Miejsce na zdjęcie: stanowisko testowe",
+  "ph.mon": "Miejsce na zdjęcie: serwery i panel monitoringu",
+  "ph.about": "Miejsce na zdjęcie: warsztat i zespół"
 }

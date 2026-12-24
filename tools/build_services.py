@@ -175,6 +175,14 @@ def render(lang, svc, data, labels):
     </section>
 
 """ if svc["projects"] else ""
+    # Decorative background. "image" is a file name in images/ without size and extension.
+    img = svc["image"]
+    if img.startswith("placeholder-"):
+        picture = f'      <img class="media" src="{up}images/{img}.svg" width="2400" height="1350" alt="">\n' \
+                  f'      <p class="placeholder">{esc(ui["placeholder"])}</p>'
+    else:
+        picture = (f'      <img class="media" src="{up}images/{img}-1600.webp" srcset="{up}images/{img}-1600.webp 1600w, '
+                   f'{up}images/{img}-2400.webp 2400w" sizes="100vw" width="2400" height="1350" fetchpriority="high" alt="">')
     others = "\n".join(
         f'          <li><a href="{up}{page_path(lang, s)}">{esc(s[lang]["name"])}</a></li>'
         for s in data["services"] if s is not svc)
@@ -224,7 +232,7 @@ def render(lang, svc, data, labels):
 <body>
   <a class="skip" href="#main">{esc(L['skip'])}</a>
 
-  <header class="topbar">
+  <header class="topbar topbar--media">
     <div class="wrap topbar__inner">
       <a class="brand" href="{home}" aria-label="AWT — home">
         <svg class="brand__logo" viewBox="0 0 32 32" aria-hidden="true">
@@ -237,9 +245,9 @@ def render(lang, svc, data, labels):
         </span>
       </a>
       <nav class="nav" aria-label="Main">
+        <a href="{home}#projects">{esc(L['nav.projects'])}</a>
         <a href="{home}#ets">{esc(L['nav.ets'])}</a>
         <a href="{home}#monitoring">{esc(L['nav.mon'])}</a>
-        <a href="{home}#projects">{esc(L['nav.projects'])}</a>
         <a href="{home}#services">{esc(L['nav.services'])}</a>
         <a href="{home}#about">{esc(L['nav.about'])}</a>
         <a href="{home}#faq">{esc(L['nav.faq'])}</a>
@@ -259,7 +267,8 @@ def render(lang, svc, data, labels):
   </header>
 
   <main id="main">
-    <section class="hero hero--page" id="top">
+    <section class="hero hero--page on-media" id="top">
+{picture}
       <div class="wrap">
         <nav class="crumbs" aria-label="Breadcrumb">
           <a href="{home}">{esc(ui['home'])}</a> <span aria-hidden="true">/</span>

@@ -14,9 +14,12 @@ Static site, no build step at deploy time:
     tools/build_services.py generates services/*/ (EN), pl/uslugi/*/ (PL)
                            and sitemap.xml — do not edit those by hand
     styles.css   styles
-    main.js      theme toggle, language preference, contact form
+    main.js      theme toggle, language preference, background video, contact form
     privacy.html privacy policy (EN/PL, own small language switch)
-    images/      project pictures (WebP, 800 and 1600 px wide)
+    images/      project pictures (WebP): 4:3 (800, 1600 px) for phones,
+                 "-wide" 16:9 (1600, 2400 px) for full-screen backgrounds;
+                 placeholder-*.svg stand in for photos that do not exist yet
+    video/       hero background video (WebM + MP4, no sound) and its poster
     fonts/       self-hosted IBM Plex (Latin + Latin Extended), OFL licence
     og-image.png link preview image (1200x630)
     robots.txt, sitemap.xml
@@ -45,6 +48,26 @@ the URL, so avoid that once the pages are indexed.
 The Polish page has its own title/description (in `tools/build_pl.py`), and
 both pages carry `hreflang` links so Google shows the right language.
 Structured data (schema.org business info) is in the `<head>` of `index.html`.
+
+### Replacing placeholders
+
+Three pictures are placeholders, each with a visible label: the test station
+(`placeholder-test-station.svg`), servers and monitoring
+(`placeholder-monitoring.svg`), workshop and team (`placeholder-workshop.svg`).
+To put a photo in:
+
+1. Save it in `images/` as WebP, `name-1600.webp` and `name-2400.webp`, 16:9.
+   Text covers the left side and the bottom, so keep the subject to the right.
+2. In `index.html`, find the `PLACEHOLDER picture` comment. Change the `<img>`
+   to the new file, and delete the `<p class="placeholder">` line under it.
+3. Delete its key (`ph.ets`, `ph.mon` or `ph.about`) from `i18n/pl.json`.
+4. The service pages use the first two as well: change `"image"` in
+   `content/services.json` to `name` (without size and extension).
+5. Run both build scripts.
+
+To replace the background video, overwrite `video/hero.webm`, `video/hero.mp4`
+and `video/hero-poster.webp` (its first frame). Keep it short, silent and small.
+It does not play for visitors who prefer reduced motion or save data.
 
 Run locally:
 
@@ -96,7 +119,8 @@ Tick items off on GitHub (task lists are clickable there).
       process, typical timelines, what the client provides, technologies,
       3–5 service-specific FAQs (`content/services.json`)
 - [ ] Add photos of ETS, boards, workbench and team (home page: hero, ETS,
-      projects, about; the site has no images yet) with descriptive
+      projects, about; the ETS, monitoring and about pictures are
+      placeholders, see "Replacing placeholders") with descriptive
       `alt` text
 - [ ] Add client quotes (ask Omni3D, LemPro)
 - [ ] 2–4 case study pages (sector only, no client names): problem,

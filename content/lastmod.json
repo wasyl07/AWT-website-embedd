@@ -1,35 +1,35 @@
 {
   "index.html": {
     "date": "2026-12-24",
-    "hash": "ca449b51bebd0fe4"
+    "hash": "42653e6c745d9dca"
   },
   "pl/index.html": {
     "date": "2026-12-24",
-    "hash": "a6ff2df4f37ff725"
+    "hash": "61256986353cc09e"
   },
   "pl/uslugi/aktualizacje-ota/index.html": {
     "date": "2026-12-24",
-    "hash": "dcbf12c3ea5967ea"
+    "hash": "921f9ab718ebaed2"
   },
   "pl/uslugi/integracja-podzespolow/index.html": {
     "date": "2026-12-24",
-    "hash": "5759a444b919720b"
+    "hash": "cfe6207735b845ee"
   },
   "pl/uslugi/monitoring-urzadzen/index.html": {
     "date": "2026-12-24",
-    "hash": "f11710a3bdcca9cb"
+    "hash": "33beb42067a0a274"
   },
   "pl/uslugi/produkcja-elektroniki/index.html": {
     "date": "2026-12-24",
-    "hash": "761a8921d4b67581"
+    "hash": "0298a0965ad6f4cb"
   },
   "pl/uslugi/projektowanie-elektroniki/index.html": {
     "date": "2026-12-24",
-    "hash": "2c8b3bb79746a3cf"
+    "hash": "2df4bda44861eb5d"
   },
   "pl/uslugi/testowanie-elektroniki/index.html": {
     "date": "2026-12-24",
-    "hash": "973780d23cff07c8"
+    "hash": "76b598e9ec03acdc"
   },
   "privacy.html": {
     "date": "2026-11-07",
@@ -37,26 +37,26 @@
   },
   "services/device-monitoring/index.html": {
     "date": "2026-12-24",
-    "hash": "43d4192f005da88d"
+    "hash": "0ec44e0d8ee8004f"
   },
   "services/electronics-design/index.html": {
     "date": "2026-12-24",
-    "hash": "b37c32e133ecd399"
+    "hash": "203fed5e99c2f6fd"
   },
   "services/electronics-production/index.html": {
     "date": "2026-12-24",
-    "hash": "18739513bd5b87a7"
+    "hash": "be5842ccd7246c39"
   },
   "services/hardware-integration/index.html": {
     "date": "2026-12-24",
-    "hash": "4a24df0d7b2c5b43"
+    "hash": "88d1203bf5e09372"
   },
   "services/ota-updates/index.html": {
     "date": "2026-12-24",
-    "hash": "9968215dc145f5cd"
+    "hash": "853d3ad58286c91a"
   },
   "services/production-testing/index.html": {
     "date": "2026-12-24",
-    "hash": "a162eec2851a3f52"
+    "hash": "5ac1232e2fd2347d"
   }
 }
