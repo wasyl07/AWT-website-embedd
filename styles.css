@@ -263,9 +263,9 @@ a { color: inherit; }
 /* about */
 .about { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: clamp(32px, 6vw, 96px); align-items: center; }
 .about h2 { margin-bottom: 24px; }
-.about__pic { margin: 0; }
-.about__pic img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 12px; }
-.about__pic figcaption { margin-top: 10px; font-size: 13px; color: var(--muted); }
+.about__logo { display: flex; align-items: center; justify-content: center; gap: clamp(16px, 2vw, 28px); }
+.about__logo .brand__logo { width: clamp(96px, 12vw, 168px); height: auto; }
+.about__logo span { font-weight: 600; font-size: clamp(64px, 8vw, 116px); line-height: 1; letter-spacing: .04em; }
 
 /* service pages: lists, options, related projects */
 .deliv { list-style: disc; padding-left: 20px; }
