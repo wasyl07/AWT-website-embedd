@@ -78,8 +78,8 @@
   "form.message": "Opis projektu",
   "footer.contact": "Kontakt",
   "nav.mon": "Monitoring",
-  "fact.srv": "Własne serwery telemetrii i OTA",
-  "mon.title": "Monitoring urządzeń na własnych serwerach",
+  "fact.srv": "Monitoring urządzeń i aktualizacje OTA na własnych serwerach",
+  "mon.title": "Monitoring urządzeń i aktualizacje OTA na własnych serwerach",
   "mon.p1": "Zdalna telemetria i aktualizacje oprogramowania (OTA) działają na sprzęcie serwerowym, który jest naszą własnością i który sami utrzymujemy. Urządzenia przesyłają swój stan i pomiary, które są widoczne w jednym panelu. W przypadku usterki, nietypowego odczytu lub braku komunikacji wysyłane jest powiadomienie.",
   "mon.p2": "Gdy oprogramowanie wymaga poprawki, wysyłamy aktualizację z tych samych serwerów. Trafia ona najpierw do kilku urządzeń, a następnie do pozostałych.",
   "mon.p3": "Usługa jest opcjonalna. Klient nie musi uruchamiać ani utrzymywać własnych serwerów.",
@@ -97,5 +97,5 @@
   "stage.testing": "Testy",
   "stage.testing.text": "Przed wysyłką sprawdzamy każdy wyprodukowany przez nas egzemplarz za pomocą ETS i zapisujemy wynik.",
   "stage.maintenance": "Utrzymanie",
-  "stage.maintenance.text": "Po wdrożeniu możemy monitorować urządzenia i zdalnie aktualizować ich oprogramowanie."
+  "stage.maintenance.text": "Po wdrożeniu możemy monitorować urządzenia i dostarczać aktualizacje oprogramowania (OTA), korzystając z własnych serwerów."
 }
