@@ -32,9 +32,9 @@
 
   "projects": {
     "p1": {
-      "en": { "title": "ETS, our own test station",
+      "en": { "title": "ETS – Our own testing solution",
               "text": "ETS tests electronics automatically. It prepares each unit, runs a sequence of tests and reports pass or fail." },
-      "pl": { "title": "ETS, własne stanowisko testowe",
+      "pl": { "title": "ETS – Własne rozwiązanie testowe",
               "text": "ETS automatycznie testuje elektronikę. Przygotowuje egzemplarz, wykonuje sekwencję testów i podaje wynik pozytywny lub negatywny." }
     },
     "p2": {
@@ -189,7 +189,7 @@
         "lede": "We test every unit on a setup prepared for your product. The result of each test is recorded.",
         "body": [
           "A fault found during [production](s5) is cheap to fix. The same fault found by your customer means a return and a repair. A test setup prepared for your product checks each unit automatically and records pass or fail.",
-          "The tests run on ETS, our own test station, so we do not start from zero with each new product. We also run durability tests, which show how a device holds up over long use."
+          "The tests run on ETS, our own testing solution, so we do not start from zero with each new product. We also run durability tests, which show how a device holds up over long use."
         ],
         "deliv": ["Every unit checked", "Test equipment made for your product", "A recorded result for every unit", "Durability testing"],
         "fit": ["You are starting series production and need to know every unit works.", "Your customers or audits require test records."],
@@ -212,7 +212,7 @@
         "lede": "Testujemy każdy egzemplarz na stanowisku przygotowanym dla danego produktu. Wynik każdego testu jest rejestrowany.",
         "body": [
           "Wada wykryta podczas [produkcji](s5) generuje niewielki koszt. Ta sama wada wykryta przez klienta oznacza zwrot i naprawę. Zestaw przygotowany dla danego produktu automatycznie sprawdza każdy egzemplarz i zapisuje wynik.",
-          "Testy prowadzimy na własnym stanowisku ETS, dzięki czemu przygotowanie nowego produktu nie zaczyna się od zera. Wykonujemy również testy trwałościowe, które pokazują zachowanie urządzenia podczas długotrwałej pracy."
+          "Testy prowadzimy z użyciem ETS, własnego rozwiązania testowego, dzięki czemu przygotowanie nowego produktu nie zaczyna się od zera. Wykonujemy również testy trwałościowe, które pokazują zachowanie urządzenia podczas długotrwałej pracy."
         ],
         "deliv": ["Kontrola każdego egzemplarza", "Dedykowane stanowisko testowe", "Rejestr wyników testów", "Testy trwałościowe"],
         "fit": ["Uruchomienie produkcji seryjnej wymaga pewności, że każdy egzemplarz działa.", "Klienci lub audyty wymagają dokumentacji testów."],

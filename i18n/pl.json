@@ -68,7 +68,7 @@
   "fact.exp": "5 lat doświadczenia",
   "fact.proto": "Prototyp zwykle w 8–10 tygodni",
   "fact.batch": "Serie od 1 sztuki",
-  "ets.title": "ETS, własne stanowisko testowe",
+  "ets.title": "ETS – Własne rozwiązanie testowe",
   "ets.p1": "ETS automatycznie testuje elektronikę. Przygotowuje egzemplarz, wykonuje sekwencję testów i podaje wynik pozytywny lub negatywny. Elektronikę, oprogramowanie wbudowane i aplikację PC opracowaliśmy samodzielnie.",
   "ets.p2": "Klient otrzymuje zapisany wynik dla każdego egzemplarza. Jeśli urządzenie wróci z reklamacją, można sprawdzić jego wynik sprzed wysyłki.",
   "ets.more": "Przebieg testów produkcyjnych",
