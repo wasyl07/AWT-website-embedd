@@ -215,6 +215,10 @@ a { color: inherit; }
 /* full-screen picture panels: projects, test station, monitoring */
 /* screen recording: the test blocks are at the top left, so shade only from below */
 #ets::before { background: linear-gradient(to top, rgba(12, 14, 17, .97) 30%, rgba(12, 14, 17, .86) 48%, rgba(12, 14, 17, .12) 72%); }
+/* three text columns reach the bright side of the picture */
+@media (min-width: 901px) {
+  #monitoring::before { background: linear-gradient(to top, rgba(12, 14, 17, .9) 34%, rgba(12, 14, 17, .74) 46%, rgba(12, 14, 17, 0) 72%), linear-gradient(to right, rgba(12, 14, 17, .6), rgba(12, 14, 17, 0) 60%); }
+}
 .hero--page:has(.playbtn) { padding-bottom: 112px; }
 
 /* projects: one screen, scrolled sideways */
