@@ -39,9 +39,9 @@
     },
     "p2": {
       "en": { "title": "Wireless motion sensor",
-              "text": "A battery-powered smart sensor with Bluetooth LE 6.3. On-chip sensor fusion combines accelerometer, gyroscope and magnetometer data to track motion. Several sensors stream to one hub at the same time, and firmware is updated over BLE (FOTA)." },
+              "text": "A battery-powered smart sensor with Bluetooth Low Energy. On-chip sensor fusion combines accelerometer, gyroscope and magnetometer data to track motion. Several sensors stream to one hub at the same time, and firmware is updated over BLE (FOTA)." },
       "pl": { "title": "Bezprzewodowy czujnik ruchu",
-              "text": "Zasilany bateryjnie inteligentny czujnik z Bluetooth LE 6.3. Wbudowana fuzja danych z akcelerometru, żyroskopu i magnetometru umożliwia śledzenie ruchu. Kilka czujników jednocześnie przesyła dane do jednej stacji bazowej, a oprogramowanie jest aktualizowane przez BLE (FOTA)." }
+              "text": "Zasilany bateryjnie inteligentny czujnik z Bluetooth Low Energy. Wbudowana fuzja danych z akcelerometru, żyroskopu i magnetometru umożliwia śledzenie ruchu. Kilka czujników jednocześnie przesyła dane do jednej stacji bazowej, a oprogramowanie jest aktualizowane przez BLE (FOTA)." }
     },
     "p3": {
       "en": { "title": "AGV controller",
@@ -126,13 +126,13 @@
         "lede": "We connect sensors, displays and wireless modules to your device. Depending on cost and schedule, we write the software ourselves or integrate a proven ready-made solution.",
         "body": [
           "Most devices combine parts from different manufacturers. Each part needs a driver to communicate with the rest of the system. Typical problems are timing, power use and interference.",
-          "We test everything on your actual device and document it, so your team can maintain it. If the device itself still needs designing, see [electronics and firmware design](s1)."
+          "We verify the integration on the target hardware and document it, so your team can maintain it. If the device itself still needs designing, see [electronics and firmware design](s1)."
         ],
         "options": [
           ["Built for you", "Made to fit your hardware exactly, and the code is fully yours."],
           ["Ready-made and proven", "We pick, buy and integrate an existing solution — faster and cheaper."]
         ],
-        "deliv": ["Sensors, displays, wireless modules and more", "Drivers written for your hardware", "Selection of ready-made parts and software", "Tested on your actual device", "Clear documentation included"],
+        "deliv": ["Sensors, displays, wireless modules and more", "Drivers written for your hardware", "Selection of ready-made parts and software", "Integration verified on the target hardware", "Clear documentation included"],
         "fit": ["A new sensor or module needs to be added to an existing product.", "The parts work on their own but not together.", "A component is being replaced and the software has to follow."],
         "steps": [
           ["Review", "We look at your hardware, the parts involved and what they must do."],
@@ -154,13 +154,13 @@
         "lede": "Integrujemy czujniki, wyświetlacze i moduły komunikacji bezprzewodowej. W zależności od kosztów i terminu opracowujemy rozwiązanie dedykowane lub wdrażamy sprawdzone rozwiązanie gotowe.",
         "body": [
           "Większość urządzeń łączy podzespoły różnych producentów. Każdy z nich wymaga sterownika do komunikacji z resztą systemu. Typowe problemy to zależności czasowe, pobór energii i zakłócenia.",
-          "Całość weryfikujemy na docelowym urządzeniu i dokumentujemy, aby zespół klienta mógł ją dalej utrzymywać. Projekt całego urządzenia obejmuje usługa [projektowania elektroniki i oprogramowania](s1)."
+          "Integrację weryfikujemy na docelowym urządzeniu i dokumentujemy, aby zespół klienta mógł ją dalej utrzymywać. Projekt całego urządzenia obejmuje usługa [projektowania elektroniki i oprogramowania](s1)."
         ],
         "options": [
           ["Rozwiązanie dedykowane", "Dopasowane do konkretnego sprzętu, z pełnymi prawami do kodu po stronie klienta."],
           ["Rozwiązanie gotowe", "Dobór, zakup i wdrożenie istniejącego rozwiązania — szybciej i taniej."]
         ],
-        "deliv": ["Czujniki, wyświetlacze, komunikacja bezprzewodowa", "Sterowniki dla konkretnego sprzętu", "Dobór gotowych podzespołów i oprogramowania", "Weryfikacja na docelowym sprzęcie", "Pełna dokumentacja"],
+        "deliv": ["Czujniki, wyświetlacze, komunikacja bezprzewodowa", "Sterowniki dla konkretnego sprzętu", "Dobór gotowych podzespołów i oprogramowania", "Weryfikacja integracji na docelowym sprzęcie", "Pełna dokumentacja"],
         "fit": ["Rozbudowa istniejącego produktu o nowy czujnik lub moduł.", "Podzespoły działają osobno, lecz nie współpracują ze sobą.", "Wymiana komponentu wymaga dostosowania oprogramowania."],
         "steps": [
           ["Analiza", "Przegląd sprzętu, zastosowanych podzespołów i wymagań."],
@@ -179,20 +179,21 @@
     {
       "key": "s2",
       "video": "ets-test",
+      "caption": "ets.caption",
       "slug": { "en": "production-testing", "pl": "testowanie-elektroniki" },
       "projects": ["p1"],
       "en": {
         "name": "Production testing",
         "title": "Electronics Production Testing & Test Stations — AWT",
-        "description": "End-of-line testing of electronics: test stations built for your product, every unit checked and every result recorded.",
+        "description": "End-of-line testing with ETS: we check each unit we manufacture and record its result.",
         "h1": "Production testing of electronics",
-        "lede": "We test every unit on a setup prepared for your product. The result of each test is recorded.",
+        "lede": "We use ETS to test the devices we manufacture. The result of each test is recorded.",
         "body": [
-          "A fault found during [production](s5) is cheap to fix. The same fault found by your customer means a return and a repair. A test setup prepared for your product checks each unit automatically and records pass or fail.",
+          "During [production](s5), ETS checks each unit against the agreed test plan and records pass or fail before shipment.",
           "The tests run on ETS, our own testing solution, so we do not start from zero with each new product. We also run durability tests, which show how a device holds up over long use."
         ],
         "deliv": ["Every unit checked", "Test equipment made for your product", "A recorded result for every unit", "Durability testing"],
-        "fit": ["You are starting series production and need to know every unit works.", "Your customers or audits require test records."],
+        "fit": ["You are starting series production with AWT and need results for each unit.", "Your customers or audits require test records."],
         "steps": [
           ["Test plan", "We agree what must be checked on each unit, and how."],
           ["Test station", "We prepare test equipment for your product."],
@@ -201,21 +202,21 @@
         ],
         "faq": [
           ["What do I receive?", "A recorded pass or fail result for every unit, so you know exactly what you are shipping and can trace problems back."],
-          ["When should testing be planned?", "Ideally during design, so the board has test points and the software supports testing. Testing can also be added to an existing product."]
+          ["When should testing be planned?", "Ideally during design, so the board has test points and the software supports testing. We agree the checks before starting production."]
         ]
       },
       "pl": {
         "name": "Testy produkcyjne",
         "title": "Testowanie elektroniki i stanowiska testowe — AWT",
-        "description": "Testy produkcyjne elektroniki: stanowiska testowe przygotowane dla danego produktu, kontrola każdego egzemplarza i rejestr wyników.",
+        "description": "Testy końcowe z użyciem ETS: sprawdzamy każdy wyprodukowany przez nas egzemplarz i zapisujemy jego wynik.",
         "h1": "Testy produkcyjne elektroniki",
-        "lede": "Testujemy każdy egzemplarz na stanowisku przygotowanym dla danego produktu. Wynik każdego testu jest rejestrowany.",
+        "lede": "Za pomocą ETS testujemy urządzenia, które produkujemy. Wynik każdego testu jest rejestrowany.",
         "body": [
-          "Wada wykryta podczas [produkcji](s5) generuje niewielki koszt. Ta sama wada wykryta przez klienta oznacza zwrot i naprawę. Zestaw przygotowany dla danego produktu automatycznie sprawdza każdy egzemplarz i zapisuje wynik.",
+          "Podczas [produkcji](s5) ETS sprawdza każdy egzemplarz zgodnie z uzgodnionym planem testów i zapisuje wynik przed wysyłką.",
           "Testy prowadzimy z użyciem ETS, własnego rozwiązania testowego, dzięki czemu przygotowanie nowego produktu nie zaczyna się od zera. Wykonujemy również testy trwałościowe, które pokazują zachowanie urządzenia podczas długotrwałej pracy."
         ],
         "deliv": ["Kontrola każdego egzemplarza", "Dedykowane stanowisko testowe", "Rejestr wyników testów", "Testy trwałościowe"],
-        "fit": ["Uruchomienie produkcji seryjnej wymaga pewności, że każdy egzemplarz działa.", "Klienci lub audyty wymagają dokumentacji testów."],
+        "fit": ["Rozpoczęcie produkcji seryjnej w AWT wymaga dokumentowania wyników dla każdego egzemplarza.", "Klienci lub audyty wymagają dokumentacji testów."],
         "steps": [
           ["Plan testów", "Ustalamy zakres i metodę kontroli każdego egzemplarza."],
           ["Stanowisko testowe", "Przygotowujemy sprzęt testowy dla danego produktu."],
@@ -224,7 +225,7 @@
         ],
         "faq": [
           ["Co otrzymuje klient?", "Zarejestrowany wynik testu dla każdego egzemplarza, co pozwala dokładnie określić stan wysyłanych urządzeń i odtworzyć przyczyny problemów."],
-          ["Kiedy należy zaplanować testy?", "Najlepiej na etapie projektu, aby płytka miała punkty testowe, a oprogramowanie obsługiwało tryb testowy. Testy można także wprowadzić dla istniejącego produktu."]
+          ["Kiedy należy zaplanować testy?", "Najlepiej na etapie projektu, aby płytka miała punkty testowe, a oprogramowanie obsługiwało tryb testowy. Zakres kontroli uzgadniamy przed rozpoczęciem produkcji."]
         ]
       }
     },
@@ -292,15 +293,15 @@
       "en": {
         "name": "Remote updates (OTA)",
         "title": "Remote Firmware Updates (OTA) for Devices — AWT",
-        "description": "Secure over-the-air (OTA) firmware updates for devices in the field: staged rollout, automatic rollback if an update fails, no recalls or site visits. Runs on our own servers.",
+        "description": "Secure over-the-air (OTA) firmware updates for devices in the field: staged rollout, automatic rollback if an update fails, fewer site visits for software fixes. Runs on our own servers.",
         "h1": "Remote firmware updates (OTA)",
-        "lede": "We add remote updates to your device's firmware and deliver them from our own servers. You can fix bugs and add features without recalls or site visits.",
+        "lede": "We add remote updates to your device's firmware and deliver them from our own servers. This lets you deliver software fixes and new features remotely.",
         "body": [
-          "Most products need changes after launch, such as bug fixes, security patches or new features. Without remote updates, each change means a recall or a technician visit.",
+          "Most products need changes after launch, such as bug fixes, security patches or new features. Without remote updates, installing a fix may require physical access to the device.",
           "Devices accept only authorised firmware. An update goes to a small group first and then to all devices. A device that does not work correctly after an update returns to the previous version on its own.",
           "Combined with [device monitoring](s4), you can see how each update performs across all your devices."
         ],
-        "deliv": ["No recalls or site visits", "Secure updates", "Rolled out step by step", "Automatic undo if an update fails", "Runs on our own servers"],
+        "deliv": ["Remote delivery of firmware fixes", "Secure updates", "Rolled out step by step", "Automatic undo if an update fails", "Runs on our own servers"],
         "fit": ["Fixing a bug currently means a recall or a site visit.", "You want to keep adding features after launch.", "Security issues need to be fixed quickly across all devices."],
         "steps": [
           ["Device support", "Update support is built into the device's software."],
@@ -317,15 +318,15 @@
       "pl": {
         "name": "Zdalne aktualizacje (OTA)",
         "title": "Zdalne aktualizacje oprogramowania urządzeń (OTA) — AWT",
-        "description": "Zabezpieczone zdalne aktualizacje oprogramowania (OTA) urządzeń pracujących u klientów: wdrażanie etapowe, automatyczne wycofanie w razie błędu, bez wycofań z rynku i wizyt serwisowych. System działa na naszych serwerach.",
+        "description": "Zabezpieczone zdalne aktualizacje oprogramowania (OTA) urządzeń pracujących u klientów: wdrażanie etapowe, automatyczne wycofanie w razie błędu, mniej wizyt serwisowych związanych z poprawkami oprogramowania. System działa na naszych serwerach.",
         "h1": "Zdalne aktualizacje oprogramowania (OTA)",
-        "lede": "Wprowadzamy zdalne aktualizacje do oprogramowania urządzenia i wysyłamy je z własnych serwerów. Umożliwia to usuwanie błędów i dodawanie funkcji bez wycofań i wizyt serwisowych.",
+        "lede": "Wprowadzamy zdalne aktualizacje do oprogramowania urządzenia i wysyłamy je z własnych serwerów. Pozwala to zdalnie dostarczać poprawki i nowe funkcje.",
         "body": [
-          "Większość produktów po wprowadzeniu na rynek wymaga zmian, takich jak poprawki błędów, łatki bezpieczeństwa lub nowe funkcje. Bez zdalnych aktualizacji każda zmiana oznacza wycofanie urządzeń lub wizytę serwisu.",
+          "Większość produktów po wprowadzeniu na rynek wymaga zmian, takich jak poprawki błędów, łatki bezpieczeństwa lub nowe funkcje. Bez zdalnych aktualizacji instalacja poprawki może wymagać fizycznego dostępu do urządzenia.",
           "Urządzenia akceptują wyłącznie autoryzowane oprogramowanie. Aktualizacja trafia najpierw do niewielkiej grupy, a następnie do wszystkich urządzeń. Urządzenie, które nie działa poprawnie po aktualizacji, samodzielnie przywraca poprzednią wersję.",
           "W połączeniu z [monitoringiem urządzeń](s4) można śledzić działanie każdej aktualizacji na wszystkich urządzeniach."
         ],
-        "deliv": ["Bez wycofań i wizyt serwisowych", "Zabezpieczone aktualizacje", "Wdrażanie etapowe", "Automatyczne wycofanie aktualizacji", "Działanie na naszych serwerach"],
+        "deliv": ["Zdalne dostarczanie poprawek", "Zabezpieczone aktualizacje", "Wdrażanie etapowe", "Automatyczne wycofanie aktualizacji", "Działanie na naszych serwerach"],
         "fit": ["Usunięcie błędu wymaga obecnie wycofania urządzeń lub wizyty serwisu.", "Produkt ma być rozwijany po wprowadzeniu na rynek.", "Luki bezpieczeństwa muszą być szybko usuwane we wszystkich urządzeniach."],
         "steps": [
           ["Obsługa w urządzeniu", "Mechanizm aktualizacji wbudowany w oprogramowanie urządzenia."],
@@ -349,14 +350,14 @@
       "en": {
         "name": "Device monitoring",
         "title": "IoT Device Monitoring and Alerts — AWT",
-        "description": "Monitoring for connected devices: all devices in one view, alerts before customers notice a problem, overviews for your team, service staff or customers. Runs on our own servers.",
+        "description": "Monitoring for connected devices: all devices in one view, alerts for configured conditions, overviews for your team, service staff or customers. Runs on our own servers.",
         "h1": "Device monitoring",
         "lede": "The status of all your devices in one panel, with alerts for events that need attention. Telemetry runs on our own servers. Separate views can be set up for your engineers, service staff or customers.",
         "body": [
-          "Devices report their status, and you get an alert when something is wrong, such as a fault, an unusual reading or a device that has stopped reporting. You can react before the customer calls.",
+          "Devices report their status, and you get an alert when something is wrong, such as a fault, an unusual reading or a device that has stopped reporting. Your team can use the alert to investigate.",
           "Combined with [remote updates](s3), a problem found through monitoring can often be fixed without anyone visiting the device."
         ],
-        "deliv": ["All devices in one view", "Alerts before customers notice", "Overviews for your team or customers", "Runs on our own servers"],
+        "deliv": ["All devices in one view", "Alerts for configured conditions", "Overviews for your team or customers", "Runs on our own servers"],
         "fit": ["You learn about faults from customer complaints.", "Service visits are expensive and often unnecessary.", "Your customers want to see the status of their devices."],
         "steps": [
           ["What to watch", "We agree which data and alerts matter for your product."],
@@ -373,14 +374,14 @@
       "pl": {
         "name": "Monitoring urządzeń",
         "title": "Monitoring urządzeń IoT i powiadomienia — AWT",
-        "description": "Monitoring urządzeń podłączonych do sieci: wszystkie urządzenia w jednym panelu, powiadomienia przed zgłoszeniem klienta, widoki dla zespołu, serwisu i klientów. System działa na naszych serwerach.",
+        "description": "Monitoring urządzeń podłączonych do sieci: wszystkie urządzenia w jednym panelu, powiadomienia po spełnieniu ustalonych warunków, widoki dla zespołu, serwisu i klientów. System działa na naszych serwerach.",
         "h1": "Monitoring urządzeń",
         "lede": "Stan urządzeń w jednym panelu, z powiadomieniami o zdarzeniach wymagających reakcji. Telemetria działa na naszych serwerach. Widoki dla działu technicznego, serwisu lub klientów końcowych.",
         "body": [
-          "Urządzenia raportują swój stan, a w razie nieprawidłowości, takiej jak usterka, nietypowy odczyt lub brak komunikacji, wysyłane jest powiadomienie. Pozwala to zareagować przed zgłoszeniem od klienta.",
+          "Urządzenia raportują swój stan, a w razie nieprawidłowości, takiej jak usterka, nietypowy odczyt lub brak komunikacji, wysyłane jest powiadomienie. Powiadomienie pozwala zespołowi sprawdzić przyczynę zdarzenia.",
           "W połączeniu ze [zdalnymi aktualizacjami](s3) problem wykryty w monitoringu można często usunąć bez wizyty serwisu."
         ],
-        "deliv": ["Wszystkie urządzenia w jednym panelu", "Powiadomienia przed zgłoszeniem klienta", "Widoki dla zespołu i klientów", "Działanie na naszych serwerach"],
+        "deliv": ["Wszystkie urządzenia w jednym panelu", "Powiadomienia po spełnieniu ustalonych warunków", "Widoki dla zespołu i klientów", "Działanie na naszych serwerach"],
         "fit": ["Informacje o usterkach pochodzą z reklamacji klientów.", "Wizyty serwisowe są kosztowne i często zbędne.", "Klienci oczekują wglądu w stan swoich urządzeń."],
         "steps": [
           ["Zakres monitoringu", "Ustalamy, które dane i powiadomienia są istotne dla produktu."],

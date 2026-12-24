@@ -1,23 +1,23 @@
 {
   "index.html": {
     "date": "2026-12-24",
-    "hash": "73d50110838196e4"
+    "hash": "992b9b87c9b19ade"
   },
   "pl/index.html": {
     "date": "2026-12-24",
-    "hash": "5ab6548b412b6d12"
+    "hash": "72e8d99c07f30e79"
   },
   "pl/uslugi/aktualizacje-ota/index.html": {
     "date": "2026-12-24",
-    "hash": "bee25f79518ad0b5"
+    "hash": "0f89628b80a05d87"
   },
   "pl/uslugi/integracja-podzespolow/index.html": {
     "date": "2026-12-24",
-    "hash": "6be92781cb57ba41"
+    "hash": "59a5c1734a802977"
   },
   "pl/uslugi/monitoring-urzadzen/index.html": {
     "date": "2026-12-24",
-    "hash": "2ab811c809960b47"
+    "hash": "2c27d76bcab09e34"
   },
   "pl/uslugi/produkcja-elektroniki/index.html": {
     "date": "2026-12-24",
@@ -25,23 +25,23 @@
   },
   "pl/uslugi/projektowanie-elektroniki/index.html": {
     "date": "2026-12-24",
-    "hash": "0c0d824b108847d9"
+    "hash": "890b55661a0675f6"
   },
   "pl/uslugi/testowanie-elektroniki/index.html": {
     "date": "2026-12-24",
-    "hash": "bd6f7f70c6122bc1"
+    "hash": "20161b6099fee39b"
   },
   "privacy.html": {
-    "date": "2026-11-07",
-    "hash": "451067517a0058e0"
+    "date": "2026-12-24",
+    "hash": "a59e3080473d265b"
   },
   "services/device-monitoring/index.html": {
     "date": "2026-12-24",
-    "hash": "997c308b0d2a0fb4"
+    "hash": "0ad88faf8e2d9ac4"
   },
   "services/electronics-design/index.html": {
     "date": "2026-12-24",
-    "hash": "683cc0d1d2f7c2e9"
+    "hash": "8f38288020a6243b"
   },
   "services/electronics-production/index.html": {
     "date": "2026-12-24",
@@ -49,14 +49,14 @@
   },
   "services/hardware-integration/index.html": {
     "date": "2026-12-24",
-    "hash": "14ed4146d53c8503"
+    "hash": "75d6f91d75e8b99b"
   },
   "services/ota-updates/index.html": {
     "date": "2026-12-24",
-    "hash": "d74efc8e13b2bf58"
+    "hash": "c93ada1ce80bc914"
   },
   "services/production-testing/index.html": {
     "date": "2026-12-24",
-    "hash": "dbc216ad2110e3bd"
+    "hash": "3160ad273749f2c1"
   }
 }

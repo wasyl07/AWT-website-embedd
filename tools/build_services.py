@@ -41,6 +41,7 @@ LABELS_EN = {
     "footer.about": "Electronics and firmware design, production testing and series production.",
     "footer.contact": "Contact", "footer.loc": "All of Europe", "footer.privacy": "Privacy policy",
     "footer.top": "Back to top",
+    "ets.caption": "The ETS application running a demo test on a simulated device. Playback sped up.",
 }
 
 MONTHS_PL = ["stycznia", "lutego", "marca", "kwietnia", "maja", "czerwca", "lipca",
@@ -176,6 +177,7 @@ def render(lang, svc, data, labels):
 
 """ if svc["projects"] else ""
     # Decorative background: "image" (images/<name>-1600.webp, -2400.webp) or "video" (video/<name>-<en|pl>.mp4, .webm, -poster.webp).
+    caption = f'\n        <p class="panel__caption">{esc(L[svc["caption"]])}</p>' if "caption" in svc else ""
     if "video" in svc:
         v = f"{up}video/{svc['video']}-{lang}"
         picture = f"""      <video class="media media--top" muted loop playsinline preload="none" poster="{v}-poster.webp" aria-hidden="true" tabindex="-1">
@@ -286,7 +288,7 @@ def render(lang, svc, data, labels):
         <p class="lede">{esc(c['lede'])}</p>
         <div class="hero__actions">
           <a class="btn btn--primary" href="{home}#contact">{esc(ui['cta_btn'])}</a>
-        </div>
+        </div>{caption}
       </div>
     </section>
 

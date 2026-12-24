@@ -20,11 +20,10 @@ SITE = "https://www.awt-embedded.com"
 HEAD_PL = {
     "title": "Projektowanie i testowanie systemów wbudowanych — AWT, Polska",
     "description": "Projektowanie elektroniki i oprogramowania dla mikrokontrolerów Nordic, STM32, "
-                   "Microchip i TI. Testy produkcyjne na własnym stanowisku. "
+                   "Microchip i TI. Testy produkcyjne z użyciem naszego rozwiązania ETS. "
                    "Prototypy i produkcja seryjna od jednej sztuki.",
     "og_title": "Projektowanie i testowanie systemów wbudowanych — AWT",
-    "og_description": "Projektowanie elektroniki i oprogramowania oraz testy produkcyjne na własnym "
-                      "stanowisku. Prototypy i produkcja seryjna od jednej sztuki.",
+    "og_description": "Projektowanie elektroniki i oprogramowania oraz testy produkcyjne z użyciem naszego rozwiązania ETS. Prototypy i produkcja seryjna od jednej sztuki.",
 }
 
 
@@ -90,6 +89,9 @@ def main() -> int:
         return m.group(1) + html.escape(pl[key], quote=False) + m.group(4)
 
     s = re.sub(r'(<(\w+)\b[^>]*\sdata-i18n="([^"]+)"[^>]*>)[^<]*(</\2>)', tr, s)
+    # The mailto draft uses each selected service's value, not its visible label.
+    s = re.sub(r'(name="need" value=")[^"]*("><span data-i18n="([^"]+)">)',
+               lambda m: m[1] + esc(pl[m[3]]) + m[2], s)
     # Image descriptions: alt="..." directly followed by data-i18n-alt="key".
     def tr_alt(m):
         key = m.group(1)
