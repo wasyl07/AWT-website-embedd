@@ -49,6 +49,12 @@
       "pl": { "title": "Kontroler lotu drona",
               "text": "Dedykowana elektronika i oprogramowanie do autonomicznego lotu i sterowania dronem." }
     },
+    "p6": {
+      "en": { "title": "Dual CAN to USB bridge",
+              "text": "An interface for car diagnostics with an OBD connector. It connects two CAN buses to a computer over USB." },
+      "pl": { "title": "Dwukanałowy konwerter CAN–USB",
+              "text": "Interfejs do diagnostyki samochodowej ze złączem OBD. Łączy dwie magistrale CAN z komputerem przez USB." }
+    },
     "p5": {
       "en": { "title": "Machine condition monitoring",
               "text": "A system for factory machines. It detects faults early and checks software changes before they reach the production line." },
@@ -61,7 +67,7 @@
     {
       "key": "s1",
       "slug": { "en": "electronics-design", "pl": "projektowanie-elektroniki" },
-      "projects": ["p2", "p3"],
+      "projects": ["p2", "p3", "p6"],
       "en": {
         "name": "Electronics and firmware design",
         "title": "Electronics & Firmware Design and Prototyping — AWT, Poland",
