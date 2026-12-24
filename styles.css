@@ -256,16 +256,13 @@ a { color: inherit; }
 }
 
 /* services */
-.cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
-.card { position: relative; display: flex; flex-direction: column; gap: 12px; min-height: 230px; padding: 28px; border-radius: 12px; background: var(--bg-alt); transition: background-color .2s, color .2s; }
-.card h3 { font-size: 23px; line-height: 1.2; }
-.card h3 a { text-decoration: none; }
-.card h3 a::after { content: ""; position: absolute; inset: 0; border-radius: 12px; }   /* the whole card is the link */
-.card h3 a:focus-visible { outline: 0; }
-.card h3 a:focus-visible::after { outline: 2px solid var(--accent); outline-offset: 3px; }
-.card p { margin-top: auto; color: var(--ink-2); }
-.card:hover { background: var(--accent); }
-.card:hover h3, .card:hover p { color: var(--accent-ink); }
+.service-path { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
+.service-path > li { border-top: 2px solid var(--accent); padding-top: 16px; }
+.stage-number { color: var(--accent); font-weight: 600; }
+.service-path h3 { margin: 8px 0 12px; font-size: 24px; }
+.service-path p { color: var(--ink-2); }
+.service-path ul { display: grid; gap: 8px; margin-top: 18px; }
+.service-path a { color: var(--accent); text-underline-offset: 3px; }
 
 /* about */
 .about { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: clamp(32px, 6vw, 96px); align-items: center; }
@@ -380,7 +377,7 @@ input:focus, textarea:focus { outline: 2px solid var(--accent); outline-offset: 
 }
 @media (max-width: 900px) {
   .cols, .cols--2, .about, .contact, .faq, .detail, .cta { grid-template-columns: 1fr; }
-  .steps, .cards { grid-template-columns: 1fr 1fr; }
+  .steps, .service-path { grid-template-columns: 1fr 1fr; }
   .panel { padding-bottom: 90px; }
   .hero--full { padding-bottom: 124px; }
   #ets { padding-bottom: 128px; }
@@ -394,8 +391,7 @@ input:focus, textarea:focus { outline: 2px solid var(--accent); outline-offset: 
 @media (max-width: 640px) {
   .topbar__tools .btn { display: none; }
   .brand__sub { display: none; }
-  .card { min-height: 0; }
-  .cards, .cases, .steps, .form__row, .footer__grid { grid-template-columns: 1fr; }
+  .service-path, .cases, .steps, .form__row, .footer__grid { grid-template-columns: 1fr; }
   .details > div { grid-template-columns: 1fr; gap: 2px; }
 }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } body, .topbar, .card, .quick { transition: none; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } body, .topbar, .quick { transition: none; } }

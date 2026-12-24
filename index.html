@@ -127,34 +127,44 @@
       <div class="wrap">
         <header class="section__head">
           <h2 data-i18n="services.title">Services</h2>
-          <p class="section__intro" data-i18n="services.intro">We design, build and maintain electronics. Production testing is part of our manufacturing process.</p>
+          <p class="section__intro" data-i18n="services.intro">From the first design to devices in service, here is how a project moves through AWT.</p>
         </header>
-        <div class="cards">
-          <article class="card">
-            <h3><a href="services/electronics-design/" data-i18n="svc.s1">Electronics and firmware design</a></h3>
-            <p data-i18n="s1.text">Schematics, PCB layout, firmware and working prototypes. We also take on single tasks for existing engineering teams.</p>
-          </article>
-          <article class="card">
-            <h3><a href="services/hardware-integration/" data-i18n="svc.s6">Sensor and module integration</a></h3>
-            <p data-i18n="s6.text">Drivers and integration code for sensors, displays and wireless modules, verified as part of integration.</p>
-          </article>
-          <article class="card">
-            <h3><a href="services/production-testing/" data-i18n="svc.s2">Production testing</a></h3>
-            <p data-i18n="s2.text">We use ETS to test the units we manufacture. We also run durability tests.</p>
-          </article>
-          <article class="card">
-            <h3><a href="services/electronics-production/" data-i18n="svc.s5">Series production</a></h3>
-            <p data-i18n="s5.text">Component sourcing, assembly, programming and final testing, starting from a single unit.</p>
-          </article>
-          <article class="card">
-            <h3><a href="services/ota-updates/" data-i18n="svc.s3">Remote updates (OTA)</a></h3>
-            <p data-i18n="s3.text">Firmware updates for devices already in use, with staged rollout and automatic rollback if an update fails.</p>
-          </article>
-          <article class="card">
-            <h3><a href="services/device-monitoring/" data-i18n="svc.s4">Device monitoring</a></h3>
-            <p data-i18n="s4.text">The status of all devices in one panel, with alerts for faults, unusual readings and lost communication.</p>
-          </article>
-        </div>
+        <ol class="service-path" role="list">
+          <li>
+            <span class="stage-number" aria-hidden="true">01</span>
+            <h3 data-i18n="stage.design">Project design</h3>
+            <p data-i18n="stage.design.text">We turn the requirements into a working prototype, integrating the sensors, modules and firmware.</p>
+            <ul>
+              <li><a href="services/electronics-design/" data-i18n="svc.s1">Electronics and firmware design</a></li>
+              <li><a href="services/hardware-integration/" data-i18n="svc.s6">Sensor and module integration</a></li>
+            </ul>
+          </li>
+          <li>
+            <span class="stage-number" aria-hidden="true">02</span>
+            <h3 data-i18n="stage.production">Production</h3>
+            <p data-i18n="stage.production.text">Once the prototype is approved, we source components, assemble the boards and install the firmware.</p>
+            <ul>
+              <li><a href="services/electronics-production/" data-i18n="svc.s5">Series production</a></li>
+            </ul>
+          </li>
+          <li>
+            <span class="stage-number" aria-hidden="true">03</span>
+            <h3 data-i18n="stage.testing">Testing</h3>
+            <p data-i18n="stage.testing.text">Before shipment, we test each unit we manufacture with ETS and record its result.</p>
+            <ul>
+              <li><a href="services/production-testing/" data-i18n="svc.s2">Production testing</a></li>
+            </ul>
+          </li>
+          <li>
+            <span class="stage-number" aria-hidden="true">04</span>
+            <h3 data-i18n="stage.maintenance">Maintenance</h3>
+            <p data-i18n="stage.maintenance.text">After launch, we can monitor devices in the field and deliver firmware updates remotely.</p>
+            <ul>
+              <li><a href="services/device-monitoring/" data-i18n="svc.s4">Device monitoring</a></li>
+              <li><a href="services/ota-updates/" data-i18n="svc.s3">Remote updates (OTA)</a></li>
+            </ul>
+          </li>
+        </ol>
       </div>
     </section>
 

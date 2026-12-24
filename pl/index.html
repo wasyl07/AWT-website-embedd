@@ -122,34 +122,44 @@
       <div class="wrap">
         <header class="section__head">
           <h2 data-i18n="services.title">Usługi</h2>
-          <p class="section__intro" data-i18n="services.intro">Projektujemy, produkujemy i utrzymujemy elektronikę. Testy produkcyjne są częścią naszego procesu wytwarzania.</p>
+          <p class="section__intro" data-i18n="services.intro">Od pierwszego projektu po urządzenia w eksploatacji — tak przebiega współpraca z AWT.</p>
         </header>
-        <div class="cards">
-          <article class="card">
-            <h3><a href="uslugi/projektowanie-elektroniki/" data-i18n="svc.s1">Projektowanie elektroniki i oprogramowania</a></h3>
-            <p data-i18n="s1.text">Schematy, projekt PCB, oprogramowanie i działające prototypy. Realizujemy również pojedyncze zadania dla istniejących zespołów inżynierskich.</p>
-          </article>
-          <article class="card">
-            <h3><a href="uslugi/integracja-podzespolow/" data-i18n="svc.s6">Integracja podzespołów</a></h3>
-            <p data-i18n="s6.text">Sterowniki i kod integrujący dla czujników, wyświetlaczy i modułów bezprzewodowych, weryfikowane w ramach integracji.</p>
-          </article>
-          <article class="card">
-            <h3><a href="uslugi/testowanie-elektroniki/" data-i18n="svc.s2">Testy produkcyjne</a></h3>
-            <p data-i18n="s2.text">Za pomocą ETS testujemy wytwarzane przez nas urządzenia. Wykonujemy również testy trwałościowe.</p>
-          </article>
-          <article class="card">
-            <h3><a href="uslugi/produkcja-elektroniki/" data-i18n="svc.s5">Produkcja seryjna</a></h3>
-            <p data-i18n="s5.text">Zaopatrzenie w komponenty, montaż, programowanie i testy końcowe, już od jednej sztuki.</p>
-          </article>
-          <article class="card">
-            <h3><a href="uslugi/aktualizacje-ota/" data-i18n="svc.s3">Zdalne aktualizacje (OTA)</a></h3>
-            <p data-i18n="s3.text">Aktualizacje oprogramowania urządzeń pracujących u klientów, wdrażane etapami i automatycznie wycofywane w razie błędu.</p>
-          </article>
-          <article class="card">
-            <h3><a href="uslugi/monitoring-urzadzen/" data-i18n="svc.s4">Monitoring urządzeń</a></h3>
-            <p data-i18n="s4.text">Stan wszystkich urządzeń w jednym panelu, z powiadomieniami o usterkach, nietypowych odczytach i braku komunikacji.</p>
-          </article>
-        </div>
+        <ol class="service-path" role="list">
+          <li>
+            <span class="stage-number" aria-hidden="true">01</span>
+            <h3 data-i18n="stage.design">Projektowanie</h3>
+            <p data-i18n="stage.design.text">Na podstawie wymagań opracowujemy działający prototyp, integrując czujniki, moduły i oprogramowanie.</p>
+            <ul>
+              <li><a href="uslugi/projektowanie-elektroniki/" data-i18n="svc.s1">Projektowanie elektroniki i oprogramowania</a></li>
+              <li><a href="uslugi/integracja-podzespolow/" data-i18n="svc.s6">Integracja podzespołów</a></li>
+            </ul>
+          </li>
+          <li>
+            <span class="stage-number" aria-hidden="true">02</span>
+            <h3 data-i18n="stage.production">Produkcja</h3>
+            <p data-i18n="stage.production.text">Po zatwierdzeniu prototypu kupujemy komponenty, montujemy płytki i wgrywamy oprogramowanie.</p>
+            <ul>
+              <li><a href="uslugi/produkcja-elektroniki/" data-i18n="svc.s5">Produkcja seryjna</a></li>
+            </ul>
+          </li>
+          <li>
+            <span class="stage-number" aria-hidden="true">03</span>
+            <h3 data-i18n="stage.testing">Testy</h3>
+            <p data-i18n="stage.testing.text">Przed wysyłką sprawdzamy każdy wyprodukowany przez nas egzemplarz za pomocą ETS i zapisujemy wynik.</p>
+            <ul>
+              <li><a href="uslugi/testowanie-elektroniki/" data-i18n="svc.s2">Testy produkcyjne</a></li>
+            </ul>
+          </li>
+          <li>
+            <span class="stage-number" aria-hidden="true">04</span>
+            <h3 data-i18n="stage.maintenance">Utrzymanie</h3>
+            <p data-i18n="stage.maintenance.text">Po wdrożeniu możemy monitorować urządzenia i zdalnie aktualizować ich oprogramowanie.</p>
+            <ul>
+              <li><a href="uslugi/monitoring-urzadzen/" data-i18n="svc.s4">Monitoring urządzeń</a></li>
+              <li><a href="uslugi/aktualizacje-ota/" data-i18n="svc.s3">Zdalne aktualizacje (OTA)</a></li>
+            </ul>
+          </li>
+        </ol>
       </div>
     </section>
 
