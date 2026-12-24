@@ -184,23 +184,22 @@
       "en": {
         "name": "Production testing",
         "title": "Electronics Production Testing & Test Stations — AWT",
-        "description": "End-of-line testing of electronics: test stations built for your product, every unit checked and every result recorded. For boards from any manufacturer.",
+        "description": "End-of-line testing of electronics: test stations built for your product, every unit checked and every result recorded.",
         "h1": "Production testing of electronics",
-        "lede": "We test every unit on a setup prepared for your product, including electronics made by other manufacturers. The result of each test is recorded.",
+        "lede": "We test every unit on a setup prepared for your product. The result of each test is recorded.",
         "body": [
           "A fault found during [production](s5) is cheap to fix. The same fault found by your customer means a return and a repair. A test setup prepared for your product checks each unit automatically and records pass or fail.",
           "The tests run on ETS, our own test station, so we do not start from zero with each new product. We also run durability tests, which show how a device holds up over long use."
         ],
-        "deliv": ["Every unit checked", "Test equipment made for your product", "Electronics from any manufacturer", "A recorded result for every unit", "Durability testing"],
-        "fit": ["You are starting series production and need to know every unit works.", "Boards from your manufacturer arrive with faults.", "Your customers or audits require test records."],
+        "deliv": ["Every unit checked", "Test equipment made for your product", "A recorded result for every unit", "Durability testing"],
+        "fit": ["You are starting series production and need to know every unit works.", "Your customers or audits require test records."],
         "steps": [
           ["Test plan", "We agree what must be checked on each unit, and how."],
           ["Test station", "We prepare test equipment for your product."],
-          ["Trial run", "The tests are verified on sample units, including deliberately faulty ones."],
+          ["Trial run", "The tests are verified on sample units."],
           ["Testing in production", "Every unit is tested and the results are recorded and shared with you."]
         ],
         "faq": [
-          ["Can you test electronics you did not make?", "Yes. We test boards and devices from any manufacturer."],
           ["What do I receive?", "A recorded pass or fail result for every unit, so you know exactly what you are shipping and can trace problems back."],
           ["When should testing be planned?", "Ideally during design, so the board has test points and the software supports testing. Testing can also be added to an existing product."]
         ]
@@ -208,23 +207,22 @@
       "pl": {
         "name": "Testy produkcyjne",
         "title": "Testowanie elektroniki i stanowiska testowe — AWT",
-        "description": "Testy produkcyjne elektroniki: stanowiska testowe przygotowane dla danego produktu, kontrola każdego egzemplarza i rejestr wyników. Również dla elektroniki innych producentów.",
+        "description": "Testy produkcyjne elektroniki: stanowiska testowe przygotowane dla danego produktu, kontrola każdego egzemplarza i rejestr wyników.",
         "h1": "Testy produkcyjne elektroniki",
-        "lede": "Testujemy każdy egzemplarz na stanowisku przygotowanym dla danego produktu, również elektronikę wyprodukowaną przez inne zakłady. Wynik każdego testu jest rejestrowany.",
+        "lede": "Testujemy każdy egzemplarz na stanowisku przygotowanym dla danego produktu. Wynik każdego testu jest rejestrowany.",
         "body": [
           "Wada wykryta podczas [produkcji](s5) generuje niewielki koszt. Ta sama wada wykryta przez klienta oznacza zwrot i naprawę. Zestaw przygotowany dla danego produktu automatycznie sprawdza każdy egzemplarz i zapisuje wynik.",
           "Testy prowadzimy na własnym stanowisku ETS, dzięki czemu przygotowanie nowego produktu nie zaczyna się od zera. Wykonujemy również testy trwałościowe, które pokazują zachowanie urządzenia podczas długotrwałej pracy."
         ],
-        "deliv": ["Kontrola każdego egzemplarza", "Dedykowane stanowisko testowe", "Elektronika dowolnego producenta", "Rejestr wyników testów", "Testy trwałościowe"],
-        "fit": ["Uruchomienie produkcji seryjnej wymaga pewności, że każdy egzemplarz działa.", "Płytki od producenta kontraktowego trafiają z wadami.", "Klienci lub audyty wymagają dokumentacji testów."],
+        "deliv": ["Kontrola każdego egzemplarza", "Dedykowane stanowisko testowe", "Rejestr wyników testów", "Testy trwałościowe"],
+        "fit": ["Uruchomienie produkcji seryjnej wymaga pewności, że każdy egzemplarz działa.", "Klienci lub audyty wymagają dokumentacji testów."],
         "steps": [
           ["Plan testów", "Ustalamy zakres i metodę kontroli każdego egzemplarza."],
           ["Stanowisko testowe", "Przygotowujemy sprzęt testowy dla danego produktu."],
-          ["Weryfikacja", "Testy są sprawdzane na próbnych egzemplarzach, w tym celowo wadliwych."],
+          ["Weryfikacja", "Testy są sprawdzane na próbnych egzemplarzach."],
           ["Testy produkcyjne", "Każdy egzemplarz jest testowany, a wyniki rejestrowane i udostępniane klientowi."]
         ],
         "faq": [
-          ["Czy testujecie elektronikę innych producentów?", "Tak. Testujemy płytki i urządzenia wyprodukowane przez dowolny zakład."],
           ["Co otrzymuje klient?", "Zarejestrowany wynik testu dla każdego egzemplarza, co pozwala dokładnie określić stan wysyłanych urządzeń i odtworzyć przyczyny problemów."],
           ["Kiedy należy zaplanować testy?", "Najlepiej na etapie projektu, aby płytka miała punkty testowe, a oprogramowanie obsługiwało tryb testowy. Testy można także wprowadzić dla istniejącego produktu."]
         ]
