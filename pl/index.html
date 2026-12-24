@@ -5,7 +5,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Projektowanie i testowanie systemów wbudowanych — AWT, Polska</title>
-  <meta name="description" content="Projektowanie elektroniki i oprogramowania dla mikrokontrolerów Nordic, STM32, Microchip i TI. Testy produkcyjne na własnym stanowisku. Prototypy i małe serie od jednej sztuki.">
+  <meta name="description" content="Projektowanie elektroniki i oprogramowania dla mikrokontrolerów Nordic, STM32, Microchip i TI. Testy produkcyjne na własnym stanowisku. Prototypy i produkcja seryjna od jednej sztuki.">
   <meta name="color-scheme" content="light dark">
   <script>
     // set theme before first paint
@@ -21,7 +21,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="AWT">
   <meta property="og:title" content="Projektowanie i testowanie systemów wbudowanych — AWT">
-  <meta property="og:description" content="Projektowanie elektroniki i oprogramowania oraz testy produkcyjne na własnym stanowisku. Prototypy i małe serie od jednej sztuki.">
+  <meta property="og:description" content="Projektowanie elektroniki i oprogramowania oraz testy produkcyjne na własnym stanowisku. Prototypy i produkcja seryjna od jednej sztuki.">
   <meta property="og:url" content="https://www.awt-embedded.com/pl/">
   <meta property="og:image" content="https://www.awt-embedded.com/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -36,7 +36,7 @@
     "name": "AWT",
     "url": "https://www.awt-embedded.com/",
     "image": "https://www.awt-embedded.com/og-image.png",
-    "description": "Embedded electronics and firmware design, and testing of complex embedded systems on our own test solution; plus prototyping, small-series production, remote updates and device monitoring.",
+    "description": "Embedded electronics and firmware design, and testing of complex embedded systems on our own test solution; plus prototyping, series production, remote updates and device monitoring.",
     "email": "adam@awt-embedded.com",
     "telephone": "+48669160010",
     "taxID": "5971762206",
@@ -65,10 +65,10 @@
         </span>
       </a>
       <nav class="nav" aria-label="Main">
+        <a href="#services" data-i18n="nav.services">Usługi</a>
         <a href="#projects" data-i18n="nav.projects">Realizacje</a>
         <a href="#ets" data-i18n="nav.ets">Testy</a>
         <a href="#monitoring" data-i18n="nav.mon">Monitoring</a>
-        <a href="#services" data-i18n="nav.services">Usługi</a>
         <a href="#about" data-i18n="nav.about">O firmie</a>
         <a href="#faq" data-i18n="nav.faq">FAQ</a>
       </nav>
@@ -97,13 +97,13 @@
     <!-- HERO -->
     <section class="hero hero--full on-media" id="top">
       <!-- Decorative. main.js starts it, unless the visitor asked for reduced motion or data saving. -->
-      <video class="media" id="hero-video" muted loop playsinline preload="none" poster="../video/hero-poster.webp" aria-hidden="true" tabindex="-1">
-        <source src="../video/hero.webm" type="video/webm">
+      <video class="media" muted loop playsinline preload="none" poster="../video/hero-poster.webp" aria-hidden="true" tabindex="-1">
         <source src="../video/hero.mp4" type="video/mp4">
+        <source src="../video/hero.webm" type="video/webm">
       </video>
       <div class="wrap">
         <h1 data-i18n="hero.title">Projektowanie elektroniki i oprogramowania. Testy produkcyjne na własnym stanowisku.</h1>
-        <p class="lede" data-i18n="hero.lede">Projektujemy płytki drukowane i oprogramowanie dla mikrokontrolerów Nordic, STM32, Microchip i TI. Wykonujemy prototypy i małe serie już od jednej sztuki. Każde urządzenie testujemy przed wysyłką. W razie potrzeby zdalnie monitorujemy i aktualizujemy urządzenia z własnych serwerów.</p>
+        <p class="lede" data-i18n="hero.lede">Projektujemy płytki drukowane i oprogramowanie dla mikrokontrolerów Nordic, STM32, Microchip i TI. Wykonujemy prototypy i realizujemy produkcję seryjną, już od jednej sztuki. Każde urządzenie testujemy przed wysyłką. W razie potrzeby zdalnie monitorujemy i aktualizujemy urządzenia z własnych serwerów.</p>
         <div class="hero__actions">
           <a class="btn btn--primary" href="#contact" data-i18n="hero.cta">Skontaktuj się z nami</a>
           <a class="btn btn--line" href="#ets" data-i18n="hero.cta2">Nasze stanowisko testowe</a>
@@ -115,10 +115,46 @@
           <li data-i18n="fact.srv">Własne serwery telemetrii i OTA</li>
         </ul>
       </div>
-      <button class="iconbtn playbtn" type="button" id="video-toggle" hidden>
+      <button class="iconbtn playbtn" type="button" hidden>
         <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12M15 6v12"/></svg>
         <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5z"/></svg>
       </button>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section" id="services">
+      <div class="wrap">
+        <header class="section__head">
+          <h2 data-i18n="services.title">Usługi</h2>
+          <p class="section__intro" data-i18n="services.intro">Każda usługa jest dostępna osobno lub w ramach kompletnego projektu.</p>
+        </header>
+        <div class="cards">
+          <article class="card">
+            <h3><a href="uslugi/projektowanie-elektroniki/" data-i18n="svc.s1">Projektowanie elektroniki i oprogramowania</a></h3>
+            <p data-i18n="s1.text">Schematy, projekt PCB, oprogramowanie i działające prototypy. Realizujemy również pojedyncze zadania dla istniejących zespołów inżynierskich.</p>
+          </article>
+          <article class="card">
+            <h3><a href="uslugi/integracja-podzespolow/" data-i18n="svc.s6">Integracja podzespołów</a></h3>
+            <p data-i18n="s6.text">Sterowniki i kod integrujący dla czujników, wyświetlaczy i modułów bezprzewodowych, weryfikowane na urządzeniu klienta.</p>
+          </article>
+          <article class="card">
+            <h3><a href="uslugi/testowanie-elektroniki/" data-i18n="svc.s2">Testy produkcyjne</a></h3>
+            <p data-i18n="s2.text">Zestawy testowe dla danego produktu i kontrola każdego egzemplarza. Wykonujemy również testy trwałościowe.</p>
+          </article>
+          <article class="card">
+            <h3><a href="uslugi/produkcja-elektroniki/" data-i18n="svc.s5">Produkcja seryjna</a></h3>
+            <p data-i18n="s5.text">Zaopatrzenie w komponenty, montaż, programowanie i testy końcowe, już od jednej sztuki.</p>
+          </article>
+          <article class="card">
+            <h3><a href="uslugi/aktualizacje-ota/" data-i18n="svc.s3">Zdalne aktualizacje (OTA)</a></h3>
+            <p data-i18n="s3.text">Aktualizacje oprogramowania urządzeń pracujących u klientów, wdrażane etapami i automatycznie wycofywane w razie błędu.</p>
+          </article>
+          <article class="card">
+            <h3><a href="uslugi/monitoring-urzadzen/" data-i18n="svc.s4">Monitoring urządzeń</a></h3>
+            <p data-i18n="s4.text">Stan wszystkich urządzeń w jednym panelu, z powiadomieniami o usterkach, nietypowych odczytach i braku komunikacji.</p>
+          </article>
+        </div>
+      </div>
     </section>
 
     <!-- CLIENTS -->
@@ -132,12 +168,17 @@
       </div>
     </section>
 
-    <!-- PROJECTS: full-screen pictures; on large screens each one slides over the previous -->
-    <section class="showcase" id="projects" aria-labelledby="projects-h">
+    <!-- PROJECTS: one full-screen section; the projects scroll sideways inside it -->
+    <section class="showcase on-media" id="projects" aria-labelledby="projects-h">
       <div class="wrap showcase__head">
         <h2 id="projects-h" data-i18n="work.title">Realizacje</h2>
+        <div class="slidenav" hidden>
+          <span class="slidenav__n" aria-hidden="true"></span>
+          <button class="iconbtn" type="button" data-step="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <button class="iconbtn" type="button" data-step="1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+        </div>
       </div>
-      <div class="stack">
+      <div class="slider">
         <article class="panel on-media">
           <picture>
             <source media="(max-width: 900px)" srcset="../images/motion-sensor-800.webp 800w, ../images/motion-sensor-1600.webp 1600w" sizes="134vw">
@@ -179,25 +220,29 @@
 
     <!-- TEST STATION -->
     <section class="panel on-media" id="ets">
-      <!-- PLACEHOLDER picture: see "Replacing placeholders" in README.md -->
-      <img class="media" src="../images/placeholder-test-station.svg" width="2400" height="1350" loading="lazy" decoding="async" alt="">
-      <p class="placeholder" data-i18n="ph.ets">Miejsce na zdjęcie: stanowisko testowe</p>
+      <!-- Screen recording of the ETS app. Decorative, started by main.js like the one above. -->
+      <video class="media media--top" muted loop playsinline preload="none" poster="../video/ets-test-pl-poster.webp" aria-hidden="true" tabindex="-1">
+        <source src="../video/ets-test-pl.mp4" type="video/mp4">
+        <source src="../video/ets-test-pl.webm" type="video/webm">
+      </video>
       <div class="wrap panel__body panel__body--wide">
         <h2 data-i18n="ets.title">ETS, własne stanowisko testowe</h2>
-        <div class="cols">
+        <div class="cols cols--2">
           <p data-i18n="ets.p1">ETS automatycznie testuje elektronikę. Przygotowuje egzemplarz, wykonuje sekwencję testów i podaje wynik pozytywny lub negatywny. Elektronikę, oprogramowanie wbudowane i aplikację PC opracowaliśmy samodzielnie.</p>
-          <p data-i18n="ets.p2">Na stanowisku testujemy produkty klientów w trakcie produkcji, w tym płytki innych producentów. Dla każdego produktu przygotowujemy osobny zestaw testowy i sprawdzamy go na próbnych egzemplarzach, także celowo wadliwych.</p>
-          <p data-i18n="ets.p3">Klient otrzymuje zapisany wynik dla każdego egzemplarza. Jeśli urządzenie wróci z reklamacją, można sprawdzić jego wynik sprzed wysyłki.</p>
+          <p data-i18n="ets.p2">Klient otrzymuje zapisany wynik dla każdego egzemplarza. Jeśli urządzenie wróci z reklamacją, można sprawdzić jego wynik sprzed wysyłki.</p>
         </div>
         <p class="links"><a href="uslugi/testowanie-elektroniki/" data-i18n="ets.more">Przebieg testów produkcyjnych</a></p>
+        <p class="panel__caption" data-i18n="ets.caption">Aplikacja ETS wykonuje test demonstracyjny na symulowanym urządzeniu. Nagranie przyspieszone.</p>
       </div>
+      <button class="iconbtn playbtn" type="button" hidden>
+        <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12M15 6v12"/></svg>
+        <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5z"/></svg>
+      </button>
     </section>
 
     <!-- MONITORING -->
     <section class="panel on-media" id="monitoring">
-      <!-- PLACEHOLDER picture: see "Replacing placeholders" in README.md -->
-      <img class="media" src="../images/placeholder-monitoring.svg" width="2400" height="1350" loading="lazy" decoding="async" alt="">
-      <p class="placeholder" data-i18n="ph.mon">Miejsce na zdjęcie: serwery i panel monitoringu</p>
+      <img class="media" src="../images/server-rack-1600.webp" srcset="../images/server-rack-1600.webp 1600w, ../images/server-rack-2400.webp 2400w" sizes="100vw" width="2400" height="1350" loading="lazy" decoding="async" alt="">
       <div class="wrap panel__body panel__body--wide">
         <h2 data-i18n="mon.title">Monitoring urządzeń na własnych serwerach</h2>
         <div class="cols">
@@ -206,42 +251,7 @@
           <p data-i18n="mon.p3">Usługa jest opcjonalna. Klient nie musi uruchamiać ani utrzymywać własnych serwerów.</p>
         </div>
         <p class="links"><a href="uslugi/monitoring-urzadzen/" data-i18n="mon.more">Więcej o monitoringu urządzeń</a></p>
-      </div>
-    </section>
-
-    <!-- SERVICES -->
-    <section class="section" id="services">
-      <div class="wrap">
-        <header class="section__head">
-          <h2 data-i18n="services.title">Usługi</h2>
-          <p class="section__intro" data-i18n="services.intro">Każda usługa jest dostępna osobno lub w ramach kompletnego projektu.</p>
-        </header>
-        <div class="cards">
-          <article class="card">
-            <h3><a href="uslugi/projektowanie-elektroniki/" data-i18n="svc.s1">Projektowanie elektroniki i oprogramowania</a></h3>
-            <p data-i18n="s1.text">Schematy, projekt PCB, oprogramowanie i działające prototypy. Realizujemy również pojedyncze zadania dla istniejących zespołów inżynierskich.</p>
-          </article>
-          <article class="card">
-            <h3><a href="uslugi/integracja-podzespolow/" data-i18n="svc.s6">Integracja podzespołów</a></h3>
-            <p data-i18n="s6.text">Sterowniki i kod integrujący dla czujników, wyświetlaczy i modułów bezprzewodowych, weryfikowane na urządzeniu klienta.</p>
-          </article>
-          <article class="card">
-            <h3><a href="uslugi/testowanie-elektroniki/" data-i18n="svc.s2">Testy produkcyjne</a></h3>
-            <p data-i18n="s2.text">Zestawy testowe dla danego produktu i kontrola każdego egzemplarza. Wykonujemy również testy trwałościowe.</p>
-          </article>
-          <article class="card">
-            <h3><a href="uslugi/produkcja-elektroniki/" data-i18n="svc.s5">Produkcja małoseryjna</a></h3>
-            <p data-i18n="s5.text">Zaopatrzenie w komponenty, montaż, programowanie i testy końcowe, od jednej sztuki do średnich serii.</p>
-          </article>
-          <article class="card">
-            <h3><a href="uslugi/aktualizacje-ota/" data-i18n="svc.s3">Zdalne aktualizacje (OTA)</a></h3>
-            <p data-i18n="s3.text">Aktualizacje oprogramowania urządzeń pracujących u klientów, wdrażane etapami i automatycznie wycofywane w razie błędu.</p>
-          </article>
-          <article class="card">
-            <h3><a href="uslugi/monitoring-urzadzen/" data-i18n="svc.s4">Monitoring urządzeń</a></h3>
-            <p data-i18n="s4.text">Stan wszystkich urządzeń w jednym panelu, z powiadomieniami o usterkach, nietypowych odczytach i braku komunikacji.</p>
-          </article>
-        </div>
+        <p class="panel__caption" data-i18n="mon.caption">Wizualizacja komputerowa szafy serwerowej.</p>
       </div>
     </section>
 
@@ -338,7 +348,7 @@
     <div class="wrap footer__grid">
       <div class="footer__brand">
         <p class="footer__name">AWT</p>
-        <p data-i18n="footer.about">Projektowanie elektroniki i oprogramowania, testy produkcyjne i produkcja małoseryjna.</p>
+        <p data-i18n="footer.about">Projektowanie elektroniki i oprogramowania, testy produkcyjne i produkcja seryjna.</p>
       </div>
       <div>
         <p class="footer__h" data-i18n="nav.services">Usługi</p>
@@ -346,7 +356,7 @@
           <li><a href="uslugi/projektowanie-elektroniki/" data-i18n="svc.s1">Projektowanie elektroniki i oprogramowania</a></li>
           <li><a href="uslugi/integracja-podzespolow/" data-i18n="svc.s6">Integracja podzespołów</a></li>
           <li><a href="uslugi/testowanie-elektroniki/" data-i18n="svc.s2">Testy produkcyjne</a></li>
-          <li><a href="uslugi/produkcja-elektroniki/" data-i18n="svc.s5">Produkcja małoseryjna</a></li>
+          <li><a href="uslugi/produkcja-elektroniki/" data-i18n="svc.s5">Produkcja seryjna</a></li>
           <li><a href="uslugi/aktualizacje-ota/" data-i18n="svc.s3">Zdalne aktualizacje (OTA)</a></li>
           <li><a href="uslugi/monitoring-urzadzen/" data-i18n="svc.s4">Monitoring urządzeń</a></li>
         </ul>

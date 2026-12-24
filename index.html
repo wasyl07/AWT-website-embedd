@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Embedded Systems Design &amp; Testing — AWT, Poland</title>
-  <meta name="description" content="Electronics and firmware design for Nordic, STM32, Microchip and TI microcontrollers. Production testing on our own test station. Prototypes and small batches from one unit.">
+  <meta name="description" content="Electronics and firmware design for Nordic, STM32, Microchip and TI microcontrollers. Production testing on our own test station. Prototypes and series production from one unit.">
   <meta name="color-scheme" content="light dark">
   <script id="lang-redirect">
     // Polish visitors (saved choice or browser language) go to /pl/ — EN link sets "en" first.
@@ -26,7 +26,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="AWT">
   <meta property="og:title" content="Embedded Systems Design &amp; Testing — AWT">
-  <meta property="og:description" content="Electronics and firmware design, and production testing on our own test station. Prototypes and small batches from one unit.">
+  <meta property="og:description" content="Electronics and firmware design, and production testing on our own test station. Prototypes and series production from one unit.">
   <meta property="og:url" content="https://www.awt-embedded.com/">
   <meta property="og:image" content="https://www.awt-embedded.com/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -41,7 +41,7 @@
     "name": "AWT",
     "url": "https://www.awt-embedded.com/",
     "image": "https://www.awt-embedded.com/og-image.png",
-    "description": "Embedded electronics and firmware design, and testing of complex embedded systems on our own test solution; plus prototyping, small-series production, remote updates and device monitoring.",
+    "description": "Embedded electronics and firmware design, and testing of complex embedded systems on our own test solution; plus prototyping, series production, remote updates and device monitoring.",
     "email": "adam@awt-embedded.com",
     "telephone": "+48669160010",
     "taxID": "5971762206",
@@ -70,10 +70,10 @@
         </span>
       </a>
       <nav class="nav" aria-label="Main">
+        <a href="#services" data-i18n="nav.services">Services</a>
         <a href="#projects" data-i18n="nav.projects">Projects</a>
         <a href="#ets" data-i18n="nav.ets">Testing</a>
         <a href="#monitoring" data-i18n="nav.mon">Monitoring</a>
-        <a href="#services" data-i18n="nav.services">Services</a>
         <a href="#about" data-i18n="nav.about">About</a>
         <a href="#faq" data-i18n="nav.faq">FAQ</a>
       </nav>
@@ -102,13 +102,13 @@
     <!-- HERO -->
     <section class="hero hero--full on-media" id="top">
       <!-- Decorative. main.js starts it, unless the visitor asked for reduced motion or data saving. -->
-      <video class="media" id="hero-video" muted loop playsinline preload="none" poster="video/hero-poster.webp" aria-hidden="true" tabindex="-1">
-        <source src="video/hero.webm" type="video/webm">
+      <video class="media" muted loop playsinline preload="none" poster="video/hero-poster.webp" aria-hidden="true" tabindex="-1">
         <source src="video/hero.mp4" type="video/mp4">
+        <source src="video/hero.webm" type="video/webm">
       </video>
       <div class="wrap">
         <h1 data-i18n="hero.title">Electronics and firmware design. Production testing on our own test station.</h1>
-        <p class="lede" data-i18n="hero.lede">We design circuit boards and write firmware for Nordic, STM32, Microchip and TI microcontrollers. We build prototypes and small batches, starting from one unit, and test each one before it ships. If you need it, we also monitor and update your devices remotely from our own servers.</p>
+        <p class="lede" data-i18n="hero.lede">We design circuit boards and write firmware for Nordic, STM32, Microchip and TI microcontrollers. We build prototypes and run series production, starting from one unit, and test each one before it ships. If you need it, we also monitor and update your devices remotely from our own servers.</p>
         <div class="hero__actions">
           <a class="btn btn--primary" href="#contact" data-i18n="hero.cta">Talk about your project</a>
           <a class="btn btn--line" href="#ets" data-i18n="hero.cta2">See our test station</a>
@@ -120,10 +120,46 @@
           <li data-i18n="fact.srv">Own telemetry and OTA servers</li>
         </ul>
       </div>
-      <button class="iconbtn playbtn" type="button" id="video-toggle" hidden>
+      <button class="iconbtn playbtn" type="button" hidden>
         <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12M15 6v12"/></svg>
         <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5z"/></svg>
       </button>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section" id="services">
+      <div class="wrap">
+        <header class="section__head">
+          <h2 data-i18n="services.title">Services</h2>
+          <p class="section__intro" data-i18n="services.intro">Each service is available on its own or as part of a complete project.</p>
+        </header>
+        <div class="cards">
+          <article class="card">
+            <h3><a href="services/electronics-design/" data-i18n="svc.s1">Electronics and firmware design</a></h3>
+            <p data-i18n="s1.text">Schematics, PCB layout, firmware and working prototypes. We also take on single tasks for existing engineering teams.</p>
+          </article>
+          <article class="card">
+            <h3><a href="services/hardware-integration/" data-i18n="svc.s6">Sensor and module integration</a></h3>
+            <p data-i18n="s6.text">Drivers and integration code for sensors, displays and wireless modules, tested on your device.</p>
+          </article>
+          <article class="card">
+            <h3><a href="services/production-testing/" data-i18n="svc.s2">Production testing</a></h3>
+            <p data-i18n="s2.text">Test setups for your product and testing of every unit. We also run durability tests.</p>
+          </article>
+          <article class="card">
+            <h3><a href="services/electronics-production/" data-i18n="svc.s5">Series production</a></h3>
+            <p data-i18n="s5.text">Component sourcing, assembly, programming and final testing, starting from a single unit.</p>
+          </article>
+          <article class="card">
+            <h3><a href="services/ota-updates/" data-i18n="svc.s3">Remote updates (OTA)</a></h3>
+            <p data-i18n="s3.text">Firmware updates for devices already in use, with staged rollout and automatic rollback if an update fails.</p>
+          </article>
+          <article class="card">
+            <h3><a href="services/device-monitoring/" data-i18n="svc.s4">Device monitoring</a></h3>
+            <p data-i18n="s4.text">The status of all devices in one panel, with alerts for faults, unusual readings and lost communication.</p>
+          </article>
+        </div>
+      </div>
     </section>
 
     <!-- CLIENTS -->
@@ -137,12 +173,17 @@
       </div>
     </section>
 
-    <!-- PROJECTS: full-screen pictures; on large screens each one slides over the previous -->
-    <section class="showcase" id="projects" aria-labelledby="projects-h">
+    <!-- PROJECTS: one full-screen section; the projects scroll sideways inside it -->
+    <section class="showcase on-media" id="projects" aria-labelledby="projects-h">
       <div class="wrap showcase__head">
         <h2 id="projects-h" data-i18n="work.title">Projects</h2>
+        <div class="slidenav" hidden>
+          <span class="slidenav__n" aria-hidden="true"></span>
+          <button class="iconbtn" type="button" data-step="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <button class="iconbtn" type="button" data-step="1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+        </div>
       </div>
-      <div class="stack">
+      <div class="slider">
         <article class="panel on-media">
           <picture>
             <source media="(max-width: 900px)" srcset="images/motion-sensor-800.webp 800w, images/motion-sensor-1600.webp 1600w" sizes="134vw">
@@ -184,25 +225,29 @@
 
     <!-- TEST STATION -->
     <section class="panel on-media" id="ets">
-      <!-- PLACEHOLDER picture: see "Replacing placeholders" in README.md -->
-      <img class="media" src="images/placeholder-test-station.svg" width="2400" height="1350" loading="lazy" decoding="async" alt="">
-      <p class="placeholder" data-i18n="ph.ets">Photo placeholder: test station</p>
+      <!-- Screen recording of the ETS app. Decorative, started by main.js like the one above. -->
+      <video class="media media--top" muted loop playsinline preload="none" poster="video/ets-test-en-poster.webp" aria-hidden="true" tabindex="-1">
+        <source src="video/ets-test-en.mp4" type="video/mp4">
+        <source src="video/ets-test-en.webm" type="video/webm">
+      </video>
       <div class="wrap panel__body panel__body--wide">
         <h2 data-i18n="ets.title">ETS, our own test station</h2>
-        <div class="cols">
+        <div class="cols cols--2">
           <p data-i18n="ets.p1">ETS tests electronics automatically. It prepares each unit, runs a sequence of tests and reports pass or fail. We designed its electronics, firmware and PC application ourselves.</p>
-          <p data-i18n="ets.p2">We use it to test our customers' products during production, including boards made by other manufacturers. For each product we prepare a dedicated test setup and check it on sample units, some of them deliberately faulty.</p>
-          <p data-i18n="ets.p3">You receive a recorded result for every unit. If a device comes back later, you can check how it tested before shipping.</p>
+          <p data-i18n="ets.p2">You receive a recorded result for every unit. If a device comes back later, you can check how it tested before shipping.</p>
         </div>
         <p class="links"><a href="services/production-testing/" data-i18n="ets.more">How production testing works</a></p>
+        <p class="panel__caption" data-i18n="ets.caption">The ETS application running a demo test on a simulated device. Playback sped up.</p>
       </div>
+      <button class="iconbtn playbtn" type="button" hidden>
+        <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12M15 6v12"/></svg>
+        <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5z"/></svg>
+      </button>
     </section>
 
     <!-- MONITORING -->
     <section class="panel on-media" id="monitoring">
-      <!-- PLACEHOLDER picture: see "Replacing placeholders" in README.md -->
-      <img class="media" src="images/placeholder-monitoring.svg" width="2400" height="1350" loading="lazy" decoding="async" alt="">
-      <p class="placeholder" data-i18n="ph.mon">Photo placeholder: servers and monitoring panel</p>
+      <img class="media" src="images/server-rack-1600.webp" srcset="images/server-rack-1600.webp 1600w, images/server-rack-2400.webp 2400w" sizes="100vw" width="2400" height="1350" loading="lazy" decoding="async" alt="">
       <div class="wrap panel__body panel__body--wide">
         <h2 data-i18n="mon.title">Device monitoring on our own servers</h2>
         <div class="cols">
@@ -211,42 +256,7 @@
           <p data-i18n="mon.p3">This service is optional. You do not need to set up or maintain any servers yourself.</p>
         </div>
         <p class="links"><a href="services/device-monitoring/" data-i18n="mon.more">More about device monitoring</a></p>
-      </div>
-    </section>
-
-    <!-- SERVICES -->
-    <section class="section" id="services">
-      <div class="wrap">
-        <header class="section__head">
-          <h2 data-i18n="services.title">Services</h2>
-          <p class="section__intro" data-i18n="services.intro">Each service is available on its own or as part of a complete project.</p>
-        </header>
-        <div class="cards">
-          <article class="card">
-            <h3><a href="services/electronics-design/" data-i18n="svc.s1">Electronics and firmware design</a></h3>
-            <p data-i18n="s1.text">Schematics, PCB layout, firmware and working prototypes. We also take on single tasks for existing engineering teams.</p>
-          </article>
-          <article class="card">
-            <h3><a href="services/hardware-integration/" data-i18n="svc.s6">Sensor and module integration</a></h3>
-            <p data-i18n="s6.text">Drivers and integration code for sensors, displays and wireless modules, tested on your device.</p>
-          </article>
-          <article class="card">
-            <h3><a href="services/production-testing/" data-i18n="svc.s2">Production testing</a></h3>
-            <p data-i18n="s2.text">Test setups for your product and testing of every unit. We also run durability tests.</p>
-          </article>
-          <article class="card">
-            <h3><a href="services/electronics-production/" data-i18n="svc.s5">Small-series production</a></h3>
-            <p data-i18n="s5.text">Component sourcing, assembly, programming and final testing, from a single unit to medium batches.</p>
-          </article>
-          <article class="card">
-            <h3><a href="services/ota-updates/" data-i18n="svc.s3">Remote updates (OTA)</a></h3>
-            <p data-i18n="s3.text">Firmware updates for devices already in use, with staged rollout and automatic rollback if an update fails.</p>
-          </article>
-          <article class="card">
-            <h3><a href="services/device-monitoring/" data-i18n="svc.s4">Device monitoring</a></h3>
-            <p data-i18n="s4.text">The status of all devices in one panel, with alerts for faults, unusual readings and lost communication.</p>
-          </article>
-        </div>
+        <p class="panel__caption" data-i18n="mon.caption">Computer render of a server rack.</p>
       </div>
     </section>
 
@@ -343,7 +353,7 @@
     <div class="wrap footer__grid">
       <div class="footer__brand">
         <p class="footer__name">AWT</p>
-        <p data-i18n="footer.about">Electronics and firmware design, production testing and small-series production.</p>
+        <p data-i18n="footer.about">Electronics and firmware design, production testing and series production.</p>
       </div>
       <div>
         <p class="footer__h" data-i18n="nav.services">Services</p>
@@ -351,7 +361,7 @@
           <li><a href="services/electronics-design/" data-i18n="svc.s1">Electronics and firmware design</a></li>
           <li><a href="services/hardware-integration/" data-i18n="svc.s6">Sensor and module integration</a></li>
           <li><a href="services/production-testing/" data-i18n="svc.s2">Production testing</a></li>
-          <li><a href="services/electronics-production/" data-i18n="svc.s5">Small-series production</a></li>
+          <li><a href="services/electronics-production/" data-i18n="svc.s5">Series production</a></li>
           <li><a href="services/ota-updates/" data-i18n="svc.s3">Remote updates (OTA)</a></li>
           <li><a href="services/device-monitoring/" data-i18n="svc.s4">Device monitoring</a></li>
         </ul>

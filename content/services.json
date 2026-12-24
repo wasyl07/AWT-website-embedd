@@ -2,7 +2,6 @@
   "ui": {
     "en": {
       "home": "Home",
-      "placeholder": "Photo placeholder",
       "services": "Services",
       "deliv": "What you get",
       "fit": "When it helps",
@@ -17,7 +16,6 @@
     },
     "pl": {
       "home": "Strona główna",
-      "placeholder": "Miejsce na zdjęcie",
       "services": "Usługi",
       "deliv": "Zakres usługi",
       "fit": "Kiedy warto",
@@ -35,9 +33,9 @@
   "projects": {
     "p1": {
       "en": { "title": "ETS, our own test station",
-              "text": "ETS tests electronics automatically. It prepares each unit, runs a sequence of tests and reports pass or fail. We use it to test our customers' products during production." },
+              "text": "ETS tests electronics automatically. It prepares each unit, runs a sequence of tests and reports pass or fail." },
       "pl": { "title": "ETS, własne stanowisko testowe",
-              "text": "ETS automatycznie testuje elektronikę. Przygotowuje egzemplarz, wykonuje sekwencję testów i podaje wynik pozytywny lub negatywny. Na stanowisku testujemy produkty klientów w trakcie produkcji." }
+              "text": "ETS automatycznie testuje elektronikę. Przygotowuje egzemplarz, wykonuje sekwencję testów i podaje wynik pozytywny lub negatywny." }
     },
     "p2": {
       "en": { "title": "Wireless motion sensor",
@@ -180,7 +178,7 @@
 
     {
       "key": "s2",
-      "image": "placeholder-test-station",
+      "video": "ets-test",
       "slug": { "en": "production-testing", "pl": "testowanie-elektroniki" },
       "projects": ["p1"],
       "en": {
@@ -239,13 +237,13 @@
       "slug": { "en": "electronics-production", "pl": "produkcja-elektroniki" },
       "projects": ["p1"],
       "en": {
-        "name": "Small-series production",
-        "title": "Small-Series Electronics Production — AWT, Poland",
-        "description": "Electronics production from one unit to medium batches: component sourcing, assembly, programming and testing of every unit.",
-        "h1": "Small-series electronics production, from one unit",
+        "name": "Series production",
+        "title": "Series Electronics Production — AWT, Poland",
+        "description": "Series production of electronics, starting from one unit: component sourcing, assembly, programming and testing of every unit.",
+        "h1": "Series production of electronics, from one unit",
         "lede": "We source the components, assemble the electronics, install the firmware and test every unit. You receive devices ready to use or to build into your product.",
         "body": [
-          "We produce single units, pilot runs and regular small and medium batches. Before production we review the design files and point out anything that could cause problems. Every unit is [tested](s2) before delivery.",
+          "We produce single units, pilot runs and regular series. Before production we review the design files and point out anything that could cause problems. Every unit is [tested](s2) before delivery.",
           "We also [design electronics](s1), so a problem found in production can be fixed in the design itself."
         ],
         "deliv": ["We source all components", "Assembly and software installation", "Every unit tested", "Batches from one unit", "Delivered ready to use"],
@@ -257,19 +255,19 @@
           ["Testing and delivery", "Every unit is tested and delivered ready to use."]
         ],
         "faq": [
-          ["What batch sizes do you produce?", "From one unit to medium batches. Tell us your expected volumes and we will propose how to run the production."],
+          ["What batch sizes do you produce?", "We start from one unit. Tell us your expected volumes and we will propose how to run the production."],
           ["Can you produce a device designed by someone else?", "Yes, given the complete design files. We review them first and point out anything that could cause problems in production."],
           ["What if a component is unavailable?", "We propose a replacement and, if needed, adapt the design and software so production can continue."]
         ]
       },
       "pl": {
-        "name": "Produkcja małoseryjna",
-        "title": "Produkcja elektroniki — serie małe i średnie — AWT",
-        "description": "Produkcja elektroniki od jednej sztuki do średnich serii: zaopatrzenie w komponenty, montaż, programowanie i test każdego egzemplarza.",
-        "h1": "Produkcja małoseryjna elektroniki, od jednej sztuki",
+        "name": "Produkcja seryjna",
+        "title": "Produkcja seryjna elektroniki — AWT",
+        "description": "Produkcja seryjna elektroniki, już od jednej sztuki: zaopatrzenie w komponenty, montaż, programowanie i test każdego egzemplarza.",
+        "h1": "Produkcja seryjna elektroniki, od jednej sztuki",
         "lede": "Kupujemy komponenty, montujemy elektronikę, programujemy i testujemy każdy egzemplarz. Dostarczamy urządzenia gotowe do użycia lub montażu w produkcie końcowym.",
         "body": [
-          "Realizujemy pojedyncze sztuki, partie pilotażowe oraz regularne małe i średnie serie. Przed produkcją sprawdzamy dokumentację projektową i wskazujemy elementy mogące powodować problemy. Każdy egzemplarz [testujemy](s2) przed dostawą.",
+          "Realizujemy pojedyncze sztuki, partie pilotażowe oraz regularne serie. Przed produkcją sprawdzamy dokumentację projektową i wskazujemy elementy mogące powodować problemy. Każdy egzemplarz [testujemy](s2) przed dostawą.",
           "[Projektujemy](s1) również elektronikę, dlatego problem wykryty w produkcji możemy usunąć w samym projekcie."
         ],
         "deliv": ["Zaopatrzenie w komponenty", "Montaż i programowanie", "Test każdego egzemplarza", "Serie od jednej sztuki", "Dostawa gotowa do użycia"],
@@ -281,7 +279,7 @@
           ["Testy i dostawa", "Test każdego egzemplarza i dostawa urządzeń gotowych do użycia."]
         ],
         "faq": [
-          ["Jakie wielkości serii realizujecie?", "Od jednej sztuki do średnich serii. Na podstawie planowanych wolumenów proponujemy sposób realizacji."],
+          ["Jakie wielkości serii realizujecie?", "Realizujemy zamówienia już od jednej sztuki. Na podstawie planowanych wolumenów proponujemy sposób realizacji."],
           ["Czy produkujecie urządzenia zaprojektowane przez inne firmy?", "Tak, na podstawie kompletnej dokumentacji projektowej. Przed produkcją weryfikujemy ją i wskazujemy elementy mogące powodować problemy."],
           ["Co w przypadku niedostępności komponentu?", "Proponujemy zamiennik i w razie potrzeby dostosowujemy projekt oraz oprogramowanie, aby produkcja mogła być kontynuowana."]
         ]
@@ -347,7 +345,7 @@
 
     {
       "key": "s4",
-      "image": "placeholder-monitoring",
+      "image": "server-rack",
       "slug": { "en": "device-monitoring", "pl": "monitoring-urzadzen" },
       "projects": [],
       "en": {

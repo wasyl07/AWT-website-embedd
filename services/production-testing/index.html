@@ -94,10 +94,10 @@
         </span>
       </a>
       <nav class="nav" aria-label="Main">
+        <a href="../../#services">Services</a>
         <a href="../../#projects">Projects</a>
         <a href="../../#ets">Testing</a>
         <a href="../../#monitoring">Monitoring</a>
-        <a href="../../#services">Services</a>
         <a href="../../#about">About</a>
         <a href="../../#faq">FAQ</a>
       </nav>
@@ -117,8 +117,14 @@
 
   <main id="main">
     <section class="hero hero--page on-media" id="top">
-      <img class="media" src="../../images/placeholder-test-station.svg" width="2400" height="1350" alt="">
-      <p class="placeholder">Photo placeholder</p>
+      <video class="media media--top" muted loop playsinline preload="none" poster="../../video/ets-test-en-poster.webp" aria-hidden="true" tabindex="-1">
+        <source src="../../video/ets-test-en.mp4" type="video/mp4">
+        <source src="../../video/ets-test-en.webm" type="video/webm">
+      </video>
+      <button class="iconbtn playbtn" type="button" hidden>
+        <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12M15 6v12"/></svg>
+        <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5z"/></svg>
+      </button>
       <div class="wrap">
         <nav class="crumbs" aria-label="Breadcrumb">
           <a href="../../">Home</a> <span aria-hidden="true">/</span>
@@ -181,7 +187,7 @@
         <div class="cases">
           <article class="case">
             <h3>ETS, our own test station</h3>
-            <p>ETS tests electronics automatically. It prepares each unit, runs a sequence of tests and reports pass or fail. We use it to test our customers&#x27; products during production.</p>
+            <p>ETS tests electronics automatically. It prepares each unit, runs a sequence of tests and reports pass or fail.</p>
           </article>
         </div>
       </div>
@@ -215,7 +221,7 @@
           <ul>
           <li><a href="../../services/electronics-design/">Electronics and firmware design</a></li>
           <li><a href="../../services/hardware-integration/">Sensor and module integration</a></li>
-          <li><a href="../../services/electronics-production/">Small-series production</a></li>
+          <li><a href="../../services/electronics-production/">Series production</a></li>
           <li><a href="../../services/ota-updates/">Remote updates (OTA)</a></li>
           <li><a href="../../services/device-monitoring/">Device monitoring</a></li>
           </ul>
@@ -228,7 +234,7 @@
     <div class="wrap footer__grid">
       <div class="footer__brand">
         <p class="footer__name">AWT</p>
-        <p>Electronics and firmware design, production testing and small-series production.</p>
+        <p>Electronics and firmware design, production testing and series production.</p>
       </div>
       <div>
         <p class="footer__h">Services</p>
@@ -236,7 +242,7 @@
           <li><a href="../../services/electronics-design/">Electronics and firmware design</a></li>
           <li><a href="../../services/hardware-integration/">Sensor and module integration</a></li>
           <li><a href="../../services/production-testing/" aria-current="page">Production testing</a></li>
-          <li><a href="../../services/electronics-production/">Small-series production</a></li>
+          <li><a href="../../services/electronics-production/">Series production</a></li>
           <li><a href="../../services/ota-updates/">Remote updates (OTA)</a></li>
           <li><a href="../../services/device-monitoring/">Device monitoring</a></li>
         </ul>

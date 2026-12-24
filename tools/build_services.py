@@ -38,7 +38,7 @@ LABELS_EN = {
     "skip": "Skip to content", "brand": "Electronic products",
     "nav.ets": "Testing", "nav.mon": "Monitoring", "nav.projects": "Projects", "nav.services": "Services",
     "nav.about": "About", "nav.faq": "FAQ", "nav.cta": "Request a quote",
-    "footer.about": "Electronics and firmware design, production testing and small-series production.",
+    "footer.about": "Electronics and firmware design, production testing and series production.",
     "footer.contact": "Contact", "footer.loc": "All of Europe", "footer.privacy": "Privacy policy",
     "footer.top": "Back to top",
 }
@@ -175,14 +175,21 @@ def render(lang, svc, data, labels):
     </section>
 
 """ if svc["projects"] else ""
-    # Decorative background. "image" is a file name in images/ without size and extension.
-    img = svc["image"]
-    if img.startswith("placeholder-"):
-        picture = f'      <img class="media" src="{up}images/{img}.svg" width="2400" height="1350" alt="">\n' \
-                  f'      <p class="placeholder">{esc(ui["placeholder"])}</p>'
+    # Decorative background: "image" (images/<name>-1600.webp, -2400.webp) or "video" (video/<name>-<en|pl>.mp4, .webm, -poster.webp).
+    if "video" in svc:
+        v = f"{up}video/{svc['video']}-{lang}"
+        picture = f"""      <video class="media media--top" muted loop playsinline preload="none" poster="{v}-poster.webp" aria-hidden="true" tabindex="-1">
+        <source src="{v}.mp4" type="video/mp4">
+        <source src="{v}.webm" type="video/webm">
+      </video>
+      <button class="iconbtn playbtn" type="button" hidden>
+        <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12M15 6v12"/></svg>
+        <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5z"/></svg>
+      </button>"""
     else:
-        picture = (f'      <img class="media" src="{up}images/{img}-1600.webp" srcset="{up}images/{img}-1600.webp 1600w, '
-                   f'{up}images/{img}-2400.webp 2400w" sizes="100vw" width="2400" height="1350" fetchpriority="high" alt="">')
+        img = f"{up}images/{svc['image']}"
+        picture = (f'      <img class="media" src="{img}-1600.webp" srcset="{img}-1600.webp 1600w, {img}-2400.webp 2400w" '
+                   f'sizes="100vw" width="2400" height="1350" fetchpriority="high" alt="">')
     others = "\n".join(
         f'          <li><a href="{up}{page_path(lang, s)}">{esc(s[lang]["name"])}</a></li>'
         for s in data["services"] if s is not svc)
@@ -245,10 +252,10 @@ def render(lang, svc, data, labels):
         </span>
       </a>
       <nav class="nav" aria-label="Main">
+        <a href="{home}#services">{esc(L['nav.services'])}</a>
         <a href="{home}#projects">{esc(L['nav.projects'])}</a>
         <a href="{home}#ets">{esc(L['nav.ets'])}</a>
         <a href="{home}#monitoring">{esc(L['nav.mon'])}</a>
-        <a href="{home}#services">{esc(L['nav.services'])}</a>
         <a href="{home}#about">{esc(L['nav.about'])}</a>
         <a href="{home}#faq">{esc(L['nav.faq'])}</a>
       </nav>

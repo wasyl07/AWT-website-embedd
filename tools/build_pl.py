@@ -21,10 +21,10 @@ HEAD_PL = {
     "title": "Projektowanie i testowanie systemów wbudowanych — AWT, Polska",
     "description": "Projektowanie elektroniki i oprogramowania dla mikrokontrolerów Nordic, STM32, "
                    "Microchip i TI. Testy produkcyjne na własnym stanowisku. "
-                   "Prototypy i małe serie od jednej sztuki.",
+                   "Prototypy i produkcja seryjna od jednej sztuki.",
     "og_title": "Projektowanie i testowanie systemów wbudowanych — AWT",
     "og_description": "Projektowanie elektroniki i oprogramowania oraz testy produkcyjne na własnym "
-                      "stanowisku. Prototypy i małe serie od jednej sztuki.",
+                      "stanowisku. Prototypy i produkcja seryjna od jednej sztuki.",
 }
 
 
@@ -75,6 +75,9 @@ def main() -> int:
     # Service links point to the Polish service pages (see tools/build_services.py).
     for svc in services:
         sub(rf'href="\.\./services/{svc["slug"]["en"]}/"', f'href="uslugi/{svc["slug"]["pl"]}/"', count=0)
+
+    # The ETS app recording exists in both languages.
+    sub(r"video/ets-test-en", "video/ets-test-pl", count=0)
 
     # Translate every data-i18n element (text-only content).
     seen = set()

@@ -18,8 +18,8 @@ Static site, no build step at deploy time:
     privacy.html privacy policy (EN/PL, own small language switch)
     images/      project pictures (WebP): 4:3 (800, 1600 px) for phones,
                  "-wide" 16:9 (1600, 2400 px) for full-screen backgrounds;
-                 placeholder-*.svg stand in for photos that do not exist yet
-    video/       hero background video (WebM + MP4, no sound) and its poster
+                 placeholder-workshop.svg stands in for a missing photo
+    video/       background videos (WebM + MP4, no sound) and their posters
     fonts/       self-hosted IBM Plex (Latin + Latin Extended), OFL licence
     og-image.png link preview image (1200x630)
     robots.txt, sitemap.xml
@@ -49,25 +49,28 @@ The Polish page has its own title/description (in `tools/build_pl.py`), and
 both pages carry `hreflang` links so Google shows the right language.
 Structured data (schema.org business info) is in the `<head>` of `index.html`.
 
-### Replacing placeholders
+### Pictures and videos
 
-Three pictures are placeholders, each with a visible label: the test station
-(`placeholder-test-station.svg`), servers and monitoring
-(`placeholder-monitoring.svg`), workshop and team (`placeholder-workshop.svg`).
-To put a photo in:
+One picture is still a placeholder with a visible label: workshop and team
+(`placeholder-workshop.svg`, About section). To put a photo in, save it in
+`images/` as WebP, find the `PLACEHOLDER picture` comment in `index.html`,
+change the `<img>` to the new file and add an `alt` text (`data-i18n-alt`),
+and delete the `<p class="placeholder">` line under it. Then delete `ph.about`
+from `i18n/pl.json` and run both build scripts.
 
-1. Save it in `images/` as WebP, `name-1600.webp` and `name-2400.webp`, 16:9.
-   Text covers the left side and the bottom, so keep the subject to the right.
-2. In `index.html`, find the `PLACEHOLDER picture` comment. Change the `<img>`
-   to the new file, and delete the `<p class="placeholder">` line under it.
-3. Delete its key (`ph.ets`, `ph.mon` or `ph.about`) from `i18n/pl.json`.
-4. The service pages use the first two as well: change `"image"` in
-   `content/services.json` to `name` (without size and extension).
-5. Run both build scripts.
+Full-screen pictures are 16:9. Text covers the left side and the bottom, so
+keep the subject to the right.
 
-To replace the background video, overwrite `video/hero.webm`, `video/hero.mp4`
-and `video/hero-poster.webp` (its first frame). Keep it short, silent and small.
-It does not play for visitors who prefer reduced motion or save data.
+Background videos are `video/<name>.webm`, `.mp4` and `-poster.webp`. Keep them
+short, silent and small. They do not play for visitors who prefer reduced
+motion or save data.
+
+- `hero`: Blender renders of the three project boards.
+- `ets-test-en`, `ets-test-pl`: the ETS app (English and Polish interface)
+  running its demo project on the simulated tester, sped up. The production testing page uses it too.
+
+Service page backgrounds are set by `"image"` or `"video"` in
+`content/services.json` (name without size and extension).
 
 Run locally:
 
@@ -119,8 +122,8 @@ Tick items off on GitHub (task lists are clickable there).
       process, typical timelines, what the client provides, technologies,
       3–5 service-specific FAQs (`content/services.json`)
 - [ ] Add photos of ETS, boards, workbench and team (home page: hero, ETS,
-      projects, about; the ETS, monitoring and about pictures are
-      placeholders, see "Replacing placeholders") with descriptive
+      projects, about; the about picture is a
+      placeholder, see "Pictures and videos") with descriptive
       `alt` text
 - [ ] Add client quotes (ask Omni3D, LemPro)
 - [ ] 2–4 case study pages (sector only, no client names): problem,
